@@ -2,8 +2,14 @@ Unsere Projekte IxTheo und KrimDok benötigen verschiedene sogenannte "Datenabz�
 
 Die Abzüge werden durch automatische Prozesse, getriggert durch einen Cron-Eintrag ausgeführt.  Das relevante Skript auf unserer Seite ist `fetch_marc_updates.py` dessen Konfigdatei `/usr/local/var/lib/tuelib/cronjobs/fetch_marc_updates.conf` heißt.
 
-Als Beispiel habe ich IxTheo ausgewählt (Die Einträge sind PCRE-Muster wo (\d\d\d\d\d\d) "Capture Groups" für JJMMTT darstellen.):
+Als Beispiel habe ich IxTheo ausgewählt:
 
-|Namensmuster                          |Server-Verzeichnis|Häufigkeit               |Bedeutung bzw. Inhalt|
-|--------------------------------------|----------------- |-------------------------|---------------------|
-|^SA-MARC-ixtheo-(\d\d\d\d\d\d).tar.gz$|/ixtheo           |unregelmäßig, bzw. selten|Komplettabzug        |
+|Namensmuster                  |Server-Verzeichnis|Häufigkeit               |Bedeutung bzw. Inhalt         |
+|------------------------------|----------------- |-------------------------|------------------------------|
+|SA-MARC-ixtheo-JJMMTT.tar.gz  |/ixtheo           |unregelmäßig, bzw. selten|Komplettabzug mit Lokaldaten  |
+|SA-MARC-ixtheo_o-JJMMTT.tar.gz|/ixtheo           |unregelmäßig, bzw. selten|Komplettabzug ohne Lokaldaten |
+|TA-MARC-ixtheo-JJMMTT.tar.gz  |/ixtheo           |täglich                  |Differenzabzug mit Lokaldaten |
+|TA-MARC-ixtheo-JJMMTT_o.tar.gz|/ixtheo           |täglich                  |Differenzabzug mit Lokaldaten |
+|SA-MARC-ixtheo_hinweis-JJMMTT.tar.gz|/ixtheo     |wöchentlich              |Synonyme für Normdateneinträge|
+
+(Der Grund warum es sowohl SA- als auch TA-Abzüge mit und ohne Lokaldaten gibt ist weil das BSZ nicht gleichzeitig alle Datensätze die unseren Auswahlkriteriem entsprechen, also sowohl solche, die zugeordnete Lokaldaten als auch solche die im BSZ keine zugeordneten Lokaldaten haben in einem Abzug erstellenm kann.)
