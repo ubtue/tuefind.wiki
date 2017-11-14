@@ -19,10 +19,13 @@ Als Beispiel habe ich IxTheo ausgewählt:
 
 (Der Grund warum es sowohl SA- als auch TA-Abzüge mit und ohne Lokaldaten gibt ist, dass das BSZ nicht gleichzeitig alle Datensätze die unseren Auswahlkriteriem entsprechen, also sowohl solche, die zugeordnete Lokaldaten als auch solche, die im BSZ keine zugeordneten Lokaldaten haben in, einem Abzug erstellen kann.)
 
+Bei KrimDok werden aktuell nur Tübinger Lokaldaten vom BSZ ausgeleitet.
+Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite nach dem Download gefiltert (hier wird noch geprüft ob in Zukunft nur noch Tübinger Lokaldaten vom BSZ ausgeleitet werden).
+
 |Namensmuster|BSZ-Terminologie|Tübinger Terminologie|
 |------------------------------|-----------------|------------------------------|
 |SA...|Sonderabzug|Komplettabzug|
 |TA...|Täglicher Abzug|Differenzabzug|
 |WA...|Wöchentlicher Abzug|Differenzabzug|
 |_o|ohne Lokaldaten|ohne Lokaldaten|
-|_comb|UTF-8 combined||
+|_comb|Unicode combined-Darstellung für Sonderzeichen||
