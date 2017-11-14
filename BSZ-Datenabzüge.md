@@ -28,4 +28,4 @@ Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite n
 |TA...|Täglicher Abzug|Differenzabzug|
 |WA...|Wöchentlicher Abzug|Differenzabzug|
 |_o|ohne Lokaldaten|ohne Lokaldaten|
-|_comb|Unicode combined-Darstellung für Sonderzeichen||
+|_comb|UTF-8 ohne kombinierende Zeichen||
