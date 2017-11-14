@@ -11,6 +11,7 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |TA-MARC-ixtheo-JJMMTT.tar.gz  |/ixtheo           |täglich                  |Differenzabzug mit Lokaldaten |
 |TA-MARC-ixtheo-JJMMTT_o.tar.gz|/ixtheo           |täglich                  |Differenzabzug ohne Lokaldaten|
 |SA-MARC-ixtheo_hinweis-JJMMTT.tar.gz|/ixtheo     |wöchentlich              |Synonyme für Normdateneinträge|
+|WA-MARCcomb-sekkor.tar.gz|/sekkor|wöchentlich|Sekundärkorrekturen (geänderte Normdaten ohne Änderung im Titel)|
 |LOEPPN-JJMMTT                 |/sekkor           |wöchentlich              |Löschlisten                |
 |LOEPPN_m-JJMMTT               |/ixtheo           |wöchentlich              |Liste der Datensätze die mit mtex getaggt sind|
 |Errors_ixtheo_JJMMTT          |/ixtheo           |täglich                  |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
