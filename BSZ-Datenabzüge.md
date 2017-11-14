@@ -19,7 +19,7 @@ Als Beispiel habe ich IxTheo ausgewählt:
 
 (Der Grund warum es sowohl SA- als auch TA-Abzüge mit und ohne Lokaldaten gibt ist, dass das BSZ nicht gleichzeitig alle Datensätze die unseren Auswahlkriteriem entsprechen, also sowohl solche, die zugeordnete Lokaldaten als auch solche, die im BSZ keine zugeordneten Lokaldaten haben in, einem Abzug erstellen kann.)
 
-Bei KrimDok werden aktuell nur Tübinger Lokaldaten vom BSZ ausgeleitet.
+Bei KrimDok fließt BSZ-seitig aktuell nur eine Untermenge der Lokaldaten (insbesondere die Tübinger) ein.
 Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite nach dem Download gefiltert (hier wird noch geprüft ob in Zukunft nur noch Tübinger Lokaldaten vom BSZ ausgeleitet werden).
 
 |Namensmuster|BSZ-Terminologie|Tübinger Terminologie|
@@ -33,6 +33,6 @@ Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite n
 ## Datenformate
 - Komplett- und Teilabzüge: Innerhalb der gezippten Tar-Archive finden sich jeweils drei Dateien mit dem Namenschema `.*[abc]001.raw` Dateien, die Marc21-Daten enthalten. Hierbei bezeichnet `a` die Titeldaten, und `b` und `c` Ausprägungen von Normdaten.
 - Der Aufbau der Löschlisten ist [hier](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:sekkor) dokumentiert.
-- Die Normdatendifferenzabzüge enthalten, Titel-, Norm- und Lokaldaten im Format `sekkor-.*.mrc`.
+- Die Normdatendifferenzabzüge enthalten Titel-, Norm- und Lokaldaten im Format `sekkor-.*.mrc`.
 
   
