@@ -24,3 +24,4 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |TA...|Täglicher Abzug|Differenzabzug|
 |WA...|Wöchentlicher Abzug|Differenzabzug|
 |_o|ohne Lokaldaten|ohne Lokaldaten|
+|_comb|UTF-8 combined||
