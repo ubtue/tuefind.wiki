@@ -29,3 +29,10 @@ Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite n
 |WA...|Wöchentlicher Abzug|Differenzabzug|
 |_o|ohne Lokaldaten|ohne Lokaldaten|
 |_comb|UTF-8 ohne kombinierende Zeichen||
+
+## Datenformate
+- Komplett- und Teilabzüge: Innerhalb der gezippten Tar-Archive finden sich jeweils drei Dateien mit dem Namenschema `.*[abc]001.raw` Dateien, die Marc21-Daten enthalten. Hierbei bezeichnet `a` die Titeldaten, und `b` und `c` Ausprägungen von Normdaten.
+- Der Aufbau der Löschlisten ist [hier](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:sekkor) dokumentiert.
+- Die Normdatendifferenzabzüge enthalten, Titel-, Norm- und Lokaldaten im Format `sekkor-.*.mrc`.
+
+  
