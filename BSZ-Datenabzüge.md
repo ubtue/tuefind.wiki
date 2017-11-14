@@ -13,6 +13,7 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |SA-MARC-ixtheo_hinweis-JJMMTT.tar.gz|/ixtheo     |wöchentlich              |Synonyme für Normdateneinträge|
 |LOEPPN-JJMMTT                 |/sekkor           |wöchentlich              |Löschlisten                |
 |LOEPPN_m-JJMMTT               |/ixtheo           |wöchentlich              |Liste der Datensätze die mit mtex getaggt sind|
- 
+|Errors_ixtheo_JJMMTT          |/ixtheo           |täglich                  |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
+
 
 (Der Grund warum es sowohl SA- als auch TA-Abzüge mit und ohne Lokaldaten gibt ist weil das BSZ nicht gleichzeitig alle Datensätze die unseren Auswahlkriteriem entsprechen, also sowohl solche, die zugeordnete Lokaldaten als auch solche die im BSZ keine zugeordneten Lokaldaten haben in einem Abzug erstellenm kann.)
