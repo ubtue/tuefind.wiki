@@ -1,4 +1,57 @@
-### Allgemein
+## Allgemein
 * Neuzugänge
 * Vorhandensein aller Facetten
 * Funktioneren aller Facetten
+
+## Suche
+* Trefferzahlen konsistent? nachvollziehbar?
+* Sortierung der Treffer korrekt? (Vergleich "Suche" und "Browsen")
+
+## Filter
+* Medientyp
+* Medienart
+* Sprache
+* Klassifikation
+* DDC Klassifikation
+* Thema (SW)
+* Genre (SW)
+* Zeit (SW)
+* Region (SW)
+* Verfasser
+* Verlag
+
+## Browsing
+* Thema browsen
+* Katalog browsen
+* Alphabetisch browsen
+
+## Volltitelanzeige
+* Klappt Navigation zwischen einzelnen Elementen?
+### Monographien
+* Funktioniert die Verfügbarkeitsprüfung?
+### Zeitschriften - Gesamtaufnahme
+### Zeitschriften-Artikel
+* Funktioniert die Verfügbarkeitsprüfung?
+
+## Nutzungsmöglichkeit
+* Volltextzugriff bei ‚open access‘ – ok?
+* Volltextzugriff bei lizenzierten Angeboten:
+* Funktioniert die Bestellung über SUBITO?
+* Funktioniert die Bestellung über TAD?
+* Auslösen einer Bestellung, wenn Buch über Fernleihe nicht erhältlich (PDA Funktion)
+
+## Feedback
+Funktioniert die Feedback-Funktion?
+
+## Personalisierte Services
+* Anlegen eines Konto mit Passwort
+* Abonnieren von Zss und Reihen (Alerting)
+* Zitieren
+* per Email versenden
+* Favoriten
+* Exportmöglichkeiten
+
+## Ihr Konto
+* Favoritenliste
+* Abo-Liste
+* Gespeicherte Suchen
