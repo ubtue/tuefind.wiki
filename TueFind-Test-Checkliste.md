@@ -1,7 +1,7 @@
 ## Allgemein
 * Neuzugänge
 * Vorhandensein aller Facetten
-* Funktioneren aller Facetten
+* Funktionieren aller Facetten
 
 ## Suche
 * Trefferzahlen konsistent? nachvollziehbar?
