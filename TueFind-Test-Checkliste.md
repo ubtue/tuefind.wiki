@@ -51,7 +51,7 @@ Funktioniert die Feedback-Funktion?
 * Favoriten
 * Exportmöglichkeiten
 
-## Ihr Konto
+## Ihr Konto
 * Favoritenliste
 * Abo-Liste
 * Gespeicherte Suchen
