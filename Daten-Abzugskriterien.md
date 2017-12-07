@@ -10,10 +10,10 @@ Um (selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex g
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
 
 Die Felder sind in Marc angegeben:
-* 84 0                          == Titel mit SSG-Nummer 0
-* 82a 220 ... 289               == Titel mit den DDC Klassen 220-289
-* 82a 400, 800                  == Titel, die nur die DDC Klasse 400 oder 800 haben
-* 652a A,B,T,V,X, oder Z        == Titel, die eine IxTheo-Notation haben und mit einem dieser Buchstaben anfangen
+* 84 0                            == Titel mit SSG-Nummer 0
+* 82a 200 ... 219 und 290 ... 299 == Titel mit den DDC Klassen 200-219 und 290-299
+* 82a 400, 800                    == Titel, die nur die DDC Klasse 400 oder 800 haben
+* 652a A,B,T,V,X, oder Z          == Titel, die eine IxTheo-Notation haben und mit einem dieser Buchstaben anfangen
 
 Für die Anzeige in den Facetten wird folgende Untermenge der IxTheo-Notation ausgewählt:
 ^A.\*|^B.\*|^HD.\*|^HH.\*|^KB.\*|KCA|KCG|KDG|KDH|NBC|NBD|NBE|NBH|NBK|NBQ|NCB|NCC|NCD|NCE|NCF|NCG|NCH|NCJ|^T.\*|^V.\*|^X.\*|^Z.\*|^.\*Unassigned.\*
