@@ -2,7 +2,7 @@ Die Daten von IxTheo, RelBib und KrimDok werden im SWB Verbund gehostet. Von dor
 
 ### Abzugskriterien IxTheo
 * 0575 mteo                     == Titel mit Abrufzeichen „mteo“ in Kategorie 0575 im Titelsatz 
-* 5056 0; 1                     == Titel mit SSG-Nummer 0 und 1 in Kategorie 5056 im Titelsatz
+* 5056 0; 1                     == Titel mit SSG-Nummer 0 und/oder 1 in Kategorie 5056 im Titelsatz
 
 Um (selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
 
