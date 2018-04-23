@@ -16,7 +16,7 @@ Die Felder sind in Marc angegeben:
    * DDC hat nicht ausschließlich eine Notation aus dem  Bereich 400-499 oder 800-899
 3. 652a A,B,T,V,X, oder Z          == Titel, die eine IxTheo-Notation haben und mit einem dieser Buchstaben anfangen
 
-Weiterhin existiert eine einmalig definierte, statische [Liste von PPNs](https://github.com/ubtue/ub_tools/blob/master/cpp/data/relbib_auto_list.txt), die mit aufgenommen werde, sowie statische [Liste von PPNs übergeordneter Werke](https://github.com/ubtue/ub_tools/blob/master/cpp/data/relbib_superior_temporary.txt), für die sich untergeordnete Werke im ursprünglichen Datenbestand befunden haben.
+Weiterhin existiert eine einmalig definierte, statische [Liste von PPNs](https://github.com/ubtue/ub_tools/blob/master/cpp/data/relbib_auto_list.txt), die mit aufgenommen wurden, sowie statische [Liste von PPNs übergeordneter Werke](https://github.com/ubtue/ub_tools/blob/master/cpp/data/relbib_superior_temporary.txt), für die sich untergeordnete Werke im ursprünglichen Datenbestand befunden haben.
 
 Titel, die mit 935a "rwex" markiert sind, werden ausgeschlossen.
 
