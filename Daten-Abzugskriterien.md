@@ -10,10 +10,15 @@ Um (selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex g
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
 
 Die Felder sind in Marc angegeben:
-* 84 0                            == Titel mit SSG-Nummer 0
-* 82a 200 ... 219 und 290 ... 299 == Titel mit den DDC Klassen 200-219 und 290-299
-* 82a 400, 800                    == Titel, die nur die DDC Klasse 400 oder 800 haben
-* 652a A,B,T,V,X, oder Z          == Titel, die eine IxTheo-Notation haben und mit einem dieser Buchstaben anfangen
+1. 84 0                            == Titel mit SSG-Nummer 0
+2. 82a                             == Titel, die eine DDC Notation haben und *nicht* folgenden Ausschlusskriterien entsprechen:
+   * DDC Notation ist aus dem Bereich 220-289
+   * DDC hat nicht ausschließlich eine Notation aus dem  Bereich 400-499 oder 800-899
+3. 652a A,B,T,V,X, oder Z          == Titel, die eine IxTheo-Notation haben und mit einem dieser Buchstaben anfangen
+
+Weiterhin existiert eine einmalig definierte, statische [Liste von PPNs](https://github.com/ubtue/ub_tools/blob/master/cpp/data/relbib_auto_list.txt), die mit aufgenommen werde, sowie statische [Liste von PPNs übergeordneter Werke](https://github.com/ubtue/ub_tools/blob/master/cpp/data/relbib_superior_temporary.txt), für die sich untergeordnete Werke im ursprünglichen Datenbestand befunden haben.
+
+Titel, die mit 935a "rwex" markiert sind, werden ausgeschlossen.
 
 Für die Anzeige in den Facetten wird folgende Untermenge der IxTheo-Notation ausgewählt:
 ^A.\*|^B.\*|^HD.\*|^HH.\*|^KB.\*|KCA|KCG|KDG|KDH|NBC|NBD|NBE|NBH|NBK|NBQ|NCB|NCC|NCD|NCE|NCF|NCG|NCH|NCJ|^T.\*|^V.\*|^X.\*|^Z.\*|^.\*Unassigned.\*
