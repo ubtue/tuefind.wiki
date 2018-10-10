@@ -76,12 +76,12 @@ Zusammenfassung:
 ***
 
 ### Einzelne Paragraphen eines Codex
-1. CIC 1917 (Beispiel in der [OGND]())
+1. CIC 1917 (Beispiel §214 in der [OGND]())
 
 Marc Struktur: <br>
- <br>
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1917$p214 <br>
 
-2. CIC 1983 (Beispiel §951 in der [OGND]())
+2. CIC 1983 (Beispiel §951 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=3/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126756393&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p951 <br>
