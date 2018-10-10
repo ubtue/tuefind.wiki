@@ -65,7 +65,7 @@ Marc Struktur: <br>
 
 Marc Struktur: <br>
 130 0$aCodex canonum ecclesiarum orientalium$p1-322 <br>
-**Achtung: Bemerkung 2**: im Unterschied zu CIC sind im CCEO die benötigten Daten momentan im Marcfeld 130 und der Name in $a. Wir klären gerade ab, ob das vereinheitlicht weren kann, so dass parallel zu CIC die benötigten Daten im Marcfeld 110 sind und der Name im Unterfeld $t. Das gilt für alle weiteren unten aufgeführten Varianten des CCEO.
+**Achtung: Bemerkung 2**: im Unterschied zu CIC sind im CCEO die benötigten Daten momentan im Marcfeld 130 und der Name in $a. Wir klären gerade ab, ob das vereinheitlicht werden kann, so dass parallel zu CIC die benötigten Daten im Marcfeld 110 sind und der Name im Unterfeld $t. Das gilt für alle weiteren unten aufgeführten Varianten des CCEO.
 Für die Entwicklung der Codex-Suche kann von dieser Vereinheitlichung ausgegangen werden.
 
 Zusammenfassung:
