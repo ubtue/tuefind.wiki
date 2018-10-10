@@ -42,30 +42,30 @@ Marc Struktur: <br>
 410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
 
 Zusammenfassung:
-- alle drei Codices werden durch ihren Namen in $t erkannt
+- die Codices des CIC werden durch ihren Namen in $t erkannt
 - die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
+- der Codex CCEO wird durch seinen Namen in $a erkannt
 
 ***
 
 
 ### Teile eines Codex
-1. CIC 1917 (Beispiel in der [OGND]())
+1. CIC 1917 (Beispiel in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=8/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155940490&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
-110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1917 <br>
-410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1917$p1-86 <br>
+410 2 $aKatholische Kirche$tCodex iuris canonici$f1917$pLiber 1 <br>
+410 2 $aKatholische Kirche$tCodex iuris canonici$f1917$pBuch 1 <br>
 
-2. CIC 1983 (Beispiel in der [OGND]())
-
-Marc Struktur: <br>
-110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
-410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
-
-2. CCEO (Beispiel in der [OGND]())
+2. CIC 1983 (Beispiel in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=9/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4689943-1&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
-110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium <br>
-410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1-1551 <br>
+
+2. CCEO (Beispiel in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=10/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4391445-7&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
+
+Marc Struktur: <br>
+130 0$aCodex canonum ecclesiarum orientalium$p1-322 <br>
 
 Zusammenfassung:
 - alle drei Codices werden durch ihren Namen in $t erkannt
