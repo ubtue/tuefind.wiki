@@ -88,12 +88,12 @@ Zusammenfassung:
 - Beispiel §401,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=5/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155969332&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p401,2 <br>
 
-- Beispiel §790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
+- Beispiel §790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50 <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p790,1-2 <br>
 
 - Beispiel §1184,1,3 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=12/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126454435&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY) RDA Satz! <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1184$n1,3 <br>
-**Achtung: Bemerkung 3:** die Unterteile stehen in einem RDA Satz in $n. Wirklären ab, ob das die neue gültige Variante ist - und wenn ja - bereinigen wir die nicht RDA gerechten Sätze.
+**Achtung: Bemerkung 3:** die Unterteile stehen in einem RDA Satz in $n. Wir klären ab, ob das die neue gültige Variante ist - und wenn ja - bereinigen wir die nicht RDA gerechten Sätze.
 
 - Beispiel §1044,2,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800265&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1044,2,2 <br>
