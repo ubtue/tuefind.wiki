@@ -40,3 +40,77 @@ Zusammenfassung:
 - alle drei Codices werden durch ihren Namen in $t erkannt
 - die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
 
+***
+
+
+### Teile eines Codex
+1. CIC 1917 (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1917 <br>
+410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+
+2. CIC 1983 (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
+410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+
+2. CCEO (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium <br>
+410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
+
+Zusammenfassung:
+- alle drei Codices werden durch ihren Namen in $t erkannt
+- die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
+
+***
+
+### Einzelne Paragraphen eines Codex
+1. CIC 1917 (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1917 <br>
+410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+
+2. CIC 1983 (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
+410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+
+2. CCEO (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium <br>
+410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
+
+Zusammenfassung:
+- alle drei Codices werden durch ihren Namen in $t erkannt
+- die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
+
+***
+### Teile eines Paragraphen
+1. CIC 1917 (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1917 <br>
+410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+
+2. CIC 1983 (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
+410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+
+2. CCEO (Beispiel in der [OGND]())
+
+Marc Struktur: <br>
+110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium <br>
+410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
+
+Zusammenfassung:
+- alle drei Codices werden durch ihren Namen in $t erkannt
+- die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
