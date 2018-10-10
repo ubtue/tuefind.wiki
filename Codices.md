@@ -85,10 +85,10 @@ Zusammenfassung:
 1. CIC 1917 (kein Beispiel vorhanden)
 
 2. CIC 1983 <br>
-- Beispiel §401,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=5/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155969332&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+- Beispiel §401,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=5/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155969332&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p401,2 <br>
 
-- Beispiel §790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50 <br>
+- Beispiel §790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p790,1-2 <br>
 
 - Beispiel §1184,1,3 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=12/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126454435&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY) RDA Satz! <br>
