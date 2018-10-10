@@ -17,7 +17,7 @@ Einführende Informationen:
 
 ## Werktitel in der Gemeinsamen Normdatei (GND)
 
-Normiert sind folgende Variatnen:
+Normiert sind folgende Varianten:
 1. Codex als Ganzes
 1. Teile eines Codex
 1. Einzelne Paragraphen eines Codex
@@ -28,24 +28,20 @@ Normiert sind folgende Variatnen:
 
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1917 <br>
-410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
 
 2. CIC 1983 (Info in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=4/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2078&SRT=RLV&TRM=CIC+1983&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
-410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
 
 2. CCEO (Info in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=7/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2078&SRT=RLV&TRM=Cceo&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium <br>
-410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
 
 Zusammenfassung:
-- die Codices des CIC werden durch ihren Namen in $t erkannt
+- die Codices des CIC und der Codex CCEO werden durch ihren Namen in $t erkannt
 - die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
-- der Codex CCEO wird durch seinen Namen in $a erkannt
 
 ***
 
@@ -67,6 +63,7 @@ Marc Struktur: <br>
 
 Marc Struktur: <br>
 130 0$aCodex canonum ecclesiarum orientalium$p1-322 <br>
+**Achtung**: im Unterschied zu CIC sind im CCEO die benötigten Daten im Marcfeld 130 und der Name in $a. Wir klären gerade ab, ob das vereinheitlicht weren kann, so dass parallel zu CIC die benötigten Daten im Marcfeld 110 sind und der Name im Unterfeld $t
 
 Zusammenfassung:
 - alle drei Codices werden durch ihren Namen in $t erkannt
