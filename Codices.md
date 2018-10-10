@@ -61,7 +61,7 @@ Marc Struktur: <br>
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1-1551 <br>
 
-2. CCEO (Beispiel §§1-322 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=10/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4391445-7&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
+3. CCEO (Beispiel §§1-322 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=10/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4391445-7&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
 130 0$aCodex canonum ecclesiarum orientalium$p1-322 <br>
@@ -86,7 +86,7 @@ Marc Struktur: <br>
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p951 <br>
 
-2. CCEO (Beispiel §157 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137334738&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY))
+3. CCEO (Beispiel §157 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137334738&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY))
 
 Marc Struktur: <br>
 130 0$aCodex canonum ecclesiarum orientalium$p157<br>
@@ -111,7 +111,7 @@ Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
 410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
 
-2. CCEO (Beispiel §1087,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
+3. CCEO (Beispiel §1087,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>30 0$aCodex canonum ecclesiarum orientalium$p1087,2 <br>
 
