@@ -16,8 +16,13 @@ Einführende Informationen:
 
 ## Werktitel in der Gemeinsamen Normdatei (GND)
 
-Normiert sind die Codices als Ganzes, Teile der Codices, einzelne Paragraphen der Codices oder Teile von einzelnen Paragraphen
-### Codices als Ganzes
+Normiert sind folgende Variatnen:
+1. Codex als Ganzes
+1. Teile eines Codex
+1. Einzelne Paragraphen eines Codex
+1. Teile von einzelnen Paragraphen
+
+### Codex als Ganzes
 1. CIC 1917 (Info in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2078&SRT=RLV&TRM=CIC+1917&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
