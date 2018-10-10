@@ -111,11 +111,9 @@ Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
 410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
 
-2. CCEO (Beispiel in der [OGND]())
+2. CCEO (Beispiel in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
-Marc Struktur: <br>
-110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium <br>
-410 2 $aKatholische Kirche$tCCEO$94:abku$wr$iAbkuerzung <br>
+Marc Struktur: <br>30 0$aCodex canonum ecclesiarum orientalium$p1087,2 <br>
 
 Zusammenfassung:
 - alle drei Codices werden durch ihren Namen in $t erkannt
