@@ -1,4 +1,3 @@
-<b>Achtung: das Wiki ist im Entstehungsprozess, die Infos sind noch nicht vollständig und die Links teilweise falsch</b>
 ## Rechtsquellen 
 Im Kirchenrecht gibt es drei Rechtsquellen, deren Paragraphen als Werktitel in der GND normiert sind:
 
