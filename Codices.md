@@ -76,7 +76,7 @@ Zusammenfassung:
 ***
 
 ### Einzelne Paragraphen eines Codex
-1. CIC 1917 (Beispiel §214 in der [OGND]())
+1. CIC 1917 (Beispiel §214 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=4/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800230&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex iuris canonici$f1917$p214 <br>
@@ -99,22 +99,30 @@ Zusammenfassung:
 
 ***
 ### Teile eines Paragraphen
-1. CIC 1917 (Beispiel in der [OGND]())
+1. CIC 1917 (kein Beispiel vorhanden)
+
+2. CIC 1983 <br>
+- Beispiel §401,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=5/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155969332&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
-110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1917 <br>
-410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p401,2 <br>
 
-2. CIC 1983 (Beispiel in der [OGND]())
+- Beispiel §790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p790,1-2 <br>
 
-Marc Struktur: <br>
-110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
-410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
+- Beispiel §1184,1,3 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=12/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126454435&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY) RDA Satz!
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1184$n1,3 <br>
+**Achtung: Bemerkung 3:** die Unterteile stehen in einem RDA Satz in $n. Wirklären ab, ob das die neue gültige Variante ist - und wenn ja - bereinigen wir die nicht RDA gerechten Sätze.
+
+- Beispiel §1044,2,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800265&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)
+110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1044,2,2 <br>
 
 3. CCEO (Beispiel §1087,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
-Marc Struktur: <br>30 0$aCodex canonum ecclesiarum orientalium$p1087,2 <br>
+Marc Struktur: <br>
+130 0$aCodex canonum ecclesiarum orientalium$p1087,2 <br>
 
 Zusammenfassung:
-- alle drei Codices werden durch ihren Namen in $t erkannt
-- die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
+- die Teile eines Paragraphen werden mit KOMMATA abgetrennt
+- es können Bereiche der Teile vorkommen, erkennbar an -
+- es können einzelne Unterteile vorkommen, erkennbar an der Abtrennung mit .
