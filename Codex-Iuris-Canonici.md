@@ -16,14 +16,15 @@ Einführende Informationen:
 
 ## Werktitel in der Gemeinsamen Normdatei (GND)
 
-Normiert sind die Codices als Ganzes, Teile der Codices oder einzelne Paragraphen der Codices
+Normiert sind die Codices als Ganzes, Teile der Codices, einzelne Paragraphen der Codices oder Teile von einzelnen Paragraphen
 ### Codices als Ganzes
-1. CIC 1983
+1. CIC 1917 (Info in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2078&SRT=RLV&TRM=CIC+1917&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
-in der WebGND: http://gnd.eurospider.com/s?q=4131491-8&s=&p=1&e=u&i=sfA&sm=m&so=r
+Marc Struktur: <br>
+
+2. CIC 1983 (Info in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=4/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2078&SRT=RLV&TRM=CIC+1983&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex Iuris Canonici$f1983 <br>
 410 2 $aKatholische Kirche$tCIC$94:abku$wr$iAbkuerzung <br>
 
-1. CIC 1917
