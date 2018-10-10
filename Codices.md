@@ -54,7 +54,7 @@ Marc Struktur: <br>
 410 2 $aKatholische Kirche$tCodex iuris canonici$f1917$pLiber 1 <br>
 410 2 $aKatholische Kirche$tCodex iuris canonici$f1917$pBuch 1 <br>
 
-**Bemerkung 2**: die verbalen Umschreibungen (Verweisungsformen) im Marcfeld 410 $p entsprechen den Perikopentitel in der Bibelstellensuche. Sie sind momentan nicht einheitlich vorhanden, wir sollten das aber mitbedenken. D.h. wenn einer als Suche eingibt "CIC17 Liber 1" dann wir die Suche "CIC17 1-86" ausgeführt.
+**Bemerkung 1**: die verbalen Umschreibungen (Verweisungsformen) im Marcfeld 410 $p entsprechen den Perikopentitel in der Bibelstellensuche. Sie sind momentan nicht einheitlich vorhanden, wir sollten das aber mitbedenken. D.h. wenn einer als Suche eingibt "CIC17 Liber 1" dann wird die Suche "CIC17 1-86" ausgeführt.
 
 2. CIC 1983 (Beispiel §§1-1551 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=9/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4689943-1&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50))
 
