@@ -80,7 +80,7 @@ Zusammenfassung:
 
 
 ***
-### Teile eines Paragraphen
+### Teile eines Paragraphen (Pars)
 1. CIC 1917 (kein Beispiel vorhanden)
 
 2. CIC 1983 <br>
