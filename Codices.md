@@ -98,4 +98,5 @@ Marc Struktur: 130 0$aCodex canonum ecclesiarum orientalium$p1087,2 <br>
 
 Zusammenfassung:
 - die Teile eines Paragraphen werden mit KOMMATA abgetrennt
+- es gibt bis zu zwei Teilebenen. Siehe Bsp §1044,2,2
 - es können Bereiche der Teile vorkommen, erkennbar an -
