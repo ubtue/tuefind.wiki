@@ -100,3 +100,46 @@ Zusammenfassung:
 - die Teile eines Paragraphen werden mit KOMMATA abgetrennt
 - es gibt bis zu zwei Teilebenen. Siehe Bsp §1044,2,2
 - es können Bereiche der Teile vorkommen, erkennbar an -
+
+***
+## Codices-Suche
+
+Analog zur Bibelstellensuche wird für die Codices-Suche der verbale String im GND-Normsatz in eine numerische Zahlenfolge übersetzt.
+
+**Syntax**
+Codex-Name | Paragraph | Pars 1 | Pars 2
+
+**Stellen-Anzahl** (insgesamt 9-stellig): <br>
+Codes-Name: einstellig (1) <br>
+Paragraph: vierstellig (4) <br>
+Pars 1: zweistellig (2) <br> 
+Pars 2: zweistellig (2) <br>
+
+**Codex-Name Festlegung** <br>
+CIC 1917 > 1 <br>
+CIC 1983 > 2 <br>
+CCEO > 3 <br>
+
+### Beispiele
+Suche nach Titeln, die mit dem Codex als Ganzes verschlagwortet sind<br>
+1. Eingabe: CIC17 > Suche nach 100000000-199999999 <br>
+1. Eingabe: CIC83 > Suche nach 200000000-299999999 <br>
+1. Eingabe: CCEO > Suche nach 300000000-399999999 <br>
+
+Suche nach Titeln, die mit einem Bereich des Codex verschlagwortet sind<br>
+1. Eingabe: CIC17 1-86 > Suche nach 100010000-100860000 <br>
+1. Eingabe: CIC83 1-1551 > Suche nach 200010000-215510000 <br>
+1. Eingabe: CCEO 1-322 > Suche nach 300010000-303220000 <br>
+
+Suche nach Titeln, die mit einem einzelnen Paragraphen verschlagwortet sind<br>
+1. Eingabe: CIC17 214 > Suche nach 102140000-102140000 <br>
+1. Eingabe: CIC83 951 > Suche nach 209510000-209510000 <br>
+1. Eingabe: CCEO 157 > Suche nach 301570000-301570000 <br>
+
+Suche nach Titeln, die mit Teilen eines einzelnen Paragraphen verschlagwortet sind<br>
+1. Eingabe: CIC83 401,2 > Suche nach 204010200-204010200 <br>
+1. Eingabe: CIC83 790,1-2 > Suche nach 207900100-207900200 <br>
+1. Eingabe: CIC83 1044,2,2 > Suche nach 210440202-210440202 <br>
+1. Eingabe: CCEO 1087,2 > Suche nach 310870200-310870200 <br>
+
+
