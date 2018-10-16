@@ -52,13 +52,11 @@ Marc Struktur: <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1-1551 <br>
 
 3. CCEO (Beispiel §§1-322 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=10/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4391445-7&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
-Marc Struktur: 130 0$aCodex canonum ecclesiarum orientalium$p1-322 <br>
-**Achtung: Bemerkung 2**: im Unterschied zu CIC sind im CCEO die benötigten Daten momentan im Marcfeld 130 und der Name in $a. Wir klären gerade ab, ob das vereinheitlicht werden kann, so dass parallel zu CIC die benötigten Daten im Marcfeld 110 sind und der Name im Unterfeld $t. Das gilt für alle weiteren unten aufgeführten Varianten des CCEO.
-Für die Entwicklung der Codex-Suche kann von dieser Vereinheitlichung ausgegangen werden.
+Marc Struktur: 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium$p1-322 <br>
 
 Zusammenfassung:
-- alle drei Codices werden durch ihren Namen in $t erkannt
-- die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
+- alle drei Codices werden durch ihren Namen in 110 $t erkannt
+- die beiden Varianten des CIC werden durch die Jahresangabe in 110 $f unterschieden (1917 / 1983)
 - die Bereiche der gezählten Paragraphen stehen in $p
 
 ***
@@ -71,11 +69,11 @@ Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1917$p214 <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p951 <br>
 
 3. CCEO (Beispiel §157 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137334738&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY)) <br>
-Marc Struktur: 130 0$aCodex canonum ecclesiarum orientalium$p157<br>
+Marc Struktur: 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium$p157 <br>
 
 Zusammenfassung:
-- alle drei Codices werden durch ihren Namen in $t erkannt
-- die beiden Varianten des CIC werden durch die Jahresangabe in $f unterschieden (1917 / 1983)
+- alle drei Codices werden durch ihren Namen in 110 $t erkannt
+- die beiden Varianten des CIC werden durch die Jahresangabe in 110 $f unterschieden (1917 / 1983)
 - die einzelnen Paragraphen stehen in $p
 
 
@@ -94,7 +92,7 @@ Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p790,1-2 <
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1044,2,2 <br>
 
 3. CCEO (Beispiel §1087,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
-Marc Struktur: 130 0$aCodex canonum ecclesiarum orientalium$p1087,2 <br>
+Marc Struktur: 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium$p1087,2 <br>
 
 Zusammenfassung:
 - die Teile eines Paragraphen werden mit KOMMATA abgetrennt
