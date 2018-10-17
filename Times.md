@@ -26,3 +26,15 @@ Prognose
 * 689 01$Azgnd$aKirchengeschichte 300-638
 * 689 01$Azgnd$aKirchengeschichte Anfänge-1600
 * 689 02$Azgnd$aGeschichte 3000 v.Chr.-332 v.Chr. > https://www.ixtheo.de/Record/075973588
+* 689 02$Az$2gnd$aGeschichte 100 v.Chr. - 100 n.Chr.
+
+Ixtheo:
+689 	0 	1 	|q z  |2 gnd  |a Geistesgeschichte Anfänge-1950  
+siehe https://www.ixtheo.de/Record/068604890#details
+689 01$Az$2gnd$aGeistesgeschichte Anfänge-1950
+selber Datensatz in der WinIBW
+
+## Fremddaten
+600 10$aHerodian dynasty 37 B.C.-ca. 100 A.D$xHerodian dynasty 37 B.C.-ca. 100 A.D
+630 00$aBible$xHistory$xBible$x586 B.C.-70 A.D
+650 0$aJews$xHistory$x586 B.C.-70 A.D
