@@ -36,7 +36,7 @@ Beispiel für eine Zeitsuche <br>
 809 $a116180000 $b116480000 $2timesearch_classic
 
 ## Einbindung von Konkordanzen
-1. Um verbal in den GND Daten enthaltene Werktitel eindeutig in den Zahlencode integrieren zu können werden in einer Konkordanz die Zuordnungen vorgenommen
+1. Um verbal in den GND Daten enthaltene Werktitel eindeutig in den Zahlencode integrieren zu können, werden in einer Konkordanz die Zuordnungen vorgenommen
 
 Beispiel Bibel <br>
 https://github.com/ubtue/ub_tools/blob/master/cpp/data/books_of_the_bible_to_code.map
