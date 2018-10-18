@@ -44,7 +44,7 @@ Beispiel im SWB: PPN 435546643
 **4262 Forschungsdaten zu!427489261!Paleogene pollen and spores as a tool for quantitative paleoclimate reconstructions** <br>
 4700 IMD-Felder und 1131 maschinell ergänzt <br>
 
-**PICA: 4262 Forschungsdaten <br>**
+**PICA: 4261 Forschungsdaten <br>**
 **Marc: 787 08$iForschungsdaten**
 
 Beispiel im SWB: PPN 427407494
