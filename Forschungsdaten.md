@@ -1,4 +1,4 @@
-Forschungsdaten können in den Bibliographien IxTheo, RelBib und KrimDok nachgewiesen werden, wenn sie im Verbundkatalog des SWB katalogisiert sind.
+Forschungsdaten aus dem Verbundkatalog des SWB können in den Bibliographien IxTheo, RelBib und KrimDok nachgewiesen werden
 ## Selektionskriterien
 PICA <br>
 1131 !469182156!_Forschungsdaten_ <br>
