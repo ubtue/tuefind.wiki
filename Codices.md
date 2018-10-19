@@ -19,8 +19,8 @@ Einführende Informationen:
 Normiert sind folgende Varianten:
 1. Codex als Ganzes
 1. Teile eines Codex
-1. Einzelne Paragraphen eines Codex
-1. Teile von einzelnen Paragraphen
+1. Einzelne Canones eines Codex
+1. Teile von einzelnen Canones/Paragraphen
 
 ### Codex als Ganzes
 1. CIC 1917 (Info in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2078&SRT=RLV&TRM=CIC+1917&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
