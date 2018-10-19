@@ -108,7 +108,7 @@ Analog zur Bibelstellensuche wird für die Codices-Suche der verbale String im G
 Codex-Name | Canon | Pars 1 | Pars 2
 
 **Stellen-Anzahl** (insgesamt 9-stellig): <br>
-Codes-Name: einstellig (1) <br>
+Codex-Name: einstellig (1) <br>
 Canon: vierstellig (4) <br>
 Pars 1: zweistellig (2) <br> 
 Pars 2: zweistellig (2) <br>
