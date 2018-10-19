@@ -105,7 +105,7 @@ Zusammenfassung:
 Analog zur Bibelstellensuche wird für die Codices-Suche der verbale String im GND-Normsatz in eine numerische Zahlenfolge übersetzt.
 
 **Syntax**
-Codex-Name | Paragraph | Pars 1 | Pars 2
+Codex-Name | Canon | Pars 1 | Pars 2
 
 **Stellen-Anzahl** (insgesamt 9-stellig): <br>
 Codes-Name: einstellig (1) <br>
