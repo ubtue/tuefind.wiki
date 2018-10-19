@@ -1,5 +1,5 @@
 ## Rechtsquellen 
-Im Kirchenrecht gibt es drei Rechtsquellen, deren Paragraphen als Werktitel in der GND normiert sind:
+Im Kirchenrecht gibt es drei Rechtsquellen, deren Canones als Werktitel in der GND normiert sind:
 
 1. Codex Iuris Canonici (CIC) 1917 <br>
    = Gesetzbuch der römisch-katholischen Kirche, Fassung von 1917
