@@ -40,7 +40,7 @@ Zusammenfassung:
 
 
 ### Teile eines Codex
-1. CIC 1917 (Beispiel §§1-86 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=8/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155940490&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+1. CIC 1917 (Beispiel cc. 1-86 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=8/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155940490&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: <br>
 110 2 $aKatholische Kirche$tCodex iuris canonici$f1917$p1-86 <br>
 410 2 $aKatholische Kirche$tCodex iuris canonici$f1917$pLiber 1 <br>
@@ -48,55 +48,55 @@ Marc Struktur: <br>
 
 **Bemerkung 1**: die verbalen Umschreibungen (Verweisungsformen) im Marcfeld 410 $p entsprechen den Perikopentitel in der Bibelstellensuche. Sie sind momentan nicht einheitlich vorhanden, wir sollten das aber mitbedenken. D.h. wenn einer als Suche eingibt "CIC17 Liber 1" dann wird die Suche "CIC17 1-86" ausgeführt.
 
-2. CIC 1983 (Beispiel §§1-1551 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=9/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4689943-1&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+2. CIC 1983 (Beispiel cc. 1-1551 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=9/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4689943-1&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1-1551 <br>
 
-3. CCEO (Beispiel §§1-322 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=10/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4391445-7&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+3. CCEO (Beispiel cc. 1-322 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=10/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=4391445-7&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium$p1-322 <br>
 
 Zusammenfassung:
 - alle drei Codices werden durch ihren Namen in 110 $t erkannt
 - die beiden Varianten des CIC werden durch die Jahresangabe in 110 $f unterschieden (1917 / 1983)
-- die Bereiche der gezählten Paragraphen stehen in $p
+- die Bereiche der gezählten Canones stehen in $p
 
 ***
 
-### Einzelne Paragraphen eines Codex
-1. CIC 1917 (Beispiel §214 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=4/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800230&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+### Einzelne Canones eines Codex
+1. CIC 1917 (Beispiel c. 214 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=4/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800230&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1917$p214 <br>
 
-2. CIC 1983 (Beispiel §951 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=3/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126756393&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+2. CIC 1983 (Beispiel c. 951 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=3/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126756393&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p951 <br>
 
-3. CCEO (Beispiel §157 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137334738&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY)) <br>
+3. CCEO (Beispiel c. 157 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1//CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137334738&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50&COOKIE=U998,Pbszgast,I17,B0728+,SY,NRecherche-DB,D2.104,Eece8db36-0,A,H,R193.197.31.15,FY)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium$p157 <br>
 
 Zusammenfassung:
 - alle drei Codices werden durch ihren Namen in 110 $t erkannt
 - die beiden Varianten des CIC werden durch die Jahresangabe in 110 $f unterschieden (1917 / 1983)
-- die einzelnen Paragraphen stehen in $p
+- die einzelnen Canones stehen in $p
 
 
 ***
-### Teile eines Paragraphen (Pars)
+### Teile eines Canon (Pars)
 1. CIC 1917 (kein Beispiel vorhanden)
 
 2. CIC 1983 <br>
-- Beispiel §401,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=5/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155969332&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
+- Beispiel c. 401,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=5/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155969332&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p401,2 <br>
 
-- Beispiel §790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
+- Beispiel c. 790, 1-2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=11/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1126753122&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p790,1-2 <br>
 
-- Beispiel §1044,2,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800265&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
+- Beispiel c. 1044,2,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1155800265&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex iuris canonici$f1983$p1044,2,2 <br>
 
-3. CCEO (Beispiel §1087,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
+3. CCEO (Beispiel c. 1087,2 in der [OGND](http://swb.bsz-bw.de/DB=2.104/SET=1/TTL=1/CMD?retrace=0&trm_old=&ACT=SRCHA&IKT=2999&SRT=RLV&TRM=1137243856&MATCFILTER=N&MATCSET=N&NOABS=Y&SHRTST=50)) <br>
 Marc Struktur: 110 2 $aKatholische Kirche$tCodex canonum ecclesiarum orientalium$p1087,2 <br>
 
 Zusammenfassung:
-- die Teile eines Paragraphen werden mit KOMMATA abgetrennt
-- es gibt bis zu zwei Teilebenen. Siehe Bsp §1044,2,2
+- die Teile eines Canon/Paragraphen werden mit KOMMATA abgetrennt
+- es gibt bis zu zwei Teilebenen. Siehe Bsp c. 1044,2,2
 - es können Bereiche der Teile vorkommen, erkennbar an -
 
 ***
@@ -109,7 +109,7 @@ Codex-Name | Paragraph | Pars 1 | Pars 2
 
 **Stellen-Anzahl** (insgesamt 9-stellig): <br>
 Codes-Name: einstellig (1) <br>
-Paragraph: vierstellig (4) <br>
+Canon: vierstellig (4) <br>
 Pars 1: zweistellig (2) <br> 
 Pars 2: zweistellig (2) <br>
 
