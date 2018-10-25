@@ -1,40 +1,68 @@
 **in Progress**
+# Zeitaspekte
+## Zeitschlagwörter
+Für die verbale Sacherschließung von Zeitaspekten werden Zeitschlagwörter verwendet, die durch Jahreszahlen erweitert werden können.
+Zeitschlagwörter sind nicht normiert, sondern werden unverknüpft als Text im Titel abgelegt.
 
-Zeitaspekte in Normdaten
-Epochenbezeichnungen wie „Mittelalter“, „Barock“, „Roman- tik“ etc. sind im Feld 548 der Datensätze33 stets mit einer genauen Jahresangabe versehen, welche die zeitliche Gültigkeit der Begriffe definiert. Sie werden in der GND als Sach- schlagwörter erfasst und sind dort mit Verwendungshinweisen als solche gekennzeich- net.
+Folgende Zeitschlagwörter gibt es: <br>
+Geschichte <br>
+Geistesgeschichte <br>
+Ideengeschichte <br>
+Kirchengeschichte <br>
+Sozialgeschichte <br>
+Vor- und Frühgeschichte <br>
+Weltgeschichte <br>
+Prognose <br>
 
-Auch die sogenannten „Historischen Einzelereignisse“ werden als Sachschlagwörter erfasst. Bei diesen Entitäten kann zusätzlich zur Zeitangabe im Feld 548 auch im Feld 150 der bevorzugten Benennung eine Datumsangabe vorhanden sein (z. B. „Punischer Krieg 218 v. Chr.–201 v. Chr.“), was deren besondere Relevanz in diesen Fällen hervorhebt.
-
-Bei den Personenschlagwörtern werden die Lebensdaten, sollten diese unbekannt sein, die Wirkungsdaten, beziehungsweise bei Herrschern die Regierungszeit erfasst
-
-Bei Geografika allgemein, und insbesondere auch bei historischen, also nicht mehr existierenden Geografika kann, beziehungsweise sollte eine Zeitangabe erfasst werden. Dies gilt laut RSWK auch für „Sachschlagwörter, die einen eingrenzbaren enge- ren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, sowie Bauwerke, soweit deren Erbauungszeit klar definiert ist
-
-Sachschlagwörter
-Für die verbale Sacherschließung von Zeitaspekten in der Schlagwortfolge sind sogenann- te Zeitschlagwörter vorgesehen. 
-Zeitschlagwörter werden unverknüpft als Text im Titel abgelegt.
-
-Als Zeitschlagwörter gelten „Geschichte“, die zugelasse- nen Komposita mit „-geschichte“ sowie „Prognose“ und gegebenenfalls deren Erweite- rung durch Jahreszahlen. Sie erhalten den Indikator „z“
-Geschichte
-Geistesgeschichte
-Ideengeschichte
-Kirchengeschichte
-Sozialgeschichte
-Vor- und Frühgeschichte
-Weltgeschichte
-Prognose
+**Beispiele**
 
 * 689 01$Azgnd$aKirchengeschichte 300-638
 * 689 01$Azgnd$aKirchengeschichte Anfänge-1600
 * 689 02$Azgnd$aGeschichte 3000 v.Chr.-332 v.Chr. > https://www.ixtheo.de/Record/075973588
 * 689 02$Az$2gnd$aGeschichte 100 v.Chr. - 100 n.Chr.
 
-Ixtheo:
-689 	0 	1 	|q z  |2 gnd  |a Geistesgeschichte Anfänge-1950  
-siehe https://www.ixtheo.de/Record/068604890#details
-689 01$Az$2gnd$aGeistesgeschichte Anfänge-1950
-selber Datensatz in der WinIBW
+Problemanzeige: <br>
+Zeitaspekte, die den Beginn mit "Anfänge" angeben, wobei oftmals der konkrete Anfang zeitlich nicht benannt werden kann.
 
-## Fremddaten
-600 10$aHerodian dynasty 37 B.C.-ca. 100 A.D$xHerodian dynasty 37 B.C.-ca. 100 A.D
-630 00$aBible$xHistory$xBible$x586 B.C.-70 A.D
-650 0$aJews$xHistory$x586 B.C.-70 A.D
+Beispiele:
+689 01$Azgnd$aKirchengeschichte Anfänge-1600 <br>
+689 01$Az$2gnd$aGeistesgeschichte Anfänge-1950 <br>
+
+
+## Zeitaspekte in Normdaten
+### Sachschlagwörter
+1. Epochenbezeichnungen <br>
+Epochenbezeichnungen werden in der GND normiert als Sachschlagwörter erfasst.
+
+Beispiele: <br>
+`150 $aMittelalter` <br>
+`548 $a500-15004:datb$wr$iZeitraum` <br>
+
+`150 $aBarock` <br>
+`450 $aBarockzeit` <br>
+`450 $aBarockzeitalter` <br>
+`548 $a1570-17504:datb$wr$iZeitraum` <br>
+
+2. Historischen Einzelereignisse
+Historischen Einzelereignisse werden in der GND normiert als Sachschlagwörter erfasst.
+
+Beispiel <br>
+`150 $aPunischer Kriegg:218 v. Chr.-201 v. Chr.` <br>
+`450 $aZweiter Punischer Krieg`<br>
+`451 $aKarthago$xRömisches Reich$xKriegg:218 v. Chr.-201 v. Chr.` <br>
+`548 $a218 v. Chr.-201 v. Chr.4:datb$wr$iZeitraum` <br>
+
+Die Zeitangaben stehen immer im Marcfeld 548 $a
+Diese Angaben können für das Zeitretrieval genutzt werden
+
+### Personenschlagwörter
+Bei Personenschlagwörtern werden die erfasst:<br>
+Lebensdaten<br>
+Wirkungsdaten<br>
+Regierungszeit (bei Herrschern)
+
+Diese Angaben momentan nicht für das Zeitretrieval nutzen!
+
+### Weitere Schlagwörter
+Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, Bauwerke können einen Zeitaspekt enthalten.
+Diese Angaben momentan nicht für das Zeitretrieval nutzen!
