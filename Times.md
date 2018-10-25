@@ -14,7 +14,7 @@ Vor- und Frühgeschichte <br>
 Weltgeschichte <br>
 Prognose <br>
 
-**Beispiele**
+**Beispiele** <br>
 PPN  [37155313X](https://www.ixtheo.de/Record/37155313X) <br>
 689 01$Az$2gnd$aKirchengeschichte 300-638 <br>
 _Achtung: <br>_
@@ -59,6 +59,7 @@ Umsetzungsregel:
 
 Beispiel: <br>
 PPN des Normdatensatzes: 209142537 <br>
+PPN [508400783](https://www.ixtheo.de/Record/508400783) <br>
 150 $aUrchristentum <br>
 450 $aKirchengeschichte 30-100 <br>
 
@@ -109,3 +110,24 @@ Diese Angaben momentan nicht für das Zeitretrieval nutzen!
 ### Weitere Schlagwörter
 Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, Bauwerke können einen Zeitaspekt enthalten. <br>
 Diese Angaben momentan nicht für das Zeitretrieval nutzen!
+
+***
+## Codices-Suche
+
+Übersetzung der Zeitangaben in eine numerische, positive Zahlenfolge
+
+Es darf im Algorithmus keine negativen Zeitangaben geben. <br>
+Off-Set: 10000000 (in Worten 10 Mio)
+
+Beispiel: <br>
+
+
+**Syntax**
+Jahr | Monat | Tag
+
+**Stellen-Anzahl** (insgesamt 12-stellig): <br>
+Jahr: achtstellig (8) <br>
+Monat: zweistellig (2) <br>
+Tag: zweistellig (2) <br> 
+
+Beispiele <br>
