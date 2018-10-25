@@ -52,7 +52,7 @@ Beispiel <br>
 `451 $aKarthago$xRömisches Reich$xKriegg:218 v. Chr.-201 v. Chr.` <br>
 `548 $a218 v. Chr.-201 v. Chr.4:datb$wr$iZeitraum` <br>
 
-Die Zeitangaben stehen immer im Marcfeld 548 $a
+Die Zeitangaben stehen immer im Marcfeld 548 $a <br>
 Diese Angaben können für das Zeitretrieval genutzt werden
 
 ### Personenschlagwörter
