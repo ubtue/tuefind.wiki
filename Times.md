@@ -117,7 +117,7 @@ Diese Angaben momentan nicht für das Zeitretrieval nutzen!
 Übersetzung der Zeitangaben in eine numerische, positive Zahlenfolge
 
 Es darf im Algorithmus keine negativen Zeitangaben geben. <br>
-Off-Set: 10000000 (in Worten 10 Mio)
+Off-Set: 10.000.000 (in Worten 10 Mio)
 
 Beispiel: <br>
 
