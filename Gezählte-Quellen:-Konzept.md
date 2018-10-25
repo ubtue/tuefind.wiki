@@ -24,7 +24,7 @@ Um die Bibelstellensuche auf weitere gezählte Quellen auszudehnen, müssen die 
 * Ein weiteres Unterfeld kennzeichnet das Bezugssystem
 
 Struktur: <br>
-809 $aNUMERISCHER_CODE_START $bNUMERISCHER_CODE_END $Bezugssystem
+809 $aNUMERISCHER_CODE_START $bNUMERISCHER_CODE_END $2Bezugssystem
 
 Beispiel für die Bibelstellensuche <br>
 809 $a10005012 $b10005013 $2bibelsearch
