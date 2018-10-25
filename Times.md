@@ -2,7 +2,7 @@
 # Zeitaspekte in Schlagwörtern
 ## Zeitschlagwörter
 Für die verbale Sacherschließung von Zeitaspekten werden Zeitschlagwörter verwendet, die durch Jahreszahlen erweitert werden können.
-Zeitschlagwörter sind nicht normiert, sondern werden unverknüpft als Text im Titel abgelegt.
+Zeitschlagwörter sind nicht normiert, sondern werden unverknüpft als Text abgelegt.
 
 Folgende Zeitschlagwörter gibt es: <br>
 Geschichte <br>
@@ -15,54 +15,97 @@ Weltgeschichte <br>
 Prognose <br>
 
 **Beispiele**
+PPN  [37155313X](https://www.ixtheo.de/Record/37155313X) <br>
+689 01$Az$2gnd$aKirchengeschichte 300-638 <br>
+_Achtung: <br>_
+_Im internformat des IxTheo sieht Marc so aus:<br>_
+_689 	0 	1 	|q z  |2 gnd  |a Kirchengeschichte 300-638 <br>_
+_Bitte prüfen, in welchem Unterfeld z ausgeliefert wird!_
 
-* 689 01$Azgnd$aKirchengeschichte 300-638
-* 689 01$Azgnd$aKirchengeschichte Anfänge-1600
-* 689 02$Azgnd$aGeschichte 3000 v.Chr.-332 v.Chr. > https://www.ixtheo.de/Record/075973588
-* 689 02$Az$2gnd$aGeschichte 100 v.Chr. - 100 n.Chr.
+PPN [343668238](https://www.ixtheo.de/Record/343668238) <br>
+689 02$Az$2gnd$aGeschichte 586 v. Chr.-70 n. Chr <br>
+
+PPN  [480416443](https://www.ixtheo.de/Record/480416443) <br>
+689 12$Az$2gnd$aGeschichte 538 v. Chr.-135 <br>
+gemeint ist 538 v.Chr - 135 n.Chr <br>
+Regel: wenn die zweite Zahl keine Kennzeichnung hat, dann ist n.Chr gemeint
+
+PPN [075973588](https://www.ixtheo.de/Record/075973588) <br>
+689 01$Az$2gnd$aGeschichte 3000 v. Chr.-332 v. Chr. <br>
+
+PPN [036444421](https://ixtheo.de/Record/036444421) <br>
+689 00$Ds$0(DE-588)4030720-7$0(DE-576)208988815$2gnd$aKirchengeschichte <br>
+689 01$Az$2gnd$aAnfänge-1600 <br>
+_Achtung <br>_
+_Vermutlich ist es ein Erfassungsfehler, wenn die Zeitangabe in zwei 689 Felder aufgeteilt ist. Bitte aber auswerten, wenn in 689 $a (unter der Bedingung $Az und $2gnd) eine Zeitangabe ohne Zeitschlagwort steht_
+
+PPN [363990739](https://ixtheo.de/Record/363990739) <br>
+689 01$Az$2gnd$aKirchengeschichte Anfänge-1600 <br>
 
 Problemanzeige: <br>
 Zeitaspekte, die den Beginn mit "Anfänge" angeben, wobei oftmals der konkrete Anfang zeitlich nicht benannt werden kann.
 
-Beispiele:
-689 01$Azgnd$aKirchengeschichte Anfänge-1600 <br>
-689 01$Az$2gnd$aGeistesgeschichte Anfänge-1950 <br>
+Kirchengeschichte Anfänge soll mit 0 ersetzt werden <br>
+Anfänge-1600 == 0-1600
+
+Umsetzungsregel:
+1. Zeitangaben derZeitschlagwörter in 689 $a unter der Bedingung $Az und $2gnd
 
 
-## Zeitaspekte in Normdaten
+## Zeitaspekte in Normdaten (GND)
 ### Sachschlagwörter
-1. Epochenbezeichnungen <br>
-Epochenbezeichnungen werden in der GND normiert als Sachschlagwörter erfasst.
+
+1. Sachschlagwörter mit Zeitangabe in Verweisungsform 450 <br>
+
+Beispiel: <br>
+PPN des Normdatensatzes: 209142537 <br>
+150 $aUrchristentum <br>
+450 $aKirchengeschichte 30-100 <br>
+
+2. Epochenbezeichnungen <br>
 
 Beispiele: <br>
-`150 $aMittelalter` <br>
-`548 $a500-15004:datb$wr$iZeitraum` <br>
+PPN des Normdatensatzes: 209607793 <br>
+PPN [506115968](https://www.ixtheo.de/Record/506115968) <br>
+150 $aMittelalter <br>
+548 $a500-1500$94:datb$wr$iZeitraum <br>
 
-`150 $aBarock` <br>
-`450 $aBarockzeit` <br>
-`450 $aBarockzeitalter` <br>
-`548 $a1570-17504:datb$wr$iZeitraum` <br>
+PPN des Normdatensatzes: 208856447 <br>
+PPN [511950470](https://www.ixtheo.de/Record/511950470) <br>
+150 $aBarock <br>
+450 $aBarockzeit <br>
+450 $aBarockzeitalter <br>
+548 $a1570-1750$94:datb$wr$iZeitraum <br>
 
-2. Historischen Einzelereignisse
-Historischen Einzelereignisse werden in der GND normiert als Sachschlagwörter erfasst.
+2. Historische Einzelereignisse <br>
 
-Beispiel <br>
-`150 $aPunischer Kriegg:218 v. Chr.-201 v. Chr.` <br>
-`450 $aZweiter Punischer Krieg`<br>
-`451 $aKarthago$xRömisches Reich$xKriegg:218 v. Chr.-201 v. Chr.` <br>
-`548 $a218 v. Chr.-201 v. Chr.4:datb$wr$iZeitraum` <br>
+Beispiele <br>
+PPN des Normdatensatzes: 209564482 <br>
+PPN [086455370](https://www.ixtheo.de/Record/086455370) <br>
+150 $aPunischer Krieg$9g:218 v. Chr.-201 v. Chr. <br>
+450 $aZweiter Punischer Krieg <br>
+451 $aKarthago$xRömisches Reich$xKrieg$9g:218 v. Chr.-201 v. Chr. <br>
+548 $a218 v. Chr.-201 v. Chr.$94:datb$wr$iZeitraum <br>
 
-Die Zeitangaben stehen immer im Marcfeld 548 $a <br>
-Diese Angaben können für das Zeitretrieval genutzt werden
+PPN des Normdatensatzes: 20970036X <br>
+150 $aPaläolithikum <br>
+450 $aÄltere Steinzeit <br>
+450 $aAltsteinzeit <br>
+548 $av3000000-v10000$94:datb$wr$iZeitraum <br>
+gemeint ist 3000000 v.Chr - 10000 v.Chr
+
+Umsetzungsregel:
+1. Zeitangaben der Zeitschlagwörter in 450
+2. Zeitangaben 548 $a <br>
+Achtung; verschiedene Auszeichnungen der Zeitintervalle vor und nach Christus!
 
 ### Personenschlagwörter
 Bei Personenschlagwörtern werden die erfasst:<br>
 Lebensdaten<br>
 Wirkungsdaten<br>
-Regierungszeit (bei Herrschern)
-
+Regierungszeit (bei Herrschern) <br>
 Diese Angaben momentan nicht für das Zeitretrieval nutzen!
 
 ### Weitere Schlagwörter
-Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, Bauwerke können einen Zeitaspekt enthalten.
+Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, Bauwerke können einen Zeitaspekt enthalten. <br>
 Diese Angaben momentan nicht für das Zeitretrieval nutzen!
