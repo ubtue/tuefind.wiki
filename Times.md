@@ -117,10 +117,12 @@ Diese Angaben momentan nicht für das Zeitretrieval nutzen!
 Übersetzung der Zeitangaben in eine numerische, positive Zahlenfolge
 
 Es darf im Algorithmus keine negativen Zeitangaben geben. <br>
-Off-Set: 10.000.000 (in Worten 10 Mio)
+Off-Set: 10.000.000 (in Worten: 10 Millionen)
 
-Beispiel: <br>
-
+Berechnung: <br>
+Zeitangabe vor Christus
+218 v. Chr = -218 + 10.000.000 = 9.999.782
+2018 n. Chr = 2018 + 10.000.000 = 10.002.018
 
 **Syntax**
 Jahr | Monat | Tag
@@ -131,3 +133,12 @@ Monat: zweistellig (2) <br>
 Tag: zweistellig (2) <br> 
 
 Beispiele <br>
+218 v.Chr - 201 v.Chr > 09999782|00|00-09999799|00|00
+538 v.Chr - 135 n.Chr > 09999462|00|00-10000135|00|00
+300 n.Chr - 638 n.Chr > 10000300|00|00-10000638|00|00
+5000 v.Chr > 09995000|00|00-09995000|00|00
+1964 n.Chr > 10001964|00|00-10001964|00|00
+01.01.1950 > 10001950|01|01-10001950|01|01
+25./26.12.2018 > 10002018|12|25-1000201826
+
+
