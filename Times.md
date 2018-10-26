@@ -46,7 +46,7 @@ Problemanzeige: <br>
 Zeitaspekte, die den Beginn mit "Anfänge" angeben, wobei oftmals der konkrete Anfang zeitlich nicht benannt werden kann.
 
 Kirchengeschichte Anfänge soll mit 0 ersetzt werden <br>
-Anfänge-1600 == 0-1600
+Anfänge-1600 == 1-1600
 
 Umsetzungsregel:
 1. Zeitangaben derZeitschlagwörter in 689 $a unter der Bedingung $Az und $2gnd
