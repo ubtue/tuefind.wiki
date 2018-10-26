@@ -27,7 +27,7 @@ Struktur: <br>
 809 $aNUMERISCHER_CODE_START $bNUMERISCHER_CODE_END $2Bezugssystem
 
 Beispiel für die Bibelstellensuche <br>
-809 $a10005012 $b10005013 $2bibelsearch
+809 $a10005012 $b10005013 $2biblesearch
 
 Beispiel für die Canon-Suche <br>
 809 $a204010200 $b204010200 $2canonsearch_CIC83
