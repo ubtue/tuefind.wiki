@@ -121,7 +121,7 @@ Off-Set: 10.000.000 (in Worten: 10 Millionen)
 
 Berechnung: <br>
 Zeitangabe vor Christus
-218 v. Chr = -218 + 10.000.000 = 9.999.782
+218 v. Chr = -218 + 10.000.000 = 9.999.782 <br>
 2018 n. Chr = 2018 + 10.000.000 = 10.002.018
 
 **Syntax**
