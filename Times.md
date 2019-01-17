@@ -45,7 +45,7 @@ PPN [363990739](https://ixtheo.de/Record/363990739) <br>
 Problemanzeige: <br>
 Zeitaspekte, die den Beginn mit "Anfänge" angeben, wobei oftmals der konkrete Anfang zeitlich nicht benannt werden kann.
 
-Kirchengeschichte Anfänge soll mit 0 ersetzt werden <br>
+Kirchengeschichte Anfänge soll mit 30 ersetzt werden <br>
 Anfänge-1600 == 30-1600
 
 Umsetzungsregel:
