@@ -1,4 +1,3 @@
-**in Progress**
 # Zeitaspekte in Schlagwörtern
 ## Zeitschlagwörter
 Für die verbale Sacherschließung von Zeitaspekten werden Zeitschlagwörter verwendet, die durch Jahreszahlen erweitert werden können.
@@ -45,11 +44,11 @@ PPN [363990739](https://ixtheo.de/Record/363990739) <br>
 Problemanzeige: <br>
 Zeitaspekte, die den Beginn mit "Anfänge" angeben, wobei oftmals der konkrete Anfang zeitlich nicht benannt werden kann.
 
-Kirchengeschichte Anfänge soll mit 30 ersetzt werden <br>
+Beim Zeitschlagwort Kirchengeschichte soll "Anfänge" mit 30 ersetzt werden <br>
 Anfänge-1600 == 30-1600
 
 Umsetzungsregel:
-1. Zeitangaben derZeitschlagwörter in 689 $a unter der Bedingung $Az und $2gnd
+1. Zeitangaben der Zeitschlagwörter in 689 $a unter der Bedingung $Az und $2gnd
 
 
 ## Zeitaspekte in Normdaten (GND)
@@ -101,7 +100,7 @@ Umsetzungsregel:
 Achtung; verschiedene Auszeichnungen der Zeitintervalle vor und nach Christus!
 
 ### Personenschlagwörter
-Bei Personenschlagwörtern werden die erfasst:<br>
+Bei Personenschlagwörtern werden erfasst:<br>
 Lebensdaten<br>
 Wirkungsdaten<br>
 Regierungszeit (bei Herrschern) <br>
@@ -139,6 +138,8 @@ Beispiele <br>
 5000 v.Chr > 09995000|00|00-09995000|00|00 <br>
 1964 n.Chr > 10001964|00|00-10001964|00|00 <br>
 01.01.1950 > 10001950|01|01-10001950|01|01 <br>
-25./26.12.2018 > 10002018|12|25-1000201826 <br>
+25./26.12.2018 > 10002018|12|25-10002018|12|26 <br>
+
+Achtung: | wird nur hier verwendet, damit die Zahl lesbar bleibt. Im Programm gibt es keine Trenner in den Zahlen <br>
 
 
