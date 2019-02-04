@@ -41,8 +41,8 @@
 * Auslösen einer Bestellung, wenn Buch über Fernleihe nicht erhältlich (PDA Funktion)
 
 ## Feedback + Formulare
-Funktioniert die Feedback-Funktion?
-Funktioniert der Anschaffungsvorschlag?
+* Funktioniert die Feedback-Funktion?
+* Funktioniert der Anschaffungsvorschlag?
 
 ## Personalisierte Services
 * Anlegen eines Konto mit Passwort
