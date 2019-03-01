@@ -1,10 +1,16 @@
 Die Daten von IxTheo, RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugskriterien verwendet.
 
 ### Abzugskriterien IxTheo
-* 0575 mteo                     == Titel mit Abrufzeichen „mteo“ in Kategorie 0575 im Titelsatz 
-* 5056 0; 1                     == Titel mit SSG-Nummer 0 und/oder 1 in Kategorie 5056 im Titelsatz
+* 5056 enthält 0 und/oder 1 und/oder 6,22 <br>
+und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
+* 0575 ist mit mteo belegt <br>
+und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
-Um (selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
+Nach der Migration der Daten aus Innsbruck zusätzlich<br>
+* 0575 ist mit BIIN, KALD oder GIRA belegt <br>
+und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
+
+Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
 
 ### Abzugskriterien RelBib
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
