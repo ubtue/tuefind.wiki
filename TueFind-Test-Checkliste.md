@@ -56,3 +56,7 @@
 * Favoritenliste
 * Abo-Liste
 * Gespeicherte Suchen
+
+## Piwik/Matomo
+* Snippet richtig eingebunden?
+* Verweis auf korrekte Site-ID?
