@@ -60,3 +60,6 @@
 ## Piwik/Matomo
 * Snippet richtig eingebunden?
 * Verweis auf korrekte Site-ID?
+
+## Sonstiges
+* Quicklinks
