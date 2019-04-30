@@ -1,1 +1,1 @@
-# Zusammenführung von gedruckten und elektronsichen Gesamtaufnahmen
+# Zusammenführung von gedruckten und elektronischen Gesamtaufnahmen
