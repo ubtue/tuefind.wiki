@@ -121,13 +121,6 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <td>065</td>
 <td>065 $a[Wert] $2sswd</td>
 </tr>
-<tr>
-<td>7</td>
-<td>SSG-Kennzeichen für den Alten Orient</td>
-<td>6,22</td>
-<td>5056</td>
-<td>084 $a[Wert] $2ssgn</td>
-</tr>
 </table>
 
 ## Abzugskriterien RelBib
