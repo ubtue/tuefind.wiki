@@ -1,4 +1,4 @@
-Die Daten von IxTheo, RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugskriterien verwendet.
+Die Daten von IxTheo (einschließlich sämtlicher Derivate), RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugskriterien verwendet.
 
 ## Abzugskriterien IxTheo
 * 5056 enthält 0 und/oder 1 und/oder 6,22 <br>
@@ -14,24 +14,121 @@ Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszu
 
 ### Abzugskriterien Bibelwissenschaften
 Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur bibelwissenschaftliche Titel anbieten zu können.
-1. Abrufzeichen: BIIN
-2. IxTheo-Klassen: H*
-3. DDC Klassen: 22*
-4. RVK Klassen: BC*
-5. Basisklassifikation: 11.3* und/oder 11.4*
-6. Titel, die mit einem Normsatz verknüpft sind, der die GND Systematik 3.2* enthält
-7. SSG-Kennzeichen für den Alten Orient: 6.22
+<table>
+<tr>
+<th>Nr.</th>
+<th>Selektionskriterium</th>
+<th>Wert</th>
+<th>Pica</th>
+<th>Marc</th>
+</tr>
+<td>1</td>
+<td>Abrufzeichen</td>
+<td>BIIN</td>
+<td>0575</td>
+<td>935 $a[Wert]</td>
+<tr>
+<td>2</td>
+<td>IxTheo-Klassen</td>
+<td>H*</td>
+<td>6700</td>
+<td>LOK 936ln[Wert]</td>
+</tr>
+<tr>
+<td>3</td>
+<td>DDC Klassen</td>
+<td>22*</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>RVK Klassen</td>
+<td>BC*</td>
+<td>5090</td>
+<td>084 $a[Wert] $2rvk</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Basisklassifikation (BK)</td>
+<td>11.3* oder<br> 11.4*</td>
+<td>5301-5309</td>
+<td>936 bk $a[Wert]</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
+<td>3.2*</td>
+<td>065</td>
+<td>065 $a[Wert] $2sswd</td>
+</tr>
+<tr>
+<td>7</td>
+<td>SSG-Kennzeichen für den Alten Orient</td>
+<td>6,22</td>
+<td>5056</td>
+<td>084 $a[Wert] $2ssgn</td>
+</tr>
+</table>
 
 ### Abzugskriterien Kirchenrecht
 Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur auf das Kirchenrecht bezogene wissenschaftliche Titel anbieten zu können.
-1. Abrufzeichen: KALD
-2. IxTheo-Klassen: S*
-3. DDC Klassen: 262.91-262.94
-4. DDC Klassen für Kirchenrecht anderer Konfessionen: 262.98*
-5. RVK Klassen: BR*
-6. Basisklassifikation: 86.97
-7. Titel, die mit einem Normsatz verknüpft sind, der die GND Systematik 7.13 enthält
-
+<table>
+<tr>
+<th>Nr.</th>
+<th>Selektionskriterium</th>
+<th>Wert</th>
+<th>Pica</th>
+<th>Marc</th>
+</tr>
+<td>1</td>
+<td>Abrufzeichen</td>
+<td>KALD</td>
+<td>0575</td>
+<td>935 $a[Wert]</td>
+<tr>
+<td>2</td>
+<td>IxTheo-Klassen</td>
+<td>S*</td>
+<td>6700</td>
+<td>LOK 936ln[Wert]</td>
+</tr>
+<tr>
+<td>3</td>
+<td>DDC Klassen</td>
+<td>262.91-262.94 oder<br> 262.98*</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>RVK Klassen</td>
+<td>BR*</td>
+<td>5090</td>
+<td>084 $a[Wert] $2rvk</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Basisklassifikation (BK)</td>
+<td>86.97</td>
+<td>5301-5309</td>
+<td>936 bk $a[Wert]</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
+<td>7.13</td>
+<td>065</td>
+<td>065 $a[Wert] $2sswd</td>
+</tr>
+<tr>
+<td>7</td>
+<td>SSG-Kennzeichen für den Alten Orient</td>
+<td>6,22</td>
+<td>5056</td>
+<td>084 $a[Wert] $2ssgn</td>
+</tr>
+</table>
 
 ## Abzugskriterien RelBib
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
