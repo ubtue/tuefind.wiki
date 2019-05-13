@@ -11,7 +11,7 @@ Teilweise in der GND normierte Daten; in der Regel aber nicht-normierte Daten
 
 
 ## Umsetzungsprinzip
-1. Die Zuweisungen zu einem Bezugswerk (z.B. ein bestimmtes Buch der Bibel, Canon eines Rechtswerkes oder einer Zeitspanne) und die Zählungen in den GND-Normdaten oder in nicht normierten Feldern werden in numerische Codes übersetzt
+1. Die Zuweisungen zu einem Bezugswerk (z.B. ein bestimmtes Buch der Bibel, Canon eines Rechtswerkes oder eine Zeitspanne) und die Zählungen in den GND-Normdaten oder in nicht normierten Feldern werden in numerische Codes übersetzt
 2. Die numerischen Codes und das Bezugssystem werden in einem freien Marcfeld* im Titelsatz hinterlegt
 3. Ein Algorithmus steuert die Suche und das Ranking der Treffer
 
