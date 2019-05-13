@@ -51,7 +51,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <tr>
 <td>5</td>
 <td>Basisklassifikation (BK)</td>
-<td>11.3* oder<br> 11.4*</td>
+<td>11.3* und/oder<br> 11.4*</td>
 <td>5301-5309</td>
 <td>936 bk $a[Wert]</td>
 </tr>
@@ -83,7 +83,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 </tr>
 <td>1</td>
 <td>Abrufzeichen</td>
-<td>KALD oder<br> DAKA</td>
+<td>KALD und/oder<br> DAKA</td>
 <td>0575</td>
 <td>935 $a[Wert]</td>
 <tr>
@@ -96,7 +96,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>3</td>
 <td>DDC Klassen</td>
-<td>262.91-262.94 oder<br> 262.98*</td>
+<td>262.91-262.94 und/oder<br> 262.98*</td>
 <td></td>
 <td></td>
 </tr>
