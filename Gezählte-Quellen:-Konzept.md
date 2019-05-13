@@ -1,3 +1,5 @@
+Autor: Martin Faßnacht
+
 ## Gezählte Quellen
 Die Normdaten der GND enthalten Daten, die Zählungen aufweisen, die im Kontext einer Suche im IxTheo relevant sind:
 
