@@ -1,6 +1,6 @@
 Die Daten von IxTheo, RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugskriterien verwendet.
 
-### Abzugskriterien IxTheo
+## Abzugskriterien IxTheo
 * 5056 enthält 0 und/oder 1 und/oder 6,22 <br>
 und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 * 0575 ist mit mteo belegt <br>
@@ -12,7 +12,28 @@ und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
 Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
 
-### Abzugskriterien RelBib
+### Abzugskriterien Bibelwissenschaften
+Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur bibelwissenschaftliche Titel anbieten zu können.
+1. Abrufzeichen: BIIN
+2. IxTheo-Klassen: H*
+3. DDC Klassen: 22*
+4. RVK Klassen: BC*
+5. Basisklassifikation: 11.3* und/oder 11.4*
+6. Titel, die mit einem Normsatz verknüpft sind, der die GND Systematik 3.2* enthält
+7. SSG-Kennzeichen für den Alten Orient: 6.22
+
+### Abzugskriterien Kirchenrecht
+Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur auf das Kirchenrecht bezogene wissenschaftliche Titel anbieten zu können.
+1. Abrufzeichen: KALD
+2. IxTheo-Klassen: S*
+3. DDC Klassen: 262.91-262.94
+4. DDC Klassen für Kirchenrecht anderer Konfessionen: 262.98*
+5. RVK Klassen: BR*
+6. Basisklassifikation: 86.97
+7. Titel, die mit einem Normsatz verknüpft sind, der die GND Systematik 7.13 enthält
+
+
+## Abzugskriterien RelBib
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
 
 Die Felder sind in Marc angegeben:
@@ -32,7 +53,7 @@ Für die Anzeige in den Facetten wird folgende Untermenge der IxTheo-Notation au
 Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass danach etwas Beliebiges kommen darf. 
 
 
-### Abzugskriterien KrimDok
+## Abzugskriterien KrimDok
 * 5056 2,1                      == Titel mit SSG-Nummer 2,1 in Kategorie 5056 im Titelsatz
 * 0575 mkri                     == Titel mit Abrufzeichen „mkri“ in Kategorie 0575 im Titelsatz 
 
