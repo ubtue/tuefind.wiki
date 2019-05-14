@@ -41,12 +41,12 @@ Beispiel für eine Zeitsuche <br>
 1. Um verbal in den GND Daten enthaltene Werktitel eindeutig in den Zahlencode integrieren zu können, werden in einer Konkordanz die Zuordnungen vorgenommen
 
 Beispiel Bibel <br>
-https://github.com/ubtue/ub_tools/blob/master/cpp/data/books_of_the_bible_to_code.map
+https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/books_of_the_bible_to_code.map
 
 2. Um mehrsprachige Eingaben machen zu können oder bei Vorhandensein von Verweisungen (Synonymen), aber auch zum Abgleich komplizierter Zuordnungen, werden Konkordanztabellen hinterlegt, um immer dasselbe Suchergebnis zu erhalten.
 
 Beispiel Bibel <br>
-https://github.com/ubtue/ub_tools/blob/master/cpp/data/books_of_the_bible_to_canonical_form.map
+https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/books_of_the_bible_to_canonical_form.map
 
 ## Umsetzung im Discoverysystem
 Damit der Algorithmus für gezählte Quellen im Discoverysystem aktiviert wird, muss der Nutzer eine Auswahl treffen. Zwei prinzipielle Möglichkeiten sind denkbar:
