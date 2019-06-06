@@ -27,9 +27,14 @@ Die Startseite wurde über einen eigenen ContentBlock realisiert (neu seit VuFin
 Die Startseite ließ sich leider nicht über die normalen "content" Seiten realisieren, da diese immer ein Container-Element einfügen, was das Layout der Panels auf der Home-Seite sowie den Hintergrund zerstören würde.
 
 Panels enthalten in der Regel Links auf Statische Seiten, die wie folgt generiert werden:
+
 `<?=$this->url('content-page', ['page' => $page_id]) ?>`
 
 Manche Unterseiten enthalten jedoch weitere Panels. Diese sind ebenfalls unter static abgelegt. Hierfür wird ein anderer Link verwendet:
-'/?subpage=' . $page_id
+
+`'/?subpage=' . $page_id`
 
 Dies ist notwendig, damit die Unterpanels ebenfalls über den Home ContentBlock Mechanismus dargestellt werden. 
+
+## Modularisierung
+Verschiedene Templates wurden im Vergleich zu bootstrap3 weiter modularisiert (insbesondere in tuefind2), z.B. die Searchbox. Hier wurden die "pills", also die Buttons unterhalb des Suchfeldes modularisiert, damit nur diese Buttons überschrieben werden können. Mit dem Searchbox "extensions" Template wurden z.B. die RelBib News (Aktuelles in eigener Sache) umgesetzt.
