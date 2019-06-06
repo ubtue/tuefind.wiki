@@ -17,7 +17,7 @@ Die Hierarchie wird nicht nur über die "extends"-Direktive in der theme.config.
 # Statische Seiten (z.B. A-Z oder Hilfstexte)
 Alleinstehende statische Seiten sind unter <theme>/templates/content/ abgelegt. Bei krimdok2 gibt es z.B. manche Seiten nur in einer Sprache (Beispiel "news.phtml"). Da in krimdok2 nur Deutsch und Englisch verfügbar sind, sind die Templates auch direkt z.B. "faq_de.phtml" und "faq_en.phtml" benannt.
 
-Bei RelBib jedoch kam die Sprache Französisch hinzu. Da momentan noch keine französischen Übersetzungen der statischen Seiten vorhanden sind, soll die Englische Seite angezeigt werden. Dies wird erreicht, indem das englische Template az.B. als "browse.phtml" angelegt wird und das Deutsche als "browse_de.phtml".
+Bei RelBib jedoch kam die Sprache Französisch hinzu. Da momentan noch keine französischen Übersetzungen der statischen Seiten vorhanden sind, soll die Englische Seite angezeigt werden. Dies wird erreicht, indem das englische Template z.B. als "browse.phtml" angelegt wird und das Deutsche als "browse_de.phtml".
 
 # Dynamische Seitenteile
 Diese befinden sich unter <theme>/templates/static/<sprache>, da sie sich so besser einbinden lassen.
