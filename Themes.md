@@ -10,7 +10,8 @@ relbib           ixtheo2   krimdok2
                     |
                  relbib2
 ```
-Aber ixtheo2, relbib2 and krimdok2 haben zusätzlich einige symlinks zu ixtheo, relbib und krimdok.
+Aber ixtheo2 und relbib2 haben momentan noch zusätzlich einige symlinks zu ixtheo und relbib, da ja das alte ixtheo-Template immer noch live ist.
+
 Die Hierarchie wird nicht nur über die "extends"-Direktive in der theme.config.php gesteuert, sondern auch über die "@import"-Direktive in der zugehörigen compiled.less.
 
 # Statische Seiten (z.B. A-Z oder Hilfstexte)
