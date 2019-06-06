@@ -11,6 +11,7 @@ relbib           ixtheo2   krimdok2
                  relbib2
 ```
 Aber ixtheo2, relbib2 and krimdok2 haben zusätzlich einige symlinks zu ixtheo, relbib und krimdok.
+Die Hierarchie wird nicht nur über die "extends"-Direktive in der theme.config.php gesteuert, sondern auch über die "@import"-Direktive in der zugehörigen compiled.less.
 
 # Statische Seiten (z.B. A-Z oder Hilfstexte)
 Alleinstehende statische Seiten sind unter <theme>/templates/content/ abgelegt. Bei krimdok2 gibt es z.B. manche Seiten nur in einer Sprache (Beispiel "news.phtml"). Da in krimdok2 nur Deutsch und Englisch verfügbar sind, sind die Templates auch direkt z.B. "faq_de.phtml" und "faq_en.phtml" benannt.
