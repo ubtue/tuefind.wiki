@@ -1,3 +1,5 @@
+Autor: Martin Faßnacht
+
 # Zeitaspekte in Schlagwörtern
 ## Zeitschlagwörter
 Für die verbale Sacherschließung von Zeitaspekten werden Zeitschlagwörter verwendet, die durch Jahreszahlen erweitert werden können.
