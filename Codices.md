@@ -1,3 +1,5 @@
+Autor: Martin Faßnacht
+
 ## Rechtsquellen 
 Im Kirchenrecht gibt es drei Rechtsquellen, deren Canones als Werktitel in der GND normiert sind:
 
