@@ -127,14 +127,14 @@ Suche nach Titeln, die mit dem Codex als Ganzes verschlagwortet sind<br>
 1. Eingabe: CCEO > Suche nach 300000000-399999999 <br>
 
 Suche nach Titeln, die mit einem Bereich des Codex verschlagwortet sind<br>
-1. Eingabe: CIC17 1-86 > Suche nach 100010000-100860000 <br>
-1. Eingabe: CIC83 1-1551 > Suche nach 200010000-215510000 <br>
-1. Eingabe: CCEO 1-322 > Suche nach 300010000-303220000 <br>
+1. Eingabe: CIC17 1-86 > Suche nach 100010000-100869999 <br>
+1. Eingabe: CIC83 1-1551 > Suche nach 200010000-215519999 <br>
+1. Eingabe: CCEO 1-322 > Suche nach 300010000-303229999 <br>
 
 Suche nach Titeln, die mit einem einzelnen Paragraphen verschlagwortet sind<br>
-1. Eingabe: CIC17 214 > Suche nach 102140000-102140000 <br>
-1. Eingabe: CIC83 951 > Suche nach 209510000-209510000 <br>
-1. Eingabe: CCEO 157 > Suche nach 301570000-301570000 <br>
+1. Eingabe: CIC17 214 > Suche nach 102140000-102149999 <br>
+1. Eingabe: CIC83 951 > Suche nach 209510000-209519999 <br>
+1. Eingabe: CCEO 157 > Suche nach 301570000-301579999 <br>
 
 Suche nach Titeln, die mit Teilen eines einzelnen Paragraphen verschlagwortet sind<br>
 1. Eingabe: CIC83 401,2 > Suche nach 204010200-204010200 <br>
