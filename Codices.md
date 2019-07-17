@@ -137,9 +137,9 @@ Suche nach Titeln, die mit einem einzelnen Paragraphen verschlagwortet sind<br>
 1. Eingabe: CCEO 157 > Suche nach 301570000-301579999 <br>
 
 Suche nach Titeln, die mit Teilen eines einzelnen Paragraphen verschlagwortet sind<br>
-1. Eingabe: CIC83 401,2 > Suche nach 204010200-204010200 <br>
-1. Eingabe: CIC83 790,1-2 > Suche nach 207900100-207900200 <br>
+1. Eingabe: CIC83 401,2 > Suche nach 204010200-204010299 <br>
+1. Eingabe: CIC83 790,1-2 > Suche nach 207900100-207900299 <br>
 1. Eingabe: CIC83 1044,2,2 > Suche nach 210440202-210440202 <br>
-1. Eingabe: CCEO 1087,2 > Suche nach 310870200-310870200 <br>
+1. Eingabe: CCEO 1087,2 > Suche nach 310870200-310870299 <br>
 
 
