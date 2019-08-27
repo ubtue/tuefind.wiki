@@ -2,8 +2,12 @@
 
 Die Felder die für die Zusammenführung berrücksichtigt werden sind zur Zeit (22.08.19) 775, 776, 780 und 785.
 
-Beim Zusammenführen der Felder werden drei Typen unterschieden:
+Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
-1) Normale Wiederholfelder.  Bei denen werden Felder aus allen zusammengeführten Datensätzen übernommen.  Duplikate werden eliminiert.
+1) Kontrollfelder: Hier wird, bis auf Feld 005, einfach eines der Ursprungsfelder übernommen.  Bei 005 wird das alphanumerisch größere genommen.
 
-2) Normale Nichtwiederholfelder 
+2) Normale Wiederholfelder: Bei denen werden Felder aus allen zusammengeführten Datensätzen übernommen.  Duplikate werden eliminiert.
+
+3) Normale Nichtwiederholfelder: Hier werden die Inhalte, falls verschieden, mittels einem Semikolon kombiniert und "(electronic)" oder "(print)" in Klammern, je nach Herkunft, hinzugefügt.
+
+4) Felder mit Sonderbehandlung:
