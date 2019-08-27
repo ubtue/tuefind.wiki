@@ -4,7 +4,7 @@ Die Felder die für die Zusammenführung berrücksichtigt werden sind zur Zeit (
 
 Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
-0. Vor dem Zusammenführen werden eventuell vorhandene 260er-Felder in 264er-Felder umbenannt.
+1. Vor dem Zusammenführen werden eventuell vorhandene 260er-Felder in 264er-Felder umbenannt.
 
 1. Kontrollfelder: Hier wird, bis auf Feld 005, einfach eines der Ursprungsfelder übernommen.  Bei 005 wird das alphanumerisch größere genommen.
 
