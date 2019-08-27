@@ -8,6 +8,6 @@ Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
 2) Normale Wiederholfelder: Bei denen werden Felder aus allen zusammengeführten Datensätzen übernommen.  Duplikate werden eliminiert.
 
-3) Normale Nichtwiederholfelder: Hier werden die Inhalte, falls verschieden, mittels einem Semikolon kombiniert und "(electronic)" oder "(print)" in Klammern, je nach Herkunft, hinzugefügt.
+3) Normale Nichtwiederholfelder: Hier werden die Inhalte, falls verschieden, mittels einem Semikolon kombiniert und "(electronic)" oder "(print)" in Klammern, je nach Herkunft, hinzugefügt.  Hierbei wird auf der Basis von individuellen Unterfeldern vorgegangen.
 
 4) Felder mit Sonderbehandlung:
