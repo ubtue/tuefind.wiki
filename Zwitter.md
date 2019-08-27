@@ -13,5 +13,5 @@ Beim Zusammenführen der Felder werden vier Typen unterschieden:
 3) Normale Nichtwiederholfelder: Hier werden die Inhalte, falls verschieden, mittels einem Semikolon kombiniert und "(electronic)" oder "(print)" in Klammern, je nach Herkunft, hinzugefügt.  Hierbei wird auf der Basis von individuellen Unterfeldern vorgegangen.
 
 4) Felder mit Sonderbehandlung:
-  022er-Felder: Ein eventuell schon existierendes Unterfeld 2 wird gelöscht und dann wird im Unterfeld 2 "electronic" oder "print" eingetragen.
+0.0)  022er-Felder: Ein eventuell schon existierendes Unterfeld 2 wird gelöscht und dann wird im Unterfeld 2 "electronic" oder "print" eingetragen.
 
