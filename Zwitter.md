@@ -4,14 +4,14 @@ Die Felder die für die Zusammenführung berrücksichtigt werden sind zur Zeit (
 
 Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
-0) Vor dem Zusammenführen werden eventuell vorhandene 260er-Felder in 264er-Felder umbenannt.
+0. Vor dem Zusammenführen werden eventuell vorhandene 260er-Felder in 264er-Felder umbenannt.
 
-1) Kontrollfelder: Hier wird, bis auf Feld 005, einfach eines der Ursprungsfelder übernommen.  Bei 005 wird das alphanumerisch größere genommen.
+1. Kontrollfelder: Hier wird, bis auf Feld 005, einfach eines der Ursprungsfelder übernommen.  Bei 005 wird das alphanumerisch größere genommen.
 
-2) Normale Wiederholfelder: Bei denen werden Felder aus allen zusammengeführten Datensätzen übernommen.  Duplikate werden eliminiert.
+2. Normale Wiederholfelder: Bei denen werden Felder aus allen zusammengeführten Datensätzen übernommen.  Duplikate werden eliminiert.
 
-3) Normale Nichtwiederholfelder: Hier werden die Inhalte, falls verschieden, mittels einem Semikolon kombiniert und "(electronic)" oder "(print)" in Klammern, je nach Herkunft, hinzugefügt.  Hierbei wird auf der Basis von individuellen Unterfeldern vorgegangen.
+3. Normale Nichtwiederholfelder: Hier werden die Inhalte, falls verschieden, mittels einem Semikolon kombiniert und "(electronic)" oder "(print)" in Klammern, je nach Herkunft, hinzugefügt.  Hierbei wird auf der Basis von individuellen Unterfeldern vorgegangen.
 
-4) Felder mit Sonderbehandlung:
+4. Felder mit Sonderbehandlung:
   1. 022er-Felder: Ein eventuell schon existierendes Unterfeld 2 wird gelöscht und dann wird im Unterfeld 2 "electronic" oder "print" eingetragen.
 
