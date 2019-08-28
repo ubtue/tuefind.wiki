@@ -41,4 +41,8 @@ Der Link führt auf einen "restricted" Bereich.
 Der Link führt auf eine generelle Repositorienseite, nicht aber zum Aufsatz direkt.
 <br>Bsp: https://ixtheo.de/Record/1581528973
 
+### Problemanzeige 5
+Der Link führt zu Werbematerial.
+<br>Bsp: https://ixtheo.de/Record/1543062571
+
 
