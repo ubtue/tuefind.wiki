@@ -24,7 +24,7 @@ TODO:
 * Prüfen ob alphabetische Felder außer LOK (BIB, CAN, ...) korrekt behandelt werden
 * Prüfen ob wiederholbare Felder auch dann korrekt zusammengeführt werden wenn deren Inhalt nicht gleich ist (vermuteter Bug)
 * Beim Zusammenführen nicht-wiederholbarer Felder muss darauf geachtet werden, dass weitere Inhalte in verwandte wiederholbare Felder gespeichert werden, Beispiele:
-* * 100 => 700
-* * 110 => 710
-* * 111 => 711
+  * 100 => 700
+  * 110 => 710
+  * 111 => 711
 
