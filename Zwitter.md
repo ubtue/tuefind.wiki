@@ -27,4 +27,5 @@ TODO:
   * 100 => 700
   * 110 => 710
   * 111 => 711
+* Warum wird 260 in 264 geändert? Dokumentieren!
 
