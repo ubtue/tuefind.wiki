@@ -18,7 +18,7 @@ Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
 
 Weitere Hinweise:
-* Felder werden nur dann verglichen, wenn nicht nur der Tag sondern auch die Indikatoren gleich sind.
+* Bei nicht-wiederholbaren Feldern werden auch die Indikatoren berücksichtigt um zu ermitteln, ob ein Feld bereits existiert.
 
 TODO:
 * Prüfen ob alphabetische Felder außer LOK (BIB, CAN, ...) korrekt behandelt werden
