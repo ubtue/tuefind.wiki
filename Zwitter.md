@@ -16,3 +16,15 @@ Beim Zusammenführen der Felder werden vier Typen unterschieden:
     * 022er-Felder: Ein eventuell schon existierendes Unterfeld 2 wird gelöscht und dann wird im Unterfeld 2 "electronic" oder "print" eingetragen.  In den Unterfeldern 9 fügen wir den "Main Title" der jeweiligen urspünglichen Datensätze ein.
     * 264er-Felder: Diese werden gemergt falls die Unterfelder a und b identisch sind.
 
+
+Weitere Hinweise:
+* Felder werden nur dann verglichen, wenn nicht nur der Tag sondern auch die Indikatoren gleich sind.
+
+TODO:
+* Prüfen ob alphabetische Felder außer LOK (BIB, CAN, ...) korrekt behandelt werden
+* Prüfen ob wiederholbare Felder auch dann korrekt zusammengeführt werden wenn deren Inhalt nicht gleich ist (vermuteter Bug)
+* Beim Zusammenführen nicht-wiederholbarer Felder muss darauf geachtet werden, dass weitere Inhalte in verwandte wiederholbare Felder gespeichert werden, Beispiele:
+* * 100 => 700
+* * 110 => 710
+* * 111 => 711
+
