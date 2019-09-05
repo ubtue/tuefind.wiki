@@ -1,3 +1,5 @@
+Autor: Martin Faßnacht
+
 # Unpaywall (Impactstory) 
 
 Unpaywall spürt Open Access Inhalte in Repositorien oder auf Verlags-Websites auf.
