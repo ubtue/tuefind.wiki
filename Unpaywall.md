@@ -40,7 +40,7 @@ Der Link führt auf einen "restricted" Bereich.
 <br>Bsp: https://www.ixtheo.de/Record/1523172428
 
 ### Problemanzeige 4
-Der Link führt auf eine generelle Repositorienseite, nicht aber zum Aufsatz direkt.
+Der Link führt auf eine generelle Repositorienseite, nicht aber zum Titel direkt.
 <br>Bsp: https://ixtheo.de/Record/1581528973
 
 ### Problemanzeige 5
