@@ -10,7 +10,7 @@ Quelle: http://unpaywall.org/
 
 Funktioniert laut Angabe von unpaywall zu 98%. Bei Büchern sei die Rate schlechter.
 Wir kennzeichnen die Links im IxTheo deswegen als "Vermutlich kostenfreier Zugang / Presumably Free Access").
-<br>Im Marc21-Intern-Format werden die Titel im IxTheo in 856 mit $x unpaywall ausgezeichnet.
+<br>Im Marc21-Intern-Format werden die Titel im IxTheo/RelBib/KrimDok in 856 mit $x unpaywall ausgezeichnet.
 
 Funktionierendes Beispiel für einen Aufsatz:
 https://ixtheo.de/Record/1576155226
@@ -18,13 +18,22 @@ https://ixtheo.de/Record/1576155226
 Funktionierendes Beispiel für eine Monographie:
 https://ixtheo.de/Record/1639307796
 
-Auffinden von Titeln mit Links von unpaywall im IxTheo:
+Auffinden aller Titel mit Links von unpaywall in den drei Tübinger FIDs:
+1. IxTheo
 <br>https://ixtheo.de/Search/Results?lookfor=has_unpaywall_entry%3A1&type=AllFields&botprotect=
-<br>(Stand 28. August 2019: 4.491 Titel mit unpaywall Link).
+<br>(Stand 5. September 2019: 4.492 Titel mit unpaywall Link).
+2. RelBib
+<br>https://relbib.de/Search/Results?lookfor=has_unpaywall_entry%3A1&type=AllFields&botprotect=
+<br>(Stand 5. September 2019: 2.114 Titel mit unpaywall Link).
+3. KrimDok
+<br>https://krimdok.uni-tuebingen.de/Search/Results?lookfor=has_unpaywall_entry%3A1&type=AllFields&limit=20&botprotect=
+<br>(Stand 5. September 2019: 532 Titel mit unpaywall Link).
+
+
 
 ===========================
 
-## Problemanzeigen der Nutzung von unpaywall im IxTheo:
+## Problemanzeigen der Nutzung von unpaywall:
 
 ### Problemanzeige 1
 Der Link führt auf die kostenpflichtige Verlagsseite.
