@@ -9,8 +9,8 @@ Prinzip: Auffinden einer DOI und Rückgabe einer URL zur DOI.
 Quelle: http://unpaywall.org/
 
 Funktioniert laut Angabe von unpaywall zu 98%. Bei Büchern sei die Rate schlechter.
-Wir kennzeichnen die Links im IxTheo deswegen als "Vermutlich kostenfreier Zugang / Presumably Free Access").
-<br>Im Marc21-Intern-Format werden die Titel im IxTheo/RelBib/KrimDok in 856 mit $x unpaywall ausgezeichnet.
+Wir kennzeichnen die Links in den Bilbiographien deswegen als "Vermutlich kostenfreier Zugang / Presumably Free Access").
+<br>Im Marc21-Intern-Format werden die Titel mit unpaywall Link in 856 mit $x unpaywall ausgezeichnet.
 
 Funktionierendes Beispiel für einen Aufsatz:
 https://ixtheo.de/Record/1576155226
