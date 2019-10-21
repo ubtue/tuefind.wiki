@@ -6,7 +6,7 @@ Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
 0. Vor dem Zusammenführen werden eventuell vorhandene 260er-Felder in 264er-Felder umbenannt.
 
-1. Kontrollfelder: Hier wird, bis auf Feld 005, einfach eines der Ursprungsfelder übernommen.  Bei 005 wird das alphanumerisch größere genommen.
+1. Kontrollfelder: Hier wird, bis auf die Felder 005 und 008, einfach eines der Ursprungsfelder übernommen.  Bei 005 wird das alphanumerisch größere genommen.  Bei 008 wird das Feld mit dem größeren "Date 2" genommen.
 
 2. Normale Wiederholfelder: Bei denen werden Felder aus allen zusammengeführten Datensätzen übernommen.  Duplikate werden eliminiert.
 
