@@ -16,6 +16,7 @@ Beim Zusammenführen der Felder werden vier Typen unterschieden:
     * 022er-Felder: Ein eventuell schon existierendes Unterfeld 2 wird gelöscht und dann wird im Unterfeld 2 "electronic" oder "print" eingetragen.  In den Unterfeldern 9 fügen wir den "Main Title" der jeweiligen urspünglichen Datensätze ein.
     * 264er-Felder: Diese werden gemergt falls die Unterfelder a und b identisch sind.
 
+5. Lokaldaten: Diese befinden sich in LOK-Feldern.  Wir übernehmen alle LOK-Felder von den ursprünglichen Datensätzen.
 
 Weitere Hinweise:
 * Bei nicht-wiederholbaren Feldern werden auch die Indikatoren berücksichtigt um zu ermitteln, ob ein Feld bereits existiert.
