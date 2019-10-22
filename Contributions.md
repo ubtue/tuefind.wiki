@@ -2,7 +2,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 
 | # | Feature | Description  |  VuFind-Version  |
 |---|---|---|---|
-| 1 | SolrMarc | Performance optimizations for SolrMarc 3.0 | 3.1 |
+| 1 | SolrMarc performance optimizations | Compile the indexing specification once, and then apply that "compiled" version to each of the records that need indexing | 3.1 |
 | 2 | Disable Piwik cookies  | Avoid Piwik/Matomo cookies due to GDPR restrictions |  4.0  |
 | 3 | Email Address Verification  | Users need to verify their email address after registering (existing users at next login) |  6.0 |
 | 4 | URL shortener  | Generate shorter URLs when sending links to e.g. search results via email.  | 6.0  |
