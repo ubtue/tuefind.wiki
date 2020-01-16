@@ -6,7 +6,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 2 | Disable Piwik cookies  | Avoid Piwik/Matomo cookies due to GDPR restrictions |  4.0  |
 | 3 | Email Address Verification  | Users need to verify their email address after registering (existing users at next login) |  6.0 |
 | 4 | URL shortener  | Generate shorter URLs when sending links to e.g. search results via email.  | 6.0  |
-| 5 | Metadata Vocabularies  | Add HTML headers in core view, e.g. BEPress, DublinCore, Eprints, HighwirePress (for Google Scholar), PRISM  | 6.1 (still in development) |
+| 5 | Metadata Vocabularies  | Add HTML headers in core view, e.g. BEPress, DublinCore, Eprints, HighwirePress (for Google Scholar), PRISM  | 6.1 |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
