@@ -7,7 +7,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 3 | Email Address Verification  | Users need to verify their email address after registering (existing users at next login) |  6.0 |
 | 4 | URL shortener  | Generate shorter URLs when sending links to e.g. search results via email.  | 6.0  |
 | 5 | Metadata Vocabularies  | Add HTML headers in core view, e.g. BEPress, DublinCore, Eprints, HighwirePress (for Google Scholar), PRISM  | 6.1 |
-| 6 | URL Shortener redirect page optimizations | Use HTML Meta redirects instead of HTTP header if URL is longer than a threshold. | 6.1 |
+| 6 | URL shortener redirect optimizations | Use HTML Meta redirects instead of HTTP header if URL is longer than a threshold. | 6.1 |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
