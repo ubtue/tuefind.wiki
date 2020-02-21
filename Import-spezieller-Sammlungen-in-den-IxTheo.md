@@ -102,7 +102,7 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td></td>
 </tr>
 <tr>
-<td>16.01.2020</td>
+<td>15.01.2020</td>
 <td>ausstehend</td>
 <td>Update</td>
 <td>1739 Titel</td>
