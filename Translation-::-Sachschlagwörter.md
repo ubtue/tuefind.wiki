@@ -42,4 +42,5 @@ Die Übersetzungen werden im Feld 250 (Pica3) gespeichert und im Feld 750 (Marc2
 250 $T01$UHans%%会议中心$2IxTheo$Lchi$ZAF<br>
 
 **Beispiel aus WinIBW Darstellung mit MACS und IxTheo Übersetzungen**<br>
+https://user-images.githubusercontent.com/14169098/81229403-0c545d80-8ff0-11ea-9b85-ad15693efa82.png
 
