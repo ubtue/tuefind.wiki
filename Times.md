@@ -16,31 +16,31 @@ Weltgeschichte <br>
 Prognose <br>
 
 **Beispiele** <br>
-PPN  [37155313X](https://www.ixtheo.de/Record/37155313X) <br>
+PPN  [720285062](https://www.ixtheo.de/Record/720285062) <br>
 689 01$Az$2gnd$aKirchengeschichte 300-638 <br>
 _Achtung: <br>_
 _Im internformat des IxTheo sieht Marc so aus:<br>_
 _689 	0 	1 	|q z  |2 gnd  |a Kirchengeschichte 300-638 <br>_
 _Bitte prüfen, in welchem Unterfeld z ausgeliefert wird!_
 
-PPN [343668238](https://www.ixtheo.de/Record/343668238) <br>
+PPN [644602368](https://www.ixtheo.de/Record/644602368) <br>
 689 02$Az$2gnd$aGeschichte 586 v. Chr.-70 n. Chr <br>
 
-PPN  [480416443](https://www.ixtheo.de/Record/480416443) <br>
+PPN  [861431332](https://www.ixtheo.de/Record/861431332) <br>
 689 12$Az$2gnd$aGeschichte 538 v. Chr.-135 <br>
 gemeint ist 538 v.Chr - 135 n.Chr <br>
 Regel: wenn die zweite Zahl keine Kennzeichnung hat, dann ist n.Chr gemeint
 
-PPN [075973588](https://www.ixtheo.de/Record/075973588) <br>
+PPN [1602864101](https://www.ixtheo.de/Record/1602864101) <br>
 689 01$Az$2gnd$aGeschichte 3000 v. Chr.-332 v. Chr. <br>
 
-PPN [036444421](https://ixtheo.de/Record/036444421) <br>
+PPN [1618240684](https://ixtheo.de/Record/1618240684) <br>
 689 00$Ds$0(DE-588)4030720-7$0(DE-576)208988815$2gnd$aKirchengeschichte <br>
 689 01$Az$2gnd$aAnfänge-1600 <br>
 _Achtung <br>_
 _Vermutlich ist es ein Erfassungsfehler, wenn die Zeitangabe in zwei 689 Felder aufgeteilt ist. Bitte aber auswerten, wenn in 689 $a (unter der Bedingung $Az und $2gnd) eine Zeitangabe ohne Zeitschlagwort steht_
 
-PPN [363990739](https://ixtheo.de/Record/363990739) <br>
+PPN [1433990733](https://ixtheo.de/Record/1433990733) <br>
 689 01$Az$2gnd$aKirchengeschichte Anfänge-1600 <br>
 
 Problemanzeige: <br>
@@ -60,7 +60,7 @@ Umsetzungsregel:
 
 Beispiel: <br>
 PPN des Normdatensatzes: 209142537 <br>
-PPN [508400783](https://www.ixtheo.de/Record/508400783) <br>
+PPN [1640843515](https://www.ixtheo.de/Record/1640843515) <br>
 150 $aUrchristentum <br>
 450 $aKirchengeschichte 30-100 <br>
 
@@ -68,12 +68,12 @@ PPN [508400783](https://www.ixtheo.de/Record/508400783) <br>
 
 Beispiele: <br>
 PPN des Normdatensatzes: 209607793 <br>
-PPN [506115968](https://www.ixtheo.de/Record/506115968) <br>
+PPN [1576115968](https://www.ixtheo.de/Record/1576115968) <br>
 150 $aMittelalter <br>
 548 $a500-1500$94:datb$wr$iZeitraum <br>
 
 PPN des Normdatensatzes: 208856447 <br>
-PPN [511950470](https://www.ixtheo.de/Record/511950470) <br>
+PPN [103124378X](https://www.ixtheo.de/Record/103124378X) <br>
 150 $aBarock <br>
 450 $aBarockzeit <br>
 450 $aBarockzeitalter <br>
@@ -83,7 +83,7 @@ PPN [511950470](https://www.ixtheo.de/Record/511950470) <br>
 
 Beispiele <br>
 PPN des Normdatensatzes: 209564482 <br>
-PPN [086455370](https://www.ixtheo.de/Record/086455370) <br>
+PPN [1612216919](https://www.ixtheo.de/Record/1612216919) <br>
 150 $aPunischer Krieg$9g:218 v. Chr.-201 v. Chr. <br>
 450 $aZweiter Punischer Krieg <br>
 451 $aKarthago$xRömisches Reich$xKrieg$9g:218 v. Chr.-201 v. Chr. <br>
