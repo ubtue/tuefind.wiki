@@ -1,7 +1,7 @@
 Autor: Martin Faßnacht
 
 ## Gezählte Quellen
-Die Normdaten der GND enthalten Daten, die Zählungen aufweisen, die im Kontext einer Suche im IxTheo relevant sind:
+Die Normdaten der GND enthalten Daten, die Zählungen aufweisen und im Kontext einer Suche im IxTheo relevant sind:
 
 * Bibelstellen
 * Rechtskanones des CIC / CCEO
