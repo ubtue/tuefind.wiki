@@ -12,8 +12,8 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |TA-MARC-ixtheo-JJMMTT_o.tar.gz|/ixtheo           |täglich                  |Differenzabzug ohne Lokaldaten|
 |SA-MARC-ixtheo_hinweis-JJMMTT.tar.gz|/ixtheo     |wöchentlich              |Umschreibungen von Komposita-Schlagwörtern|
 |WA-MARCcomb-sekkor.tar.gz|/sekkor|wöchentlich|Sekundärkorrekturen (geänderte Normdaten ohne Änderung im Titel)|
-|LOEPPN-JJMMTT                 |/sekkor           |wöchentlich              |Löschlisten                |
-|LOEPPN_m-JJMMTT               |/ixtheo           |wöchentlich              |Liste der Datensätze die mit mtex getaggt sind|
+|LOEKXP-JJMMTT                 |/sekkor           |wöchentlich              |Löschlisten                |
+|LOEKXP_m-JJMMTT               |/ixtheo           |wöchentlich              |Liste der Datensätze die mit mtex getaggt sind|
 |Errors_ixtheo_JJMMTT          |/ixtheo           |täglich                  |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
 
 
@@ -32,7 +32,7 @@ Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite n
 
 ## Datenformate
 - Komplett- und Teilabzüge: Innerhalb der gezippten Tar-Archive finden sich jeweils drei Dateien mit dem Namenschema `.*[abc]001.raw` Dateien, die Marc21-Daten enthalten. Hierbei bezeichnet `a` die Titeldaten, und `b` und `c` Ausprägungen von Normdaten.
-- Der Aufbau der Löschlisten ist [hier](https://wiki.bsz-bw.de/doku.php?id=v-team:daten:datendienste:sekkor) dokumentiert.
+- Der Aufbau der Löschlisten ist [hier](https://wiki.k10plus.de/display/K10PLUS/Allgemeines+zur+Datenbereitstellung#AllgemeineszurDatenbereitstellung-L%C3%B6schungen) dokumentiert.
 - Die Normdatendifferenzabzüge enthalten Titel-, Norm- und Lokaldaten im Format `sekkor-.*.mrc`.
 
   
