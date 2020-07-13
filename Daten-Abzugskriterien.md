@@ -204,3 +204,5 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 </tr>
 </table>
 
+Bemerkung: die vom Kooperationspartner Max-Planck-Institut zur Erforschung von Kriminalität, Sicherheit und Recht, Freiburg (Fr085) für die KrimDok selektierten Titel werden durch durch das SSG Kennzeichen in 5056 2,1 abgezogen.
+
