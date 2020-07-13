@@ -155,3 +155,6 @@ ILN 2, ELN TUUBRC, Sigel 21/24  == Universität Tübingen, Juristisches Seminar
  
 ILN 2, ELN TUUBRE, Sigel 21/110 == Universität Tübingen, Institut für Kriminologie
 * Gesamtbestand des Instituts
+
+ILN 2075, ELN TUKRIM, Sigel 2619 == Universitätsbibliothek Tübingen, FID Kriminologie
+* Gesamtbestand des Fachinformationsdienstes
