@@ -151,7 +151,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <th>Pica</th>
 <th>Wert</th>
 <th>Selektionskriterium</th>
-<th>Auslieferung ...</th>
+<th>Auslieferung...</th>
 <th>Kommentar</th>
 </tr>
 <tr>
