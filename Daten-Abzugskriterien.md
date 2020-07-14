@@ -155,7 +155,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <th>Kommentar</th>
 </tr>
 <tr>
-<td colspan="5">Bestandsunabhängige Abzugskriterien</td>
+<td colspan="6">Bestandsunabhängige Abzugskriterien</td>
 </tr>
 <tr>
 <td>1</td>
@@ -182,7 +182,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>Gesamtbestand der ELN TUKRIM</td>
 </tr>
 <tr>
-<td colspan="5">Bestandsabhängige Abzugskriterien</td>
+<td colspan="6">Bestandsabhängige Abzugskriterien</td>
 </tr>
 </tr>
 <tr>
