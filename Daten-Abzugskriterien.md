@@ -174,8 +174,8 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>3</td>
 <td>-</td>
 <td>-</td>
-<td>ILN 2075, ELN TUKRIM, Sigel 2619 <br>(== UB Tübingen, FID Kriminologie)</td>
-<td>Gesamtbestand des FID</td>
+<td>ILN 2075, ELN TUKRIM, Sigel 2619 <br>(== FID Kriminologie)</td>
+<td>Bestandsunabhängige Titel für den FID</td>
 </tr>
 <tr>
 <td colspan="5">Bestandsabhängige Abzugskriterien</td>
@@ -185,22 +185,22 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>4</td>
 <td>8012</td>
 <td>krim</td>
-<td>Abrufzeichen<br>ILN 1, ELN TUUB, Sigel 21 <br>(== UB Tübingen)</td>
+<td>Abrufzeichen<br>ILN 2001, ELN TUUB, Sigel 21 <br>(== UB Tübingen)</td>
 <td>Lokales Selektionskriterium</td>
 </tr>
 <tr>
 <td>5</td>
 <td>8012</td>
 <td>krij</td>
-<td>Abrufzeichen<br>ILN 2, ELN TUUBRC, Sigel 21/24  <br>(== Bibliothek des Juristischen Seminars, Tübingen)</td>
+<td>Abrufzeichen<br>ILN 2002, ELN TUUBRC, Sigel 21/24  <br>(== Bibliothek des Juristischen Seminars, Tübingen)</td>
 <td>Lokales Selektionskriterium</td>
 </tr>
 <tr>
 <td>6</td>
 <td>-</td>
 <td>-</td>
-<td>ILN 2, ELN TUUBRE, Sigel 21/110  <br>(== Bibliothek des Institutes für Kriminologie, Tübingen)</td>
-<td>Gesamtbestand</td>
+<td>ILN 2002, ELN TUUBRE, Sigel 21/110  <br>(== Bibliothek des Institutes für Kriminologie, Tübingen)</td>
+<td>Gesamtbestand des Instituts</td>
 </tr>
 </table>
 
