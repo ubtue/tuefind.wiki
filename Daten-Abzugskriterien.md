@@ -196,7 +196,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>krim</td>
 <td>Abrufzeichen<br>ILN 2001, ELN TUUB, Sigel 21 <br>(== UB Tübingen)</td>
 <td>mit Lokalsatz</td>
-<td>Lokales Selektionskriterium</td>
+<td>Selektionskriterium im Lokalsatz</td>
 </tr>
 <tr>
 <td>5</td>
@@ -205,7 +205,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>krij</td>
 <td>Abrufzeichen<br>ILN 2002, ELN TUUBRC, Sigel 21/24  <br>(== Bibliothek des Juristischen Seminars, Tübingen)</td>
 <td>mit Lokalsatz</td>
-<td>Lokales Selektionskriterium</td>
+<td>Selektionskriterium im Lokalsatz</td>
 </tr>
 <tr>
 <td>6</td>
