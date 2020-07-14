@@ -151,6 +151,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <th>Pica</th>
 <th>Wert</th>
 <th>Selektionskriterium</th>
+<th>Auslieferung ...</th>
 <th>Kommentar</th>
 </tr>
 <tr>
@@ -161,6 +162,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>5056</td>
 <td>2,1</td>
 <td>SSG-Nummer</td>
+<td>ohne Lokalsatz</td>
 <td>Selektionskriterium im Titelsatz</td>
 </tr>
 <tr>
@@ -168,6 +170,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>0575</td>
 <td>mkri</td>
 <td>Abrufzeichen</td>
+<td>ohne Lokalsatz</td>
 <td>Selektionskriterium im Titelsatz</td>
 </tr>
 <tr>
@@ -175,7 +178,8 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>-</td>
 <td>-</td>
 <td>ILN 2075, ELN TUKRIM, Sigel 2619 <br>(== FID Kriminologie)</td>
-<td>Bestandsunabhängige Titel für den FID</td>
+<td>mit Lokalsatz</td>
+<td>Gesamtbestand der ELN TUKRIM</td>
 </tr>
 <tr>
 <td colspan="5">Bestandsabhängige Abzugskriterien</td>
@@ -186,6 +190,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>8012</td>
 <td>krim</td>
 <td>Abrufzeichen<br>ILN 2001, ELN TUUB, Sigel 21 <br>(== UB Tübingen)</td>
+<td>mit Lokalsatz</td>
 <td>Lokales Selektionskriterium</td>
 </tr>
 <tr>
@@ -193,6 +198,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>8012</td>
 <td>krij</td>
 <td>Abrufzeichen<br>ILN 2002, ELN TUUBRC, Sigel 21/24  <br>(== Bibliothek des Juristischen Seminars, Tübingen)</td>
+<td>mit Lokalsatz</td>
 <td>Lokales Selektionskriterium</td>
 </tr>
 <tr>
@@ -200,9 +206,16 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>-</td>
 <td>-</td>
 <td>ILN 2002, ELN TUUBRE, Sigel 21/110  <br>(== Bibliothek des Institutes für Kriminologie, Tübingen)</td>
+<td>mit Lokalsatz</td>
 <td>Gesamtbestand des Instituts</td>
 </tr>
+<tr>
+<td>7</td>
+<td>0575</td>
+<td>mkri</td>
+<td>Abrufzeichen<br>ILN 2041, ELN FR085, Sigel Frei 85  <br>(== Bibliothek des Max-Planck-Institutes zur Erforschung von <br>Kriminalität, Sicherheit und Recht, Freiburg)</td>
+<td>mit Lokalsatz</td>
+<td>Selektionskriterium im Titelsatz</td>
+</tr>
 </table>
-
-Bemerkung: die vom Kooperationspartner Max-Planck-Institut zur Erforschung von Kriminalität, Sicherheit und Recht, Freiburg (Fr085) für die KrimDok selektierten Titel werden durch das Abrufzeichen in 0575 mkri abgezogen.
 
