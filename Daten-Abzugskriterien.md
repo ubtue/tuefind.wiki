@@ -149,17 +149,19 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <tr>
 <th>Nr.</th>
 <th>Pica</th>
+<th>Marc</th>
 <th>Wert</th>
 <th>Selektionskriterium</th>
 <th>Auslieferung...</th>
 <th>Kommentar</th>
 </tr>
 <tr>
-<td colspan="6">Bestandsunabhängige Abzugskriterien</td>
+<td colspan="7">Bestandsunabhängige Abzugskriterien</td>
 </tr>
 <tr>
 <td>1</td>
 <td>5056</td>
+<td>084 $a[Wert] $2ssgn</td>
 <td>2,1</td>
 <td>SSG-Nummer</td>
 <td>ohne Lokalsatz</td>
@@ -168,6 +170,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <tr>
 <td>2</td>
 <td>0575</td>
+<td>935 $a[Wert]</td>
 <td>mkri</td>
 <td>Abrufzeichen</td>
 <td>ohne Lokalsatz</td>
@@ -177,17 +180,19 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>3</td>
 <td>-</td>
 <td>-</td>
+<td>-</td>
 <td>ILN 2075, ELN TUKRIM, Sigel 2619 <br>(== FID Kriminologie)</td>
 <td>mit Lokalsatz</td>
 <td>Gesamtbestand der ELN TUKRIM</td>
 </tr>
 <tr>
-<td colspan="6">Bestandsabhängige Abzugskriterien</td>
+<td colspan="7">Bestandsabhängige Abzugskriterien</td>
 </tr>
 </tr>
 <tr>
 <td>4</td>
 <td>8012</td>
+<td>LOK $0935 $a[Wert]</td>
 <td>krim</td>
 <td>Abrufzeichen<br>ILN 2001, ELN TUUB, Sigel 21 <br>(== UB Tübingen)</td>
 <td>mit Lokalsatz</td>
@@ -196,6 +201,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <tr>
 <td>5</td>
 <td>8012</td>
+<td>LOK $0935 $a[Wert]</td>
 <td>krij</td>
 <td>Abrufzeichen<br>ILN 2002, ELN TUUBRC, Sigel 21/24  <br>(== Bibliothek des Juristischen Seminars, Tübingen)</td>
 <td>mit Lokalsatz</td>
@@ -205,6 +211,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>6</td>
 <td>-</td>
 <td>-</td>
+<td>-</td>
 <td>ILN 2002, ELN TUUBRE, Sigel 21/110  <br>(== Bibliothek des Institutes für Kriminologie, Tübingen)</td>
 <td>mit Lokalsatz</td>
 <td>Gesamtbestand des Instituts</td>
@@ -212,6 +219,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <tr>
 <td>7</td>
 <td>0575</td>
+<td>935 $a[Wert]</td>
 <td>mkri</td>
 <td>Abrufzeichen<br>ILN 2041, ELN FR085, Sigel Frei 85  <br>(== Bibliothek des Max-Planck-Institutes zur Erforschung von <br>Kriminalität, Sicherheit und Recht, Freiburg)</td>
 <td>mit Lokalsatz</td>
