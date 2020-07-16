@@ -85,27 +85,33 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 </tr>
 <tr>
 <td>05.09.2018</td>
-<td>ausstehend</td>
+<td>10.07.2020</td>
 <td>Grundlieferung</td>
 <td></td>
 </tr>
 <tr>
 <td>15.01.2019</td>
-<td>ausstehend</td>
+<td>10.07.2020</td>
 <td>Update</td>
 <td></td>
 </tr>
 <tr>
 <td>16.07.2019</td>
-<td>ausstehend</td>
+<td>10.07.2020</td>
 <td>Update</td>
 <td></td>
 </tr>
 <tr>
 <td>15.01.2020</td>
-<td>ausstehend</td>
+<td>10.07.2020</td>
 <td>Update</td>
 <td>1739 Titel</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td>insgesamt ca. 15.000 Titel im <br><a href="https://www.ixtheo.de/Search/Results?lookfor=rs%3Absbo">IxTheo </a>aufrufen</td>
 </tr>
 </table>
 
