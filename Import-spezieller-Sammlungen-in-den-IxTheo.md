@@ -68,6 +68,24 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <tr><td>zy</td><td>5693</td><td>Zypern (hier: modernes und antikes Zypern)</td></tr>
 </table>
 
+## Abzugskriterien: Notationen
+<table>
+<tr>
+<td>Sache</td>
+<td>S:re OR S:rg</td>
+<td>AND</td>
+</tr>
+<tr>
+<td>Zeit</td>
+<td>alle Notationen  - OR (einschließlich keine Belegung)</td>
+<td>AND</td>
+</tr>
+<tr>
+<td>Geographikum</td>
+<td>G:so, si, hr, ba, sp, me, bg, ro, al, gr, zy, bz, tr, mo, cz, sk, pl, la, hu, oe, gu, ru, sb, ua, by, md, zs, kz, kg, tj, tm, zu, ka, ge, am, az, bk, lt, lv, ee, fi  - jeweils OR</td>
+<td></td>
+</tr>
+</table>
 
 ## Datenlieferungen
 _Grundlieferung_: Gesamtauszug der mit BSB-DDC erschlossenen Daten (unabhängig vom Erwerbungsdatum, also einschließlich älterer rückwirkend sacherschlossener Titel).
@@ -112,24 +130,5 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td></td>
 <td></td>
 <td>insgesamt ca. 15.000 Titel im <br><a href="https://www.ixtheo.de/Search/Results?lookfor=rs%3Absbo">IxTheo </a>aufrufen</td>
-</tr>
-</table>
-
-## Abzugskriterien: Notationen
-<table>
-<tr>
-<td>Sache</td>
-<td>S:re OR S:rg</td>
-<td>AND</td>
-</tr>
-<tr>
-<td>Zeit</td>
-<td>alle Notationen  - OR (einschließlich keine Belegung)</td>
-<td>AND</td>
-</tr>
-<tr>
-<td>Geographikum</td>
-<td>G:so, si, hr, ba, sp, me, bg, ro, al, gr, zy, bz, tr, mo, cz, sk, pl, la, hu, oe, gu, ru, sb, ua, by, md, zs, kz, kg, tj, tm, zu, ka, ge, am, az, bk, lt, lv, ee, fi  - jeweils OR</td>
-<td></td>
 </tr>
 </table>
