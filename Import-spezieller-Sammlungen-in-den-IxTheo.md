@@ -109,9 +109,9 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 </tr>
 <tr>
 <td>15.01.2019</td>
-<td>?</td>
+<td>10.07.2020</td>
 <td>Update</td>
-<td></td>
+<td>1077 Titel</td>
 </tr>
 <tr>
 <td>16.07.2019</td>
