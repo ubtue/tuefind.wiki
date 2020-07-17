@@ -105,7 +105,7 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td>05.09.2018</td>
 <td>10.07.2020</td>
 <td>Grundlieferung</td>
-<td></td>
+<td>14.503 Titel</td>
 </tr>
 <tr>
 <td>15.01.2019</td>
