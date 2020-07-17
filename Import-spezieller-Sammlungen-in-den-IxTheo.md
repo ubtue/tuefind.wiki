@@ -129,6 +129,6 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td></td>
 <td></td>
 <td></td>
-<td>insgesamt ca. 15.000 Titel im <br><a href="https://www.ixtheo.de/Search/Results?lookfor=rs%3Absbo">IxTheo </a>aufrufen</td>
+<td>insgesamt 18.839 Titel im <br><a href="https://www.ixtheo.de/Search/Results?lookfor=rs%3Absbo">IxTheo </a>aufrufen</td>
 </tr>
 </table>
