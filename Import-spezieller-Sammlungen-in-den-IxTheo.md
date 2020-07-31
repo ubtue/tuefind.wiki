@@ -115,7 +115,7 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 </tr>
 <tr>
 <td>16.07.2019</td>
-<td>?</td>
+<td>20.07.2020</td>
 <td>Update</td>
 <td>1.520 Titel</td>
 </tr>
