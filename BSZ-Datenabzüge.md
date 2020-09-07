@@ -10,7 +10,7 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |SA-MARC-ixtheo_o-JJMMTT.tar.gz|/ixtheo           |unregelmäßig, bzw. selten|Komplettabzug ohne Lokaldaten |
 |TA-MARC-ixtheo-JJMMTT.tar.gz  |/ixtheo           |täglich                  |Differenzabzug mit Lokaldaten |
 |TA-MARC-ixtheo-JJMMTT_o.tar.gz|/ixtheo           |täglich                  |Differenzabzug ohne Lokaldaten|
-|SA-MARC-ixtheo_hinweis-JJMMTT.tar.gz|/ixtheo     |wöchentlich              |Umschreibungen von Komposita-Schlagwörtern|
+|SA-MARC-ixtheo_hinweis-JJMMTT.tar.gz|/ixtheo     |unregelmäßig, bzw. selten|Umschreibungen von Komposita-Schlagwörtern|
 |WA-MARCcomb-sekkor.tar.gz|/sekkor|wöchentlich|Sekundärkorrekturen (geänderte Normdaten ohne Änderung im Titel)|
 |LOEKXP-JJMMTT                 |/sekkor           |wöchentlich              |Löschlisten                |
 |LOEKXP_m-JJMMTT               |/ixtheo           |wöchentlich              |Liste der Datensätze die mit mtex getaggt sind|
