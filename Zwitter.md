@@ -57,4 +57,5 @@ TODO:
   * 110 => 710
   * 111 => 711
 * Warum wird 260 in 264 geändert? Dokumentieren!
+* Beispiele: Suche nach "Church history and religious culture" und ZNW
 
