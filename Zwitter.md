@@ -1,6 +1,34 @@
 # Zusammenführung von gedruckten und elektronischen Gesamtaufnahmen
 
-Die Felder die für die Zusammenführung berrücksichtigt werden sind zur Zeit (22.08.19) 775, 776, 780 und 785.
+Die Felder, die für die Zusammenführung berücksichtigt werden, sind zur Zeit (22.08.19) 775, 776, 780 und 785.
+
+<table>
+<tr>
+<th>Marc</th>
+<th>Pica</th>
+<th>Erklärung</th>
+</tr>
+<tr>
+<td>775</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>776</td>
+<td>4243</td>
+<td>Parallelausgabe: Elektronisch <br>oder <br>Parallelausgabe: Druck</td>
+</tr>
+<tr>
+<td>780</td>
+<td>4244 |f|</td>
+<td>Vorgänger Titel</td>
+</tr>
+<tr>
+<td>785</td>
+<td>4244 |s|</td>
+<td>Fortsetzung Titel</td>
+</tr>
+</table>
 
 Beim Zusammenführen der Felder werden vier Typen unterschieden:
 
