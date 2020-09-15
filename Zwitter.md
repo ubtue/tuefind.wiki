@@ -9,11 +9,6 @@ Die Felder, die für die Zusammenführung berücksichtigt werden, sind zur Zeit 
 <th>Erklärung</th>
 </tr>
 <tr>
-<td>775</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
 <td>776</td>
 <td>4243</td>
 <td>Parallelausgabe: Elektronisch <br>oder <br>Parallelausgabe: Druck</td>
