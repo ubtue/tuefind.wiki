@@ -15,6 +15,12 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |LOEKXP-JJMMTT                 |/sekkor           |wöchentlich              |Löschlisten                |
 |LOEKXP_m-JJMMTT               |/ixtheo           |wöchentlich              |Liste der Datensätze die mit mtex getaggt sind|
 |Errors_ixtheo_JJMMTT          |/ixtheo           |täglich                  |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
+|SA-MARC-krimdok-JJMMTT.tar.gz  |/krimdok         |unregelmäßig, bzw. selten|Komplettabzug mit Lokaldaten  |
+|SA-MARC-krimdok_o-JJMMTT.tar.gz|/krimdok         |unregelmäßig, bzw. selten|Komplettabzug ohne Lokaldaten |
+|TA-MARC-krimdok-JJMMTT.tar.gz  |/krimdok         |wöchentlich              |Differenzabzug mit Lokaldaten |
+|TA-MARC-krimdok-JJMMTT_o.tar.gz|/krimdok         |wöchentlich              |Differenzabzug ohne Lokaldaten|
+|LOEKXP_k-JJMMTT                |/krimdok         |wöchentlich              |Liste der Datensätze die mit krex getaggt sind|
+|Errors_krimdok_JJMMTT          |/krimdok         |wöchentlich              |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
 
 
 (Der Grund, warum es sowohl SA- als auch TA-Abzüge mit und ohne Lokaldaten gibt, ist, dass das BSZ nicht gleichzeitig alle Datensätze, die unseren Auswahlkriteriem entsprechen, also sowohl solche, die zugeordnete Lokaldaten als auch solche, die im BSZ keine zugeordneten Lokaldaten haben, in einem Abzug erstellen kann.)
