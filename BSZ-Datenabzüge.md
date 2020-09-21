@@ -2,8 +2,6 @@ Unsere Projekte IxTheo (eingeschlossen das Projekt RelBib) und KrimDok benötige
 
 Die Abzüge werden durch automatische Prozesse, getriggert durch einen Cron-Eintrag ausgeführt. Das relevante Skript auf unserer Seite ist `fetch_marc_updates.py` dessen Konfigdatei `/usr/local/var/lib/tuelib/cronjobs/fetch_marc_updates.conf` heißt.
 
-Als Beispiel habe ich IxTheo ausgewählt:
-
 |Namensmuster                  |Server-Verzeichnis|Häufigkeit               |Bedeutung bzw. Inhalt         |
 |------------------------------|----------------- |-------------------------|------------------------------|
 |SA-MARC-ixtheo-JJMMTT.tar.gz  |/ixtheo           |unregelmäßig, bzw. selten|Komplettabzug mit Lokaldaten  |
@@ -17,8 +15,8 @@ Als Beispiel habe ich IxTheo ausgewählt:
 |Errors_ixtheo_JJMMTT          |/ixtheo           |täglich                  |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
 |SA-MARC-krimdok-JJMMTT.tar.gz  |/krimdok         |unregelmäßig, bzw. selten|Komplettabzug mit Lokaldaten  |
 |SA-MARC-krimdok_o-JJMMTT.tar.gz|/krimdok         |unregelmäßig, bzw. selten|Komplettabzug ohne Lokaldaten |
-|TA-MARC-krimdok-JJMMTT.tar.gz  |/krimdok         |wöchentlich              |Differenzabzug mit Lokaldaten |
-|TA-MARC-krimdok-JJMMTT_o.tar.gz|/krimdok         |wöchentlich              |Differenzabzug ohne Lokaldaten|
+|WA-MARC-krimdok-JJMMTT.tar.gz  |/krimdok         |wöchentlich              |Differenzabzug mit Lokaldaten |
+|WA-MARC-krimdok-JJMMTT_o.tar.gz|/krimdok         |wöchentlich              |Differenzabzug ohne Lokaldaten|
 |LOEKXP_k-JJMMTT                |/krimdok         |wöchentlich              |Liste der Datensätze die mit krex getaggt sind|
 |Errors_krimdok_JJMMTT          |/krimdok         |wöchentlich              |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
 
