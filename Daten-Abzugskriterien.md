@@ -229,4 +229,4 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 
 Bemerkung: auf die Abfrage des FID-Kennzeichens in Titeln der UB oder des Instituts für Kriminologie "FID-KRIM-DE-21" kann verzichtet werden, da immer auch ein lokales Abrufzeichen vorhanden ist oder es sich um Bestand von TUUBRE handelt.
 
-
+Titel, die mit 935a "krex" markiert sind, werden ausgeschlossen.
