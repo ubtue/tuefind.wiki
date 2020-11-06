@@ -6,6 +6,11 @@ und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 * 0575 ist mit mteo belegt <br>
 und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
+Titel ohne Kennzeichnung mit 5056 oder 0575 werden abgezogen, wenn in 
+folgenden Feldern Querverweise enthalten sind:<br>
+4120-4129 = MARC 776;<br>
+4160, 4180-4189, 4241 = MARC 773
+
 Nach der Migration der Daten aus Innsbruck zusätzlich<br>
 * 0575 ist mit BIIN, KALD oder GIRA belegt <br>
 und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
