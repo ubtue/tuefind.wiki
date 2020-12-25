@@ -51,9 +51,10 @@ https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/books_of_the_bib
 ## Umsetzung im Discoverysystem
 Damit der Algorithmus für gezählte Quellen im Discoverysystem aktiviert wird, muss der Nutzer eine Auswahl treffen. Zwei prinzipielle Möglichkeiten sind denkbar:
 1. Aktivieren eines bestimmten Suchaspektes <br>
-Verwirklicht bei der Bibelstellensuche, Codexsuche und Zeitsuche
+Verwirklicht für die Bibelstellensuche, Codexsuche und Zeitsuche <br>
+z.B. [Bibelstellensuche](https://www.ixtheo.de/Search/Results?lookfor=r%C3%B6m+5%2C1-5&type=BibleRangeSearch&limit=20&botprotect=)
 
 2. Eingabe des Suchaspektes im Suchschlitz vor dem Suchbegriff
-z.B. BIB, CIC, TIME
+z.B. BIB, CIC, TIME <br>
 (momentan nicht umgesetzt)
 
