@@ -6,3 +6,5 @@ Im Einzelnen:
 2. [books_of_the_bible_to_canonical_form.map](https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/books_of_the_bible_to_canonical_form.map)
 3. [books_of_the_bible_to_code.map](https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/books_of_the_bible_to_code.map)
 4. [pericopes_to_codes.map](https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/pericopes_to_codes.map)
+5. [SolrDefault.php](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/RecordDriver/SolrDefault.php#L191)<br>
+Anzeige der Bibelstellen (immer auf Englisch) in der Kurztitelanzeige. Dadurch kann der Nutzer die Relevanz-Sortierung nachvollziehen und bewerten
