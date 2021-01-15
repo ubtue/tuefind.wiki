@@ -51,6 +51,7 @@
 * per Email versenden
 * Favoriten
 * Exportmöglichkeiten
+** wird die DOI mit exportiert (seit VuFind 6,1: Add DOI to RIS export)
 
 ## Ihr Konto
 * Favoritenliste
