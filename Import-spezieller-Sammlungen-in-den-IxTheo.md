@@ -128,11 +128,11 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <tr>
 <td>24.07.2020</td>
 <td></td>
-<td>Update ausstehend</td>
-<td>1</td>
+<td>Update - Lieferung noch ausstehend</td>
+<td></td>
 </tr>
 <tr>
-<td>19.01.2020</td>
+<td>19.01.2021</td>
 <td></td>
 <td>Update ausstehend</td>
 <td>6.241 Titel</td>
