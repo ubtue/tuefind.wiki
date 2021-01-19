@@ -126,6 +126,18 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td>1.739 Titel</td>
 </tr>
 <tr>
+<td>24.07.2020</td>
+<td></td>
+<td>Update ausstehend</td>
+<td>1</td>
+</tr>
+<tr>
+<td>19.01.2020</td>
+<td></td>
+<td>Update ausstehend</td>
+<td>6.241 Titel</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
