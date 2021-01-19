@@ -134,7 +134,7 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <tr>
 <td>19.01.2021</td>
 <td></td>
-<td>Update ausstehend</td>
+<td>Update</td>
 <td>6.241 Titel</td>
 </tr>
 <tr>
