@@ -97,7 +97,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>2</td>
 <td>IxTheo-Klassen</td>
-<td>S*</td>
+<td><a href="https://www.ixtheo.de/IxTheoClassification">S*</a></td>
 <td>6700</td>
 <td>LOK 936ln[Wert]</td>
 <td></td>
@@ -105,7 +105,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>3</td>
 <td>DDC Klassen</td>
-<td>262.91-262.94 und/oder<br> 262.98*</td>
+<td><a href="https://deweysearchde.pansoft.de/webdeweysearch/executeSearch.html?lastScheduleRecord=262.98&lastTableRecord=&query=262.9&_showShortNotations=on&catalogs=DNB&_catalogs=on&catalogs=GBV&_catalogs=on&catalogs=HeBIS&_catalogs=on&catalogs=SUB&_catalogs=on&catalogs=SWB&_catalogs=on&catalogs=FUB&_catalogs=on">262.91-262.94 und/oder<br> 262.98*</a></td>
 <td>5010</td>
 <td>082 0 $a[Wert]</td>
 <td></td>
@@ -129,7 +129,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>6</td>
 <td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
-<td>7.13</td>
+<td><a href="https://wiki.dnb.de/download/attachments/51283696/swdSyst.pdf?version=1&modificationDate=1366991723000">7.13</a></td>
 <td>065</td>
 <td>065 $a[Wert] $2sswd</td>
 </tr>
