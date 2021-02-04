@@ -78,6 +78,10 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 
 ### Abzugskriterien Kirchenrecht
 Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur auf das Kirchenrecht bezogene wissenschaftliche Titel anbieten zu können.
+
+[URL](https://rvk.uni-regensburg.de/regensburger-verbundklassifikation-online#notation/BR)
+
+
 <table>
 <tr>
 <th>Nr.</th>
