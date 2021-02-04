@@ -121,7 +121,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>5</td>
 <td>Basisklassifikation (BK)</td>
-<td>86.97</td>
+<td><a href="https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/05Basisklassifikation#86">86.97</a></td>
 <td>5301-5309</td>
 <td>936 bk $a[Wert]</td>
 <td></td>
