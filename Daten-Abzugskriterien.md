@@ -115,7 +115,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <td>BR*</td>
 <td>5090</td>
 <td>084 $a[Wert] $2rvk</td>
-<td>https://rvk.uni-regensburg.de/regensburger-verbundklassifikation-online#notation/BR</td>
+<td>[RVK > BR](https://rvk.uni-regensburg.de/regensburger-verbundklassifikation-online#notation/BR)</td>
 </tr>
 <tr>
 <td>5</td>
