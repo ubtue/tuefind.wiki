@@ -85,18 +85,21 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <th>Wert</th>
 <th>Pica</th>
 <th>Marc</th>
+<th>Info</th>
 </tr>
 <td>1</td>
 <td>Abrufzeichen</td>
 <td>KALD</td>
 <td>0575</td>
 <td>935 $a[Wert]</td>
+<td>Migrationsdaten aus der KALDI Datenbank (Innsbruck)</td>
 <tr>
 <td>2</td>
 <td>IxTheo-Klassen</td>
 <td>S*</td>
 <td>6700</td>
 <td>LOK 936ln[Wert]</td>
+<td></td>
 </tr>
 <tr>
 <td>3</td>
@@ -104,6 +107,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <td>262.91-262.94 und/oder<br> 262.98*</td>
 <td>5010</td>
 <td>082 0 $a[Wert]</td>
+<td></td>
 </tr>
 <tr>
 <td>4</td>
@@ -111,6 +115,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <td>BR*</td>
 <td>5090</td>
 <td>084 $a[Wert] $2rvk</td>
+<td>https://rvk.uni-regensburg.de/regensburger-verbundklassifikation-online#notation/BR</td>
 </tr>
 <tr>
 <td>5</td>
@@ -118,6 +123,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <td>86.97</td>
 <td>5301-5309</td>
 <td>936 bk $a[Wert]</td>
+<td></td>
 </tr>
 <tr>
 <td>6</td>
