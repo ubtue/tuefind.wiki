@@ -8,7 +8,8 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 4 | URL shortener  | Generate shorter URLs when sending links to e.g. search results via email.  | 6.0  |
 | 5 | Metadata Vocabularies  | Add HTML headers in core view, e.g. BEPress, DublinCore, Eprints, HighwirePress (for Google Scholar), PRISM  | 6.1 |
 | 6 | URL shortener redirect optimizations | Use HTML Meta redirects instead of HTTP header if URL is longer than a threshold. | 6.1 |
-| 7 | JS dependency management | Include a file before / after a defined other file or via priority value | ? (still under development) | 
+| 7 | CAPTCHA plugins | Add multiple additional CAPTCHA variants as alternative to Google ReCaptcha | 7.0 | 
+| 8 | JS dependency management | Include a file before / after a defined other file or via priority value | ~8.0 (still under development) | 
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
