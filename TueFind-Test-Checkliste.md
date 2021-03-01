@@ -51,7 +51,6 @@
 * per Email versenden
 * Favoriten
 * Exportmöglichkeiten
-  <br>- wird die DOI mit exportiert (seit VuFind 6,1: Add DOI to RIS export)?
 
 ## Ihr Konto
 * Favoritenliste
@@ -64,3 +63,18 @@
 
 ## Sonstiges
 * Quicklinks
+
+## Versionsspezifisch
+* 6.1
+  * wird die DOI mit exportiert? (Add DOI to RIS export)
+* 7.0
+  * Sehr viele Code-Änderungen (Laminas-Framework) => bitte gründlich testen!
+  * Image Captcha noch vorhanden an selben Stellen wie vorher? (+ pro instanz richtig übersetzt, Image richtig dargestellt?)
+  * Funktionieren die Feedbackformulare? (auch Anschaffungsvorschlag => Korrekter Mailversand etc.)
+  * Volltitelanzeige: Werden ISBN, ISSN, DOI richtig angezeigt? (geänderter Mechanismus)
+  * Werden modale Dialoge richtig angezeigt?
+  * Werden breadcrumbs richtig angezeigt?
+  * Sind die Footer noch korrekt?
+  * Wird die Sidebar richtig angezeigt? (Facetten etc, auch bei geringerer Auflösung für z.B. mobile Endgeräte)
+  * Alte Shortlinks noch gültig? Werden neue nach wie vor als base62 ausgeliefert?
+  * Alte themes für krimdok+relbib wurden aus der Versionierung entfernt. Gibt es irgendwo fehlende Texte die per symlink eingebunden waren?
