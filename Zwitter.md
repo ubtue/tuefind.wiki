@@ -1,8 +1,8 @@
 # Zusammenführung von gedruckten und elektronischen Gesamtaufnahmen
 
-**Achtung: das Projekt Editing Zwitter wurde zurückgestellt, da es ernsthafte Auswirkungen auf die Darstellung und Verständlichkeit der Katalogisate gab. Momentan sind keine Titel zusammengeführt**
+**Achtung: das Projekt Editing Zwitter wurde zurückgestellt, da es ernsthafte Auswirkungen auf die Darstellung und Verständlichkeit der Katalogisate gab. Momentan sind keine Titel zusammengeführt 2021-03-11**
 
-Die Felder, die für die Zusammenführung berücksichtigt werden, sind zur Zeit (22.08.19) 775, 776, 780 und 785.
+Die Felder, die für die Zusammenführung berücksichtigt wurden, waren 775, 776, 780 und 785.
 
 <table>
 <tr>
