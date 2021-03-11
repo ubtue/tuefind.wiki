@@ -1,6 +1,6 @@
-Die Daten von IxTheo (einschließlich sämtlicher Derivate), RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugskriterien verwendet.
+Die Daten von IxTheo (einschließlich sämtlicher Derivate), RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugs- und Selektionskriterien verwendet.
 
-## Abzugskriterien IxTheo
+## BSZ-Kriterien für IxTheo/RelBib-Abzug
 * 5056 enthält 0 und/oder 1 und/oder 6,22 <br>
 und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 * 0575 ist mit mteo belegt <br>
@@ -17,68 +17,8 @@ und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
 Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
 
-### Abzugskriterien Bibelwissenschaften
+### Selektionskriterium für das Derivat Bibelwissenschaften (Index Biblicus)
 Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur bibelwissenschaftliche Titel anbieten zu können.
-<table>
-<tr>
-<th>Nr.</th>
-<th>Selektionskriterium</th>
-<th>Wert</th>
-<th>Pica</th>
-<th>Marc</th>
-</tr>
-<td>1</td>
-<td>Abrufzeichen</td>
-<td>BIIN</td>
-<td>0575</td>
-<td>935 $a[Wert]</td>
-<tr>
-<td>2</td>
-<td>IxTheo-Klassen</td>
-<td>H*</td>
-<td>6700</td>
-<td>LOK 936ln[Wert]</td>
-</tr>
-<tr>
-<td>3</td>
-<td>DDC Klassen</td>
-<td>22*</td>
-<td>5010</td>
-<td>082 0 $a[Wert]</td>
-</tr>
-<tr>
-<td>4</td>
-<td>RVK Klassen</td>
-<td>BC*</td>
-<td>5090</td>
-<td>084 $a[Wert] $2rvk</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Basisklassifikation (BK)</td>
-<td>11.3* und/oder<br> 11.4*</td>
-<td>5301-5309</td>
-<td>936 bk $a[Wert]</td>
-</tr>
-<tr>
-<td>6</td>
-<td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
-<td>3.2*</td>
-<td>065</td>
-<td>065 $a[Wert] $2sswd</td>
-</tr>
-<tr>
-<td>7</td>
-<td>SSG-Kennzeichen für den Alten Orient</td>
-<td>6,22</td>
-<td>5056</td>
-<td>084 $a[Wert] $2ssgn</td>
-</tr>
-</table>
-
-### Abzugskriterien Kirchenrecht
-Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur auf das Kirchenrecht bezogene wissenschaftliche Titel anbieten zu können.
-
 <table>
 <tr>
 <th>Nr.</th>
@@ -90,14 +30,14 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 </tr>
 <td>1</td>
 <td>Abrufzeichen</td>
-<td>KALD und DAKR</td>
+<td>BIIN</td>
 <td>0575</td>
 <td>935 $a[Wert]</td>
-<td>Migrationsdaten aus der KALDI Datenbank (Innsbruck)</td>
+<td>Migrationsdaten aus der BIDLI Datenbank (Innsbruck)</td>
 <tr>
 <td>2</td>
 <td>IxTheo-Klassen</td>
-<td><a href="https://www.ixtheo.de/IxTheoClassification">S*</a></td>
+<td>H*</td>
 <td>6700</td>
 <td>LOK 936ln[Wert]</td>
 <td></td>
@@ -105,7 +45,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>3</td>
 <td>DDC Klassen</td>
-<td><a href="https://deweysearchde.pansoft.de/webdeweysearch/executeSearch.html?lastScheduleRecord=262.98&lastTableRecord=&query=262.9&_showShortNotations=on&catalogs=DNB&_catalogs=on&catalogs=GBV&_catalogs=on&catalogs=HeBIS&_catalogs=on&catalogs=SUB&_catalogs=on&catalogs=SWB&_catalogs=on&catalogs=FUB&_catalogs=on">262.91-262.94 und/oder<br> 262.98*</a></td>
+<td>22*</td>
 <td>5010</td>
 <td>082 0 $a[Wert]</td>
 <td></td>
@@ -113,7 +53,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>4</td>
 <td>RVK Klassen</td>
-<td><a target= "_blank" href="https://rvk.uni-regensburg.de/regensburger-verbundklassifikation-online#notation/BR">BR*</a></td>
+<td>BC*</td>
 <td>5090</td>
 <td>084 $a[Wert] $2rvk</td>
 <td></td>
@@ -121,7 +61,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>5</td>
 <td>Basisklassifikation (BK)</td>
-<td><a href="https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/05Basisklassifikation#86">86.97</a></td>
+<td>11.3* und/oder<br> 11.4*</td>
 <td>5301-5309</td>
 <td>936 bk $a[Wert]</td>
 <td></td>
@@ -129,13 +69,90 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <tr>
 <td>6</td>
 <td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
+<td>3.2*</td>
+<td>065</td>
+<td>065 $a[Wert] $2sswd</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>SSG-Kennzeichen für den Alten Orient</td>
+<td>6,22</td>
+<td>5056</td>
+<td>084 $a[Wert] $2ssgn</td>
+<td></td>
+</tr>
+</table>
+
+### Selektionskriterium für das Derivat Kirchenrecht
+Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur auf das Kirchenrecht bezogene wissenschaftliche Titel anbieten zu können.
+
+<table>
+<tr>
+<th>Nr.</th>
+<th>Selektionskriterium</th>
+<th>Wert</th>
+<th>Pica</th>
+<th>Marc</th>
+<th>Info</th>
+</tr>
+<tr>
+<td>1</td>
+<td>Abrufzeichen</td>
+<td>KALD</td>
+<td>0575</td>
+<td>935 $a[Wert]</td>
+<td>Migrationsdaten aus der KALDI Datenbank (Innsbruck)</td>
+</tr>
+<td>2</td>
+<td>Abrufzeichen</td>
+<td>DAKR</td>
+<td>0575</td>
+<td>935 $a[Wert]</td>
+<td>Migrationsdaten aus der DaKaR Datenbank (Münster)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>IxTheo-Klassen</td>
+<td><a href="https://www.ixtheo.de/IxTheoClassification">S*</a></td>
+<td>6700</td>
+<td>LOK 936ln[Wert]</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>DDC Klassen</td>
+<td><a href="https://deweysearchde.pansoft.de/webdeweysearch/executeSearch.html?lastScheduleRecord=262.98&lastTableRecord=&query=262.9&_showShortNotations=on&catalogs=DNB&_catalogs=on&catalogs=GBV&_catalogs=on&catalogs=HeBIS&_catalogs=on&catalogs=SUB&_catalogs=on&catalogs=SWB&_catalogs=on&catalogs=FUB&_catalogs=on">262.91-262.94 und/oder<br> 262.98*</a></td>
+<td>5010</td>
+<td>082 0 $a[Wert]</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>RVK Klassen</td>
+<td><a target= "_blank" href="https://rvk.uni-regensburg.de/regensburger-verbundklassifikation-online#notation/BR">BR*</a></td>
+<td>5090</td>
+<td>084 $a[Wert] $2rvk</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Basisklassifikation (BK)</td>
+<td><a href="https://www.gbv.de/bibliotheken/verbundbibliotheken/02Verbund/01Erschliessung/02Richtlinien/05Basisklassifikation#86">86.97</a></td>
+<td>5301-5309</td>
+<td>936 bk $a[Wert]</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
 <td><a href="https://wiki.dnb.de/download/attachments/51283696/swdSyst.pdf?version=1&modificationDate=1366991723000">7.13</a></td>
 <td>065</td>
 <td>065 $a[Wert] $2sswd</td>
 </tr>
 </table>
 
-## Abzugskriterien RelBib
+### Selektionskriterien für RelBib
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
 
 Die Felder sind in Marc angegeben:
@@ -155,7 +172,7 @@ Für die Anzeige in den Facetten wird folgende Untermenge der IxTheo-Notation au
 Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass danach etwas Beliebiges kommen darf. 
 
 
-## Abzugskriterien KrimDok
+## BSZ-Kriterien für den KrimDok-Abzug
 
 <table>
 <tr>
