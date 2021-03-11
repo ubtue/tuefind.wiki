@@ -12,7 +12,7 @@ folgenden Feldern Querverweise enthalten sind:<br>
 4160, 4180-4189, 4241 = MARC 773
 
 Nach der Migration der Daten aus Innsbruck zusätzlich<br>
-* 0575 ist mit BIIN, KALD, GIRA, DAKR oder AUG belegt <br>
+* 0575 ist mit BIIN, KALD, GIRA, DAKR oder AUGU belegt <br>
 und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
 Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
