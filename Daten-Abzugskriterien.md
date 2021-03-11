@@ -90,7 +90,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 </tr>
 <td>1</td>
 <td>Abrufzeichen</td>
-<td>KALD</td>
+<td>KALD und DAKR</td>
 <td>0575</td>
 <td>935 $a[Wert]</td>
 <td>Migrationsdaten aus der KALDI Datenbank (Innsbruck)</td>
