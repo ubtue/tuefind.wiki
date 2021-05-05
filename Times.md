@@ -113,25 +113,44 @@ Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfa
 Diese Angaben momentan nicht für das Zeitretrieval nutzen!
 
 ***
-## Codices-Suche
+
+## Umsetzung
 
 Übersetzung der Zeitangaben in eine numerische, positive Zahlenfolge
 
 Es darf im Algorithmus keine negativen Zeitangaben geben. <br>
 Off-Set: 10.000.000 (in Worten: 10 Millionen)
 
-Berechnung: <br>
-Zeitangabe vor Christus
-218 v. Chr = -218 + 10.000.000 = 9.999.782 <br>
-2018 n. Chr = 2018 + 10.000.000 = 10.002.018
-
 **Syntax**
 Jahr | Monat | Tag
 
-**Stellen-Anzahl** (insgesamt 12-stellig): <br>
-Jahr: achtstellig (8) <br>
+**Stellen-Code** (insgesamt 12-stellig): <br>
+Jahr: achtstellig (8) [Jahrescodes vor der Zeitenwende haben eine führende 0] <br>
 Monat: zweistellig (2) <br>
-Tag: zweistellig (2) <br> 
+Tag: zweistellig (2) <br>
+
+
+**Berechnung**
+<table>
+<tr>
+<th>Zeitraum</td>
+<th>Zeitangabe</td>
+<th>Berechnung</td>
+<th>Jahrescode</td>
+</tr>
+<tr>
+<td>Zeitangabe vor der Zeitenwende</td>
+<td>218 v. Chr</td>
+<td>-218 + 10.000.000 = 9.999.782</td>
+<td>09999782</td>
+</tr>
+<td>Zeitangabe nach der Zeitenwende</td>
+<td>2018 n. Chr</td>
+<td>2018 + 10.000.000 = 10.002.018</td>
+<td>10002018</td>
+<tr>
+</tr>
+</table>  
 
 Beispiele <br>
 218 v.Chr - 201 v.Chr > 09999782|00|00-09999799|00|00 <br>
@@ -144,4 +163,4 @@ Beispiele <br>
 
 Achtung: | wird nur hier verwendet, damit die Zahl lesbar bleibt. Im Programm gibt es keine Trenner in den Zahlen <br>
 
-
+## Codices-Suche
