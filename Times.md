@@ -1,7 +1,7 @@
 Autor: Martin Faßnacht
 
-# Zeitaspekte in Schlagwörtern
-## Zeitschlagwörter
+## Zeitaspekte in Schlagwörtern
+### Zeitschlagwörter
 Für die verbale Sacherschließung von Zeitaspekten werden Zeitschlagwörter verwendet, die durch Jahreszahlen erweitert werden können.
 Zeitschlagwörter sind nicht normiert, sondern werden unverknüpft als Text abgelegt.
 
@@ -54,7 +54,7 @@ Umsetzungsregel:
 
 
 ## Zeitaspekte in Normdaten (GND)
-### Sachschlagwörter
+## Sachschlagwörter
 
 1. Sachschlagwörter mit Zeitangabe in Verweisungsform 450 <br>
 
