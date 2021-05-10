@@ -29,10 +29,10 @@ Struktur: <br>
 XXX $aNUMERISCHER_CODE_START $bNUMERISCHER_CODE_END $bBezugssystem
 
 Beispiel für die Bibelstellensuche <br>
-BIR $a10005012 $b10005013 $2biblesearch
+BIR $a10005012_10005013 $2biblesearch
 
 Beispiel für die Canon-Suche <br>
-809 $a204010200 $b204010200 $2canonsearch_CIC83
+809 $a204010200_204010200 $2canonsearch_CIC83
 
 Beispiel für eine Zeitsuche <br>
 TIM $a100000700101_100000701231 $bGeschichte 70 $2timesearch_classic
