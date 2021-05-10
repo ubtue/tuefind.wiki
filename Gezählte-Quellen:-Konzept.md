@@ -26,16 +26,16 @@ Um die Bibelstellensuche auf weitere gezählte Quellen auszudehnen, müssen die 
 * Ein weiteres Unterfeld kennzeichnet das Bezugssystem
 
 Struktur: <br>
-809 $aNUMERISCHER_CODE_START $bNUMERISCHER_CODE_END $2Bezugssystem
+XXX $aNUMERISCHER_CODE_START $bNUMERISCHER_CODE_END $bBezugssystem
 
 Beispiel für die Bibelstellensuche <br>
-809 $a10005012 $b10005013 $2biblesearch
+BIR $a10005012 $b10005013 $2biblesearch
 
 Beispiel für die Canon-Suche <br>
 809 $a204010200 $b204010200 $2canonsearch_CIC83
 
 Beispiel für eine Zeitsuche <br>
-809 $a116180000 $b116480000 $2timesearch_classic
+TIM $a100000700101_100000701231 $bGeschichte 70 $2timesearch_classic
 
 ## Einbindung von Konkordanzen
 1. Um verbal in den GND Daten enthaltene Werktitel eindeutig in den Zahlencode integrieren zu können, werden in einer Konkordanz die Zuordnungen vorgenommen
