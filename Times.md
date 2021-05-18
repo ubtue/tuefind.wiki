@@ -106,11 +106,11 @@ Bei Personenschlagwörtern werden erfasst:<br>
 Lebensdaten<br>
 Wirkungsdaten<br>
 Regierungszeit (bei Herrschern) <br>
-Diese Angaben momentan nicht für das Zeitretrieval nutzen!
+Diese Angaben wird momentan nicht für das Zeitretrieval genutzt
 
 ### Weitere Schlagwörter
 Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, Bauwerke können einen Zeitaspekt enthalten. <br>
-Diese Angaben momentan nicht für das Zeitretrieval nutzen!
+Diese Angaben wird momentan nicht für das Zeitretrieval genutzt
 
 ***
 
