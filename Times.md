@@ -167,4 +167,4 @@ Achtung: | wird nur hier verwendet, damit die Zahl lesbar bleibt. Im Programm gi
 1. Auswählen des Suchaspektes "Zeitbereiche" im [IxTheo](https://www.ixtheo.de/)
 2. Suche nach Zeiten vor der Zeitenwende: Eingabe des Kürzels v vor dem Datum (z.B. v70) 
 3. Suche nach Zeiten nach der Zeitenwende: Eingabe des Datums (z.B. 1970)
-4. Suche über die Zeitenwende hinweg: Kombination von 1. und 2. (z.B. v566-100)
+4. Suche über die Zeitenwende hinweg: Kombination von 2. und 3. (z.B. v566-100)
