@@ -54,6 +54,7 @@ Zusätzlich werden auch einschlägige GNDs verwendet, die mit keinem Titel verkn
 * Neutestamentler
 * Neutestamentlerin
 * Ordensgründerin
+* Ordensgründer
 * Orthodoxer Theologe
 * Orthodoxe Theologin
 * Papst
