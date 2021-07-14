@@ -8,7 +8,7 @@ Zusätzlich werden auch einschlägige GNDs verwendet, die mit keinem Titel verkn
 * Alttestamentler
 * Alttestamentlerin
 * Anglikanischer Theologe
-* Anglikanischer Theologin
+* Anglikanische Theologin
 * Buddhologe
 * Buddhologin
 * Diplomtheologe
