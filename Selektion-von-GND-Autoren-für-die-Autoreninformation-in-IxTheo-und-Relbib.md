@@ -1,6 +1,6 @@
 Für die Autoreninformationen in IxTheo und RelBib werden alle GNDs verwendet, die in IxTheo / RelBib mit einem Titel (Monographie, Aufsatz, Rezension etc.) verknüpft sind.
 
-Zusätzlich werden auch einschlägige GNDs verwendet, die mit keinem Titel verknüpft sind. Die Selektionkriterien sind folgende:
+Zusätzlich werden auch einschlägige GNDs verwendet, die mit keinem Titel verknüpft sind. Die Selektionskriterien sind folgende:
 
 # Selektion für IxTheo
 über die Berufsbezeichnungen in 550 $4berc oder 550 $4beru
