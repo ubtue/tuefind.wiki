@@ -85,6 +85,14 @@ Zusätzlich werden auch einschlägige GNDs verwendet, die mit keinem Titel verkn
 
 über die Berufsbezeichnungen in 550 $4berc oder 550 $4beru
 
+* Buddhologe
+* Buddhologin
+* Islamische Theologin
+* Islamischer Theologe
+* Islamwissenschaftler
+* Islamwissenschaftlerin
+* Judaist
+* Judaistin
 * Religionsanthropologe
 * Religionsanthropologin
 * Religionskritikerin
