@@ -39,4 +39,4 @@ Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite n
 - Der Aufbau der Löschlisten ist [hier](https://wiki.k10plus.de/display/K10PLUS/Allgemeines+zur+Datenbereitstellung#AllgemeineszurDatenbereitstellung-L%C3%B6schungen) dokumentiert.
 - Die Normdatendifferenzabzüge enthalten Titel-, Norm- und Lokaldaten im Format `sekkor-.*.mrc`.
 
-  
+Weitere Informationen im [K10plus Wiki](https://wiki.k10plus.de/display/K10PLUS/Allgemeines+zur+Datenbereitstellung)
