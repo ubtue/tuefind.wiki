@@ -78,3 +78,5 @@
   * Wird die Sidebar richtig angezeigt? (Facetten etc, auch bei geringerer Auflösung für z.B. mobile Endgeräte)
   * Alte Shortlinks noch gültig? Werden neue nach wie vor als base62 ausgeliefert?
   * Alte themes für krimdok+relbib wurden aus der Versionierung entfernt. Gibt es irgendwo fehlende Texte die per symlink eingebunden waren?
+* 7.1
+  * Record Versions (ggf. erst vollständig auf 7.1 migrieren ohne dieses Feature zu aktivieren und dann im Nachgang testen)
