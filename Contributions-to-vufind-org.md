@@ -7,8 +7,8 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 3 | Email Address Verification  | Users need to verify their email address after registering (existing users at next login) |  6.0 | [#1354](https://github.com/vufind-org/vufind/pull/1354) |
 | 4 | URL shortener  | Generate shorter URLs when sending links to e.g. search results via email.  | 6.0  | [#1372](https://github.com/vufind-org/vufind/pull/1372) |
 | 5 | Metadata Vocabularies  | Add HTML headers in core view, e.g. BEPress, DublinCore, Eprints, HighwirePress (for Google Scholar), PRISM  | 6.1 | [#1529](https://github.com/vufind-org/vufind/pull/1529) |
-| 6 | URL shortener redirect optimizations | Use HTML Meta redirects instead of HTTP header if URL is longer than a threshold. | 6.1 | |
-| 7 | CAPTCHA plugins | Add multiple additional CAPTCHA variants as alternative to Google ReCaptcha | 7.0 |  |
+| 6 | URL shortener redirect optimizations | Use HTML Meta redirects instead of HTTP header if URL is longer than a threshold. | 6.1 | [#1533](https://github.com/vufind-org/vufind/pull/1533) |
+| 7 | CAPTCHA plugins | Add multiple additional CAPTCHA variants as alternative to Google ReCaptcha | 7.0 | [#1574](https://github.com/vufind-org/vufind/pull/1574) |
 | 8 | JS dependency management | Include a file before / after a defined other file or via priority value | ~8.0 (still under development) |  |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
