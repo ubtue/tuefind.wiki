@@ -13,6 +13,6 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
-Additional information can be found here:
+Additional information (minor bugfixes, etc.) can be found here:
 - Pull Requests: https://github.com/vufind-org/vufind/pulls?q=is%3Apr+author%3Amtrojan-ub
 - Commits: https://github.com/vufind-org/vufind/commits?author=mtrojan-ub
