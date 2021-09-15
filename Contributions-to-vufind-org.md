@@ -9,7 +9,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 5 | Metadata Vocabularies  | Add HTML headers in core view, e.g. BEPress, DublinCore, Eprints, HighwirePress (for Google Scholar), PRISM  | 6.1 | [#1529](https://github.com/vufind-org/vufind/pull/1529) |
 | 6 | URL shortener redirect optimizations | Use HTML Meta redirects instead of HTTP header if URL is longer than a threshold. | 6.1 | [#1533](https://github.com/vufind-org/vufind/pull/1533) |
 | 7 | CAPTCHA plugins | Add multiple additional CAPTCHA variants as alternative to Google ReCaptcha | 7.0 | [#1574](https://github.com/vufind-org/vufind/pull/1574) |
-| 8 | JS dependency management | Include a file before / after a defined other file or via priority value (in header or footer) | ~8.0 (still under development) | [#1799](https://github.com/vufind-org/vufind/pull/1799) |
+| 8 | JS dependency management | Include a file before / after a defined other file or via priority value (in header or footer) | 8.0 | [#1799](https://github.com/vufind-org/vufind/pull/1799) |
 | 9 | Template translations | Allow translated template rendering via view helper | 8.0 | [#1874](https://github.com/vufind-org/vufind/pull/1874) |
 | 10 | DDC 23 | Upgrade from DDC 22 to DDC 23 | 8.0 | [#2094](https://github.com/vufind-org/vufind/pull/2094) |
 
