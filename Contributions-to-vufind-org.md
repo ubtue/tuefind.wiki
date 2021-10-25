@@ -12,6 +12,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 8 | JS dependency management | Include a file before / after a defined other file or via priority value (in header or footer) | 8.0 | [#1799](https://github.com/vufind-org/vufind/pull/1799) |
 | 9 | Template translations | Allow translated template rendering via view helper | 8.0 | [#1874](https://github.com/vufind-org/vufind/pull/1874) |
 | 10 | DDC 23 | Upgrade from DDC 22 to DDC 23 | 8.0 | [#2094](https://github.com/vufind-org/vufind/pull/2094) |
+| 11 | RouteGenerator change | Improve mechanism to overwrite nonTabRecordRoutes in subclasses | 9.0 | [#2172](https://github.com/vufind-org/vufind/pull/2172) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
