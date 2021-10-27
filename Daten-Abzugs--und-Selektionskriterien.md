@@ -17,7 +17,7 @@ und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
 Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
 
-### Selektionskriterium für das Derivat Bibelwissenschaften (Index Biblicus)
+### Selektionskriterium für das Subsystem Bibelwissenschaften (Index Biblicus)
 Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur bibelwissenschaftliche Titel anbieten zu können.
 <table>
 <tr>
@@ -84,7 +84,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 </tr>
 </table>
 
-### Selektionskriterium für das Derivat Kirchenrecht
+### Selektionskriterium für das Subsystem Kirchenrecht
 Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur auf das Kirchenrecht bezogene wissenschaftliche Titel anbieten zu können.
 
 <table>
