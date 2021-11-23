@@ -40,6 +40,14 @@
 * Funktioniert die Bestellung über TAD?
 * Auslösen einer Bestellung, wenn Buch über Fernleihe nicht erhältlich (PDA Funktion)
 
+## Personenseiten
+# Grundlegende Funktionalitäten ähnlich wie bei Titeln (Kurzanzeige, Vollanzeige, Facetten usw.)
+# Bildanzeige (Wikidata)
+# Neueste Titel von/über
+# Verbundene Autoren
+# Charts (Häufige Schlagwörter, Veröffentlichungen)
+# Externe Ressourcen (via Findbuch-API)
+
 ## Feedback + Formulare
 * Funktioniert die Feedback-Funktion?
 * Funktioniert der Anschaffungsvorschlag?
