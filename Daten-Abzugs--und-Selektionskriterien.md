@@ -149,6 +149,7 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 <td><a href="https://wiki.dnb.de/download/attachments/51283696/swdSyst.pdf?version=1&modificationDate=1366991723000">7.13</a></td>
 <td>065</td>
 <td>065 $a[Wert] $2sswd</td>
+<td></td>
 </tr>
 </table>
 
