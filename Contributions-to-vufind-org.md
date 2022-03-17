@@ -13,6 +13,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 9 | Template translations | Allow translated template rendering via view helper | 8.0 | [#1874](https://github.com/vufind-org/vufind/pull/1874) |
 | 10 | DDC 23 | Upgrade from DDC 22 to DDC 23 | 8.0 | [#2094](https://github.com/vufind-org/vufind/pull/2094) |
 | 11 | RouteGenerator change | Improve mechanism to overwrite nonTabRecordRoutes in subclasses | 9.0 | [#2172](https://github.com/vufind-org/vufind/pull/2172) |
+| 12 | DDC 23 translations | Provide translations for DDC 23 and extend translated_facets mechanism | 8.1 (still under development) | [#2352](https://github.com/vufind-org/vufind/pull/2352) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
