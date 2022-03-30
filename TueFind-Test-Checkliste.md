@@ -88,3 +88,14 @@
   * Alte themes für krimdok+relbib wurden aus der Versionierung entfernt. Gibt es irgendwo fehlende Texte die per symlink eingebunden waren?
 * 7.1
   * Record Versions (FRBR)
+* 8.0
+  * Allgemein:
+    * Komplette Überarbeitung der Anzeige von MARC-Daten
+    * Solr 8, Search-Service Überarbeitung
+    * Einbindung von JavaScript-Dateien und -Übersetzungen
+    * Template-Verwaltung/Pfade
+    * (DDC 23)
+    * (css Builder => npm bzw. grunt)
+  * Piwik 3 => Matomo 4
+  * Sitemaps (alternative Sprachen)
+  * Feedbackformulare
