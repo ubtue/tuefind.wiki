@@ -92,6 +92,7 @@
   * Allgemein:
     * Komplette Überarbeitung der Anzeige von MARC-Daten
     * Solr 8, Search-Service Überarbeitung
+        * Sortierung, insb. Bereichssuchen wie z.B. Bibelstellen/Kanones
     * Einbindung von JavaScript-Dateien und -Übersetzungen
     * Template-Verwaltung/Pfade
     * (DDC 23)
