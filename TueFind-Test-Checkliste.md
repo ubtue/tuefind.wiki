@@ -62,7 +62,8 @@
 
 ## Ihr Konto
 * Favoritenliste
-* Abo-Liste
+* Abo-Liste (Meine Alerts)
+* RSS-Liste (Meine Feeds)
 * Gespeicherte Suchen
 
 ## Piwik/Matomo
