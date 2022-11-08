@@ -101,3 +101,5 @@
   * Piwik 3 => Matomo 4
   * Sitemaps (alternative Sprachen)
   * Feedbackformulare
+* 8.1
+  * E-Mail Verifikation (beim Anlegen von neuen + einloggen mit bestehendem Benutzerkonto)
