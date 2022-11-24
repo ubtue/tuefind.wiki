@@ -96,20 +96,20 @@ PPN [1612216919](https://www.ixtheo.de/Record/1612216919) <br>
 451 $aKarthago$xRömisches Reich$xKrieg$9g:218 v. Chr.-201 v. Chr. <br>
 548 $a218 v. Chr.-201 v. Chr.$94:datb$wr$iZeitraum <br>
 
-Umsetzungsregel:
-1. Zeitangaben der Zeitschlagwörter in 450
-2. Zeitangaben 548 $a <br>
-Achtung; verschiedene Auszeichnungen der Zeitintervalle vor und nach Christus!
+### Weitere Schlagwörter
+Laut RSWK § 418,3 (https://d-nb.info/1126513032/34) können Geografika (z.B. Byzantinisches Reich <395-1453>), Körperschaften (z.B. Hanse <1150-1669>), Ältere Sprachstufen (z. B. Mittelhochdeutsch <1050–1350>), Werke (der Film "Gone with the wind" <1939>), Bauwerke (Eiffelturm <1887-1889>) einen Zeitaspekt enthalten. <br>
 
 ### Personenschlagwörter
-Bei Personenschlagwörtern werden erfasst:<br>
+Laut RSWK § 418,3 (https://d-nb.info/1126513032/34) werden bei Personenschlagwörtern folgende Zeitaspekte erfasst:<br>
 Lebensdaten<br>
 Wirkungsdaten<br>
 Regierungszeit (bei Herrschern) <br>
-Diese Angaben wird momentan nicht für das Zeitretrieval genutzt
+Die Zeitangaben bei Personenschlagwörtern werden momentan nicht für das Zeitretrieval genutzt
 
-### Weitere Schlagwörter
-Laut RSWK § 418,3 (https://d-nb.info/1126513032/34) können Geografika (z.B. Byzantinisches Reich <395-1453>), Körperschaften (z.B. Hanse <1150-1669>), Ältere Sprachstufen (z. B. Mittelhochdeutsch <1050–1350>), Werke (der Film "Gone with the wind" <1939>), Bauwerke (Eiffelturm <1887-1889>) einen Zeitaspekt enthalten. <br>
+Interne Selektionsregeln:
+1. Zeitangaben der Zeitschlagwörter in 450
+2. Zeitangaben 548 $a <br>
+Achtung; verschiedene Auszeichnungen der Zeitintervalle vor und nach Christus!
 
 ***
 
