@@ -79,7 +79,14 @@ PPN [103124378X](https://www.ixtheo.de/Record/103124378X) <br>
 450 $aBarockzeitalter <br>
 548 $a1570-1750$94:datb$wr$iZeitraum <br>
 
-2. Historische Einzelereignisse <br>
+PPN des Normdatensatzes: 20970036X <br>
+150 $aPaläolithikum <br>
+450 $aÄltere Steinzeit <br>
+450 $aAltsteinzeit <br>
+548 $av3000000-v10000$94:datb$wr$iZeitraum <br>
+gemeint ist 3000000 v.Chr - 10000 v.Chr
+
+3. Historische Einzelereignisse <br>
 
 Beispiele <br>
 PPN des Normdatensatzes: 209564482 <br>
@@ -88,13 +95,6 @@ PPN [1612216919](https://www.ixtheo.de/Record/1612216919) <br>
 450 $aZweiter Punischer Krieg <br>
 451 $aKarthago$xRömisches Reich$xKrieg$9g:218 v. Chr.-201 v. Chr. <br>
 548 $a218 v. Chr.-201 v. Chr.$94:datb$wr$iZeitraum <br>
-
-PPN des Normdatensatzes: 20970036X <br>
-150 $aPaläolithikum <br>
-450 $aÄltere Steinzeit <br>
-450 $aAltsteinzeit <br>
-548 $av3000000-v10000$94:datb$wr$iZeitraum <br>
-gemeint ist 3000000 v.Chr - 10000 v.Chr
 
 Umsetzungsregel:
 1. Zeitangaben der Zeitschlagwörter in 450
@@ -109,7 +109,7 @@ Regierungszeit (bei Herrschern) <br>
 Diese Angaben wird momentan nicht für das Zeitretrieval genutzt
 
 ### Weitere Schlagwörter
-Geografika, „Sachschlagwörter, die einen eingrenzbaren engeren Zeitraum erfassen“ (z. B. Hanse 1150–1669), Körperschaften, Ältere Sprachstufen (z. B. Mittelhochdeutsch 1050–1350), Werke, Bauwerke können einen Zeitaspekt enthalten. <br>
+Laut RSWK § 418,3 (https://d-nb.info/1126513032/34) können Geografika (z.B. Byzantinisches Reich <395-1453>), Körperschaften (z.B. Hanse <1150-1669>), Ältere Sprachstufen (z. B. Mittelhochdeutsch <1050–1350>), Werke (der Film "Gone with the wind" <1939>), Bauwerke (Eiffelturm <1887-1889>) einen Zeitaspekt enthalten. <br>
 
 ***
 
