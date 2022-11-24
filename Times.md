@@ -106,7 +106,7 @@ Wirkungsdaten<br>
 Regierungszeit (bei Herrschern) <br>
 Die Zeitangaben bei Personenschlagwörtern werden momentan nicht für das Zeitretrieval genutzt
 
-Interne Selektionsregeln:
+Umsetzungsregeln:
 1. Zeitangaben der Zeitschlagwörter in 450
 2. Zeitangaben 548 $a <br>
 Achtung; verschiedene Auszeichnungen der Zeitintervalle vor und nach Christus!
