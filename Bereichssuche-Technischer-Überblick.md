@@ -29,7 +29,7 @@ In die VuFind-eigene Solr-Umgebung wurden zusätzliche [Parser-Plugins](https://
 Vom Ablauf her findet zunächst Query Rewriting statt, um ggf. weitere Kriterien (Facetten etc.) korrekt zu berücksichtigen. Danach wird aus Performancegründen erst geprüft, ob die benötigten Bereichsfelder in den Ergebnissen überhaupt vorhanden sind. Erst im Anschluss findet die genauere Score-Berechnung statt. Hierfür wird pro Dokument die beste Schnittmenge über den gesuchten + die vorhandenen Bereiche gebildet, und daraus wird ein Score zwischen 1.0 (Volltreffer) und 0.0 (kein Treffer) generiert, der als Basis für die Sortierung dient (absteigend).
 
 ## RangeSearch
-Hier befinden sich die allgemeinen Klassen, von denen später die einzelnen Suchtypen erben.
+Hier befinden sich die [allgemeinen Klassen](https://github.com/ubtue/ub_tools/tree/master/java/solr_plugins/RangedSearches/src/de/uni_tuebingen/ub/ixTheo/rangeSearch), von denen später die einzelnen Suchtypen erben.
 
 ### RangeParserPlugin
 Allgemeiner Einstiegspunkt des Plugins. Abgeleitete Klassen wie z.B. das BibleRangeParserPlugin starten die Auswertung der Query über den zugehörigen RangeParser.
@@ -50,7 +50,7 @@ Der Scorer stellt vor allem die Iterationslogik über Ergebnisse bereit und lös
 Stößt die Berechnung des Scorings für einzelne Dokumente an, und verwendet dazu die `Range`-Klasse.
 
 ## BibleRangeSearch
-Hier befinden sich die Anpassungen für die Bibelstellensuche.
+Hier befinden sich die Anpassungen für die [Bibelstellensuche](https://github.com/ubtue/ub_tools/tree/master/java/solr_plugins/RangedSearches/src/de/uni_tuebingen/ub/ixTheo/bibleRangeSearch).
 
 ### BibleRangeParserPlugin
 Dies ist der Einstiegspunkt von Solr. Dieses Plugin erstellt den `BibleRangeParser` und hat sonst keine weitere Funktion.
@@ -72,7 +72,7 @@ Ist auch eine `Range`, die Zusatzfunktionen für die Bibelstellensuche bereit h�
 Überschreibt `RangeWeight` und verwendet die für die Bibelstellensuche definierte Datenfelder + Logik aus dem `BibleRangeParser` und `BibleRange`.
 
 ## CanonesRangeSearch
-Ähnlich wie die Bibelstellensuche, aber für Canones.
+Ähnlich wie die Bibelstellensuche, aber für [Canones](https://github.com/ubtue/ub_tools/tree/master/java/solr_plugins/RangedSearches/src/de/uni_tuebingen/ub/ixTheo/canonesRangeSearch).
 
 ## TimeAspectRangeSearch
 Zeitbereichssuche. Derzeit inaktiv bzw. es wird stattdessen der BBOX-Ansatz verwendet.
