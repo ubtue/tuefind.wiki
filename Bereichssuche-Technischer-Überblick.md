@@ -11,9 +11,10 @@ Als Maß der Überschneidung (Scoring) wird die Summe der minimalen Abstände de
 ![Image showing scoring](https://cloud.githubusercontent.com/assets/13135579/8517704/9f511586-23c3-11e5-8d42-bcfe761cb695.png)
 
 # Anpassungen VuFind
-Wenn ein User eine Anfrage startet, wird diese zunächst von VuFind verarbeitet.
+Wenn ein User eine Anfrage startet, wird diese zunächst von VuFind verarbeitet. In der [searches.ini](https://github.com/ubtue/tuefind/blob/4a251b79c58c093f1ce955bb499f99fb8b10635e/local/tuefind/instances/ixtheo/config/vufind/searches.ini#L141) sind hierfür spezielle Search Handler definiert, insb. `BibleRangeSearch` und `CanonesRangeSearch`.
+Die Logik hierzu befindet sich im Namespace `IxTheo\Search\Backend\Solr`. Der Einstieg erfolgt über den [QueryBuilder](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/Search/Backend/Solr/QueryBuilder.php) und die Logik befindet sich im [SearchHandler](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/Search/Backend/Solr/SearchHandler.php).
 
-Durch die Ersetzung des Standard-Solr-Query-Builders durch `$VUFIND_HOME/module/ixTheo/src/ixTheo/Search/Backend/Solr/IxTheoQueryBuilder.php` wird im Falle der Erkennung einer Bibelstelle die Anfrage so angepasst, dass bei der Verarbeitung in Solr der BibleRangeParser aufgerufen wird. Andernfalls wird die Anfrage unverändert an Solr durchgereicht. Hierfür war neben der Erstellung der Klasse IxTheoQueryBuilder das Hinzufügen von `IxTheoSolrDefaultBackendFactory.php`in `module/VuFind/config/module.config.php` notwendig.
+Die eingegebenen Bibelstellen bzw. Kanonesstellen werden zunächst per Shell-Aufruf der C++ Programme normalisiert (siehe [bib_ref_to_codes_tool](https://github.com/ubtue/ub_tools/blob/master/cpp/bib_ref_to_codes_tool.cc) und [canon_law_ref_to_codes_tool](https://github.com/ubtue/ub_tools/blob/master/cpp/canon_law_ref_to_codes_tool.cc)). Daraus wird ein entsprechender Query String generiert und an Solr weitergegeben.
 
 # Anpassungen in Solr
 In die vufind-eigene Solr-Umgebung wurde ein zusätzliches Parserplugin integriert ($VUFIND_HOME/solr/lib/BibleRangeParser-x.x.x.jar). 
