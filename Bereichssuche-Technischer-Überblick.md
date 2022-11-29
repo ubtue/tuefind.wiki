@@ -21,6 +21,8 @@ Die eingegebenen Bibelstellen bzw. Kanonesstellen werden zunächst per Shell-Auf
 # Anpassungen in Solr
 In die VuFind-eigene Solr-Umgebung wurden zusätzliche [Parser-Plugins](https://github.com/ubtue/ub_tools/tree/master/java/solr_plugins/RangedSearches/src/de/uni_tuebingen/ub/ixTheo) integriert. Diese sind in der [solrconfig.xml](https://github.com/ubtue/tuefind/blob/4a251b79c58c093f1ce955bb499f99fb8b10635e/solr/vufind/biblio/conf/solrconfig_ixtheo.xml#L771) registriert.
 
+Vom Ablauf her findet zunächst Query Rewriting statt, um ggf. weitere Kriterien (Facetten etc.) korrekt zu berücksichtigen. Danach wird aus Performancegründen erst geprüft, ob die benötigten Bereichsfelder in den Ergebnissen überhaupt vorhanden sind. Erst im Anschluss findet die genauere Score-Berechnung statt. Hierfür wird pro Dokument die beste Schnittmenge über den gesuchten + die vorhandenen Bereiche gebildet, und daraus wird ein Score zwischen 1.0 (Volltreffer) und 0.0 (kein Treffer) generiert, der als Basis für die Sortierung dient (absteigend).
+
 ## RangeSearch
 Hier befinden sich die allgemeinen Klassen, von denen später die einzelnen Suchtypen erben.
 
