@@ -12,7 +12,13 @@ Als Maß der Überschneidung (Scoring) wird die Summe der minimalen Abstände de
 
 ![Image showing scoring](https://cloud.githubusercontent.com/assets/13135579/8517704/9f511586-23c3-11e5-8d42-bcfe761cb695.png)
 
-# Anpassungen VuFind
+# Anpassungen der Metadaten (MARC21)
+Je nach Suche werden die Metadaten zunächst aus MARC21 ausgelesen und in verschiedene Felder geschrieben. Dafür werden auch Normdaten mit ausgewertet. Siehe auch:
+- [augment_bible_references](https://github.com/ubtue/ub_tools/blob/master/cpp/pipelines/augment_bible_references.cc)
+- [augment_canones_references](https://github.com/ubtue/ub_tools/blob/master/cpp/pipelines/augment_canones_references.cc)
+- [augment_time_aspects](https://github.com/ubtue/ub_tools/blob/master/cpp/pipelines/augment_time_aspects.cc)
+
+# Anpassungen in VuFind
 Wenn ein User eine Anfrage startet, wird diese zunächst von VuFind verarbeitet. In der [searches.ini](https://github.com/ubtue/tuefind/blob/4a251b79c58c093f1ce955bb499f99fb8b10635e/local/tuefind/instances/ixtheo/config/vufind/searches.ini#L141) sind hierfür spezielle Search Handler definiert, insb. `BibleRangeSearch` und `CanonesRangeSearch`.
 Die Logik hierzu befindet sich im Namespace `IxTheo\Search\Backend\Solr`. Der Einstieg erfolgt über den [QueryBuilder](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/Search/Backend/Solr/QueryBuilder.php) und die Logik befindet sich im [SearchHandler](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/Search/Backend/Solr/SearchHandler.php).
 
