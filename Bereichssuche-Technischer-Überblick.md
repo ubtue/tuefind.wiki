@@ -1,6 +1,6 @@
 # Überblick
 
-Grundsätzlich umfasst die Bereichssuche eine allgemeine Implementierung, von der die Bibestellensuche, die Kanonessuche und die Zeitbereichssuche abgeleitet sind. Die entsprechenden Bereiche aus den Metadaten (wie z.B. Bibel/Kanonesstellen) werden auf ein Nummernschema abgebildet und als Bereiche in Solr gespeichert. 
+Grundsätzlich umfasst die Bereichssuche eine allgemeine Implementierung, von der die Bibestellensuche, die Kanonessuche und die Zeitbereichssuche abgeleitet sind. Die entsprechenden Bereiche aus den Metadaten (wie z.B. Bibel/Kanonesstellen) werden auf ein Nummernschema abgebildet und als Bereiche in Solr gespeichert. Bei der Suche werden die Eingaben auf das selbe Nummernschema abgebildet und miteinander verglichen, um die Treffermenge zu Ermitteln und die Sortierung zu ermöglichen.
 
 ## Beispiel Bibelstellensuche:
 
