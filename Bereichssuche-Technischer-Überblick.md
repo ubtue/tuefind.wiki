@@ -1,6 +1,8 @@
 # Überblick
 
-Grundsätzlich umfasst die Bereichssuche eine allgemeine Implementierung, von der die Bibestellensuche, die Kanonessuche und die Zeitbereichssuche abgeleitet sind. (Bei der Zeitbereichssuche ist jedoch aus Performancegründen statt dieses Plugins der BBOX-Ansatz in Verwendung).
+Grundsätzlich umfasst die Bereichssuche eine allgemeine Implementierung, von der die Bibestellensuche, die Kanonessuche und die Zeitbereichssuche abgeleitet sind. Die entsprechenden Bereiche aus den Metadaten (wie z.B. Bibel/Kanonesstellen) werden auf ein Nummernschema abgebildet und als Bereiche in Solr gespeichert. 
+
+Beispiel Bibelstellensuche:
 
 In den MARC21-Datensätzen sind z.T. die im innerhalb des Textes behandelten Bibelstellen hinterlegt. Die  Bibestellensuche soll nun der Identifikation von Überschneidungen dienen, d.h. die  Möglichkeit zur Verfügung stellen, ausgehend von einem angegebenen Bereich (z.B. Gen 1,5-17) alle Texte zu finden, die den Bereich vollständig oder in Teilen enthalten (z.B. Gen 1,1-20, Gen 1,7-12).
 
@@ -17,15 +19,13 @@ Die Logik hierzu befindet sich im Namespace `IxTheo\Search\Backend\Solr`. Der Ei
 Die eingegebenen Bibelstellen bzw. Kanonesstellen werden zunächst per Shell-Aufruf der C++ Programme normalisiert (siehe [bib_ref_to_codes_tool](https://github.com/ubtue/ub_tools/blob/master/cpp/bib_ref_to_codes_tool.cc) und [canon_law_ref_to_codes_tool](https://github.com/ubtue/ub_tools/blob/master/cpp/canon_law_ref_to_codes_tool.cc)). Daraus wird ein entsprechender Query String generiert und an Solr weitergegeben.
 
 # Anpassungen in Solr
-In die vufind-eigene Solr-Umgebung wurde ein zusätzliches Parserplugin integriert ($VUFIND_HOME/solr/lib/BibleRangeParser-x.x.x.jar). 
-
-Folgende Klassen finden sich im Paket `de.uni_tuebingen.ub.ixTheo`:
+In die VuFind-eigene Solr-Umgebung wurden zusätzliche [Parser-Plugins](https://github.com/ubtue/ub_tools/tree/master/java/solr_plugins/RangedSearches/src/de/uni_tuebingen/ub/ixTheo) integriert. Diese sind in der [solrconfig.xml](https://github.com/ubtue/tuefind/blob/4a251b79c58c093f1ce955bb499f99fb8b10635e/solr/vufind/biblio/conf/solrconfig_ixtheo.xml#L771) registriert.
 
 ## RangeSearch
 Hier befinden sich die allgemeinen Klassen, von denen später die einzelnen Suchtypen erben.
 
 ### RangeParserPlugin
-Allgemeiner Einstiegspunkt des Plugins. Abgeleitete Klassen wie z.B. das BibleRangeParserPlugin sind in der solrconfig.xml registriert und starten den zugehörigen RangeParser.
+Allgemeiner Einstiegspunkt des Plugins. Abgeleitete Klassen wie z.B. das BibleRangeParserPlugin starten die Auswertung der Query über den zugehörigen RangeParser.
 
 ### Range
 Datenklasse die einen Bereich repräsentiert (mit Unter- und Obergrenze), sowie verschiedenen Hilfsfunktionen z.B. zur Berechnung von Schnittmengen, zur Vereinigung verschiedener überlappender Bereiche oder zur Berechnung des Scores mittels des Vergleiches der gesuchten und vorhandenen Bereiche.
