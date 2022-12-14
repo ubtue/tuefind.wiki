@@ -144,6 +144,12 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td>3.612 Titel</td>
 </tr>
 <tr>
+<td>08.09.2022</td>
+<td></td>
+<td>Update</td>
+<td>2.225 Titel</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
