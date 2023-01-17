@@ -105,49 +105,49 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td>05.09.2018</td>
 <td>10.07.2020</td>
 <td>Grundlieferung</td>
-<td>14.503 Titel</td>
+<td>14.503 Datensätze (Neue)</td>
 </tr>
 <tr>
 <td>15.01.2019</td>
 <td>10.07.2020</td>
 <td>Update</td>
-<td>1.077 Titel</td>
+<td>1.077 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td>16.07.2019</td>
 <td>20.07.2020</td>
 <td>Update</td>
-<td>1.520 Titel</td>
+<td>1.520 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td>15.01.2020</td>
 <td>10.07.2020</td>
 <td>Update</td>
-<td>1.739 Titel</td>
+<td>1.739 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td>23.07.2020</td>
 <td>26.01.2021</td>
 <td>Update</td>
-<td>1.625 Titel</td>
+<td>1.625 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td>18.01.2021</td>
 <td>26.01.2021</td>
 <td>Update</td>
-<td>6.241 Titel</td>
+<td>6.241 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td>14.01.2022</td>
 <td></td>
 <td>Update</td>
-<td>3.612 Titel</td>
+<td>3.612 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td>08.09.2022</td>
 <td></td>
 <td>Update</td>
-<td>2.225 Titel</td>
+<td>2.225 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
 <td></td>
