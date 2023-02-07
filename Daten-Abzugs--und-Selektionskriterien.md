@@ -157,6 +157,8 @@ Die Daten für das Kirchenrecht beruhen auf dem selben Datenabzug wie IxTheo. Di
 </table>
 
 ### Selektionskriterien für RelBib
+<p><a href="https://relbib.de/">https://relbib.de/</a></p>
+
 Die Daten für RelBib beruhen auf dem selben Datenabzug wie IxTheo. Dieser Datenabzug wird folgendermaßen selektiert, um möglichst nur religionswissenschaftliche Titel in RelBib anbieten zu können.
 
 Die Felder sind in Marc angegeben:
@@ -177,6 +179,7 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 
 
 ## BSZ-Kriterien für den KrimDok-Abzug
+<p><a href="https://krimdok.uni-tuebingen.de/">https://krimdok.uni-tuebingen.de/</a></p>
 
 <table>
 <tr>
