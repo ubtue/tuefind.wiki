@@ -1,4 +1,4 @@
-Die Daten von IxTheo (einschließlich sämtlicher Derivate), RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugs- und Selektionskriterien verwendet.
+Die Daten von IxTheo (einschließlich sämtlicher Subsysteme), RelBib und KrimDok werden im SWB Verbund gehostet. Von dort werden sie abgezogen, um in die SOLR Indices eingespielt zu werden. Dabei werden unterschiedliche Abzugs- und Selektionskriterien verwendet.
 
 ## BSZ-Kriterien für IxTheo/RelBib-Abzug
 * 5056 enthält 0 und/oder 1 und/oder 6,22 <br>
