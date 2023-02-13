@@ -150,6 +150,12 @@ Halbjährliche Bereitstellung der Daten durch die BSB.
 <td>2.225 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze)</td>
 </tr>
 <tr>
+<td>13.02.2023</td>
+<td></td>
+<td>Update</td>
+<td>1.384 Datensätze (Neue und Ergänzungen schon gelieferter Datensätze im Zeitraum 08.09.2022 bis 19.01.2023.)</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
 <td></td>
