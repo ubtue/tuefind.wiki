@@ -82,8 +82,7 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 </tr>
 <tr>
 <td>Geographikum</td>
-<td>G:so, si, hr, ba, sp, me, bg, ro, al, gr, zy, bz, tr, mo, cz, sk, pl, la, hu, oe, gu, ru, sb, ua, by, md, zs, kz, kg, tj, tm, zu, ka, ge, am, az, bk, lt, lv, ee, fi  - jeweils OR</td>
-<td></td>
+<td>G: al, am, az, ba, bg, bk, by, bz, cz, ee, fi, ge, gr, gu, hr, hu, ka, kg, ko, kz, la, lt, lv, md, me, mk, mo, oe, pl, ro, ru, sb, sc, si, sk, so, sp, tj, tm, tr, ua, uz, zs, zy - jeweils OR</td>
 </tr>
 </table>
 
