@@ -1,5 +1,5 @@
 ## Sammlung 1
-# Nord-, Südost-, Ostmittel- und Osteuropäische Titel der Bayerischen Staatsbibliothek (BSB)
+Die inhaltliche Selektion erfolgt nach [BSB-DDC](https://www.bib-bvb.de/documents/10792/9856685/BSB_DDC_Vollversion.pdf/ede34d25-e5a6-4549-99b2-ee2545eee6ca). <br>
 Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den IxTheo integriert.
 
 #### Sachgebiet
