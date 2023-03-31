@@ -18,6 +18,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 14 | CachingDownloader | Create generic mechanism for loading content with caching support | 9.0 | [#2422](https://github.com/vufind-org/vufind/pull/2422) |
 | 15 | Translations | Translations for VuFind 8.1 (RU) | 8.1 | [Committed by Demian Katz](https://github.com/vufind-org/vufind/commit/0935caf74937123f22bec3a46e90d9249b73a64b#diff-ecd3b04a4246df7bed0ddf6f9f5575bbb048da3ede5164640b4490b245fb5568) |
 | 16 | Headers | Content-Type declaration changes |  | [#2763](https://github.com/vufind-org/vufind/pull/2763) |
+| 17 | Authors | Improve Deduplication mechanism |  | [#2811](https://github.com/vufind-org/vufind/pull/2811) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
