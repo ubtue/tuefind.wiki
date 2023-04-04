@@ -16,9 +16,12 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 12 | DDC 23 translations | Provide translations for DDC 23 and extend translated_facets mechanism | 8.1 | [#2352](https://github.com/vufind-org/vufind/pull/2352) |
 | 13 | ConfigManager changes | Fix sanitizing problems of config settings in multithreaded environment | 8.1 | [#2376](https://github.com/vufind-org/vufind/pull/2376) |
 | 14 | CachingDownloader | Create generic mechanism for loading content with caching support | 9.0 | [#2422](https://github.com/vufind-org/vufind/pull/2422) |
-| 15 | Translations | Translations for VuFind 8.1 (RU) | 8.1 | [Committed by Demian Katz](https://github.com/vufind-org/vufind/commit/0935caf74937123f22bec3a46e90d9249b73a64b#diff-ecd3b04a4246df7bed0ddf6f9f5575bbb048da3ede5164640b4490b245fb5568) |
+| 15 | Translations | Translations for VuFind 8.1 (RU) | 8.1 | [Committed by Demian Katz](https://github.com/vufind-org/vufind/commit/0935caf74937123f22bec3a46e90d9249b73a64b#diff-f00da350c8a1ead4e150ccbfbaef5217a1447df5d35c23ec973b756522f7c779) |
 | 16 | Headers | Content-Type declaration changes |  | [#2763](https://github.com/vufind-org/vufind/pull/2763) |
 | 17 | Authors | Improve Deduplication mechanism |  | [#2811](https://github.com/vufind-org/vufind/pull/2811) |
+| 18 | Translations | Translations for VuFind 9.0 (RU) | 9.0 | [Committed by Demian Katz](https://github.com/vufind-org/vufind/commit/c50eb83672a5581cf529fe6f2b2ba68619d6620a#diff-f00da350c8a1ead4e150ccbfbaef5217a1447df5d35c23ec973b756522f7c779) |
+
+
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
