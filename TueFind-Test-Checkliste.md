@@ -59,6 +59,8 @@
 * per Email versenden
 * Favoriten
 * Exportmöglichkeiten
+* Zugriff auf Autor*innen-ID beantragen
+* Zweitveröffentlichungsservice (Upload, Übersichten, Statistiken, etc.)
 
 ## Ihr Konto
 * Favoritenliste
