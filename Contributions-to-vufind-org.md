@@ -23,7 +23,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 19 | Record Links | Bugfix to avoid generating broken links | 9.0 | [#2841](https://github.com/vufind-org/vufind/pull/2841) |
 | 20 | Browse | Bugfix to use similar number facets in browse as in facets |  | [#2968](https://github.com/vufind-org/vufind/pull/2968) |
 | 21 | Facets | Add filtering capability to facet list pop-up |  | [#2991](https://github.com/vufind-org/vufind/pull/2991) |
-
+| 22 | CachingDownloader | Use CachingDownloader in Google + Orb Cover Loaders  | 9.1? | [#2659](https://github.com/vufind-org/vufind/pull/2659) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
