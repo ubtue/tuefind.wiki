@@ -74,6 +74,7 @@
 
 ## Sonstiges
 * Quicklinks
+* Barrierefreiheit / BITV
 
 ## Versionsspezifisch
 * 6.1
