@@ -6,6 +6,7 @@
 ## Suche
 * Trefferzahlen konsistent? nachvollziehbar?
 * Sortierung der Treffer korrekt? (Vergleich "Suche" und "Browsen")
+* Funktionieren die Spezialsuchen? (Zeitsuche, Bibelstellensuche, Canon-Suche)
 
 ## Filter
 * Medientyp
