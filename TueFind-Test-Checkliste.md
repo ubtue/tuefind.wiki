@@ -106,3 +106,5 @@
   * Feedbackformulare
 * 8.1
   * E-Mail Verifikation (beim Anlegen von neuen + einloggen mit bestehendem Benutzerkonto)
+* 9.0
+  * Cookie Consent Popup
