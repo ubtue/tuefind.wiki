@@ -20,11 +20,10 @@ Die Abzüge werden durch automatische Prozesse, getriggert durch einen Cron-Eint
 |LOEKXP_k-JJMMTT                |/krimdok         |wöchentlich              |Liste der Datensätze die mit krex getaggt sind|
 |Errors_krimdok_JJMMTT          |/krimdok         |wöchentlich              |Liste der PPNs die zwar den Abzugskriterien entsprachen aber aus irgend einem Grund nicht exportiert werden konnten|
 
+Der Grund für die Aufteilung in einen Abzug mit und einen Abzug ohne Lokaldaten ist, eine BSZ-seitig eine integrierte Erzeugung eines einzelnen Abzugs mit Datensätzen ohne Lokaldaten und Datensätzen nur mit einer Untermenge aller vorhandenen Lokaldaten nicht möglich ist.
+Wir erhalten für IxTheo alle Tübinger Lokaldaten (auch die aller Tübinger Institute), bei KrimDok alle Tübinger Lokaldaten und zusätzlich die Lokaldaten für die Datensätze der `Bibliothek des Max-Planck-Institutes zur Erforschung von
+Kriminalität, Sicherheit und Recht, Freiburg` (Frei85).
 
-(Der Grund, warum es sowohl SA- als auch TA-Abzüge mit und ohne Lokaldaten gibt, ist, dass das BSZ nicht gleichzeitig alle Datensätze, die unseren Auswahlkriteriem entsprechen, also sowohl solche, die zugeordnete Lokaldaten als auch solche, die im BSZ keine zugeordneten Lokaldaten haben, in einem Abzug erstellen kann.)
-
-Bei KrimDok fließt BSZ-seitig aktuell nur eine Untermenge der Lokaldaten (insbesondere die Tübinger) ein.
-Bei IxTheo werden aktuell alle Lokalsätze ausgeleitet und auf Tübinger Seite nach dem Download gefiltert (hier wird noch geprüft, ob in Zukunft nur noch Tübinger Lokaldaten vom BSZ ausgeleitet werden).
 
 |Namensmuster|BSZ-Terminologie|Tübinger Terminologie|
 |------------------------------|-----------------|------------------------------|
