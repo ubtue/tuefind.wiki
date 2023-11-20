@@ -7,6 +7,7 @@
 * Trefferzahlen konsistent? nachvollziehbar?
 * Sortierung der Treffer korrekt? (Vergleich "Suche" und "Browsen")
 * Funktionieren die Spezialsuchen? (Zeitsuche, Bibelstellensuche, Canon-Suche)
+* Volltextsuche: Werden treffer gefunden? Werden auch Snippets angezeigt?
 
 ## Filter
 * Medientyp
