@@ -77,6 +77,7 @@
 ## Sonstiges
 * Quicklinks
 * Barrierefreiheit / BITV
+* Responsiveness (Anzeige auf mobilen Endgeräten bzw bei geringer Auflösung)
 
 ## Versionsspezifisch
 * 6.1
