@@ -80,6 +80,7 @@
 * Responsiveness (Anzeige auf mobilen Endgeräten bzw bei geringer Auflösung)
 * Security
   * Speziell Clickjacking, X-Frame-Options header
+* Zitierstile, Exporte
 
 ## Versionsspezifisch
 * 6.1
