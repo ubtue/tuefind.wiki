@@ -222,6 +222,15 @@ Dabei bedeutet "^", dass die IxTheo-Notation damit anfängt und ".\*", dass dana
 <td>Gesamtbestand der ELN TUKRIM</td>
 </tr>
 <tr>
+<td>4</td>
+<td>0575</td>
+<td>935 $a[Wert]</td>
+<td>rexa</td>
+<td>Abrufzeichen<br>Virtuelle Sammlung Rechtsextremismusforschung/Antisemitismus</td>
+<td>mit Lokalsatz</td>
+<td>Selektionskriterium im Titelsatz</td>
+</tr>
+<tr>
 <td colspan="7">Bestandsabhängige Abzugskriterien</td>
 </tr>
 </tr>
