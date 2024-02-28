@@ -22,9 +22,9 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 18 | Translations | Translations for VuFind 9.0 | 9.0 | Committed by Demian Katz: [IT](https://github.com/vufind-org/vufind/commit/1af315b91a4f61ec3b8f3cd511b3acdb583994c0) [RU](https://github.com/vufind-org/vufind/commit/c50eb83672a5581cf529fe6f2b2ba68619d6620a#diff-f00da350c8a1ead4e150ccbfbaef5217a1447df5d35c23ec973b756522f7c779) |
 | 19 | Record Links | Bugfix to avoid generating broken links | 9.0 | [#2841](https://github.com/vufind-org/vufind/pull/2841) |
 | 20 | Browse | Bugfix to use similar number facets in browse as in facets | 9.0 | [#2968](https://github.com/vufind-org/vufind/pull/2968) |
-| 21 | Facets | Add filtering capability to facet list pop-up | 10.0? | [#2991](https://github.com/vufind-org/vufind/pull/2991) |
+| 21 | Facets | Add filtering capability to facet list pop-up | 10.0 | [#2991](https://github.com/vufind-org/vufind/pull/2991) |
 | 22 | CachingDownloader | Use CachingDownloader in Google + Orb Cover Loaders  | 9.1 | [#2659](https://github.com/vufind-org/vufind/pull/2659) |
-| 23 | ImageLink | Fix escaping problem in ImageLink | 10.0? | [#3345](https://github.com/vufind-org/vufind/pull/3345) |
+| 23 | ImageLink | Fix escaping problem in ImageLink | 10.0 | [#3345](https://github.com/vufind-org/vufind/pull/3345) + [#3429](https://github.com/vufind-org/vufind/pull/3429) |
 | 24 | ParamBag | Avoid duplicate parameters after merge | 10.0? | [#3368](https://github.com/vufind-org/vufind/pull/3368) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
