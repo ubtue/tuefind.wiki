@@ -25,7 +25,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 21 | Facets | Add filtering capability to facet list pop-up | 10.0 | [#2991](https://github.com/vufind-org/vufind/pull/2991) |
 | 22 | CachingDownloader | Use CachingDownloader in Google + Orb Cover Loaders  | 9.1 | [#2659](https://github.com/vufind-org/vufind/pull/2659) |
 | 23 | ImageLink | Fix escaping problem in ImageLink | 10.0 | [#3345](https://github.com/vufind-org/vufind/pull/3345) + [#3429](https://github.com/vufind-org/vufind/pull/3429) |
-| 24 | ParamBag | Avoid duplicate parameters after merge | 10.0? | [#3368](https://github.com/vufind-org/vufind/pull/3368) |
+| 24 | ParamBag | Avoid duplicate parameters after merge | 10.0 | [#3368](https://github.com/vufind-org/vufind/pull/3368) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
