@@ -114,3 +114,5 @@
   * E-Mail Verifikation (beim Anlegen von neuen + einloggen mit bestehendem Benutzerkonto)
 * 9.0
   * Cookie Consent Popup
+* 9.1
+  * (Hauptsächlich technische Änderungen, insb. neue Solr/SolrMarc-Version)
