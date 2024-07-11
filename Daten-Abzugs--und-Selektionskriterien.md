@@ -11,8 +11,8 @@ folgenden Feldern Querverweise enthalten sind:<br>
 4120-4129 = MARC 776;<br>
 4160, 4180-4189, 4241 = MARC 773
 
-Nach der Migration der Daten aus Innsbruck zusätzlich<br>
-* 0575 ist mit BIIN, KALD, GIRA, DAKR oder AUGU belegt <br>
+Zusätzlich die Daten der Kooperationspartner aus Innsbruck, Lausanne, Münster und Würzburg:<br>
+* 0575 ist mit BIIN, KALD, GIRA, BiBIL, DAKR oder AUGU belegt <br>
 und Abrufzeichen mtex in Feld 0575 ist *nicht* vorhanden
 
 Erklärung mtex: um (schon positiv selektierte) Titel dauerhaft vom IxTheo auszuschließen, wird in 0575 mtex gesetzt
@@ -29,14 +29,24 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <th>Marc</th>
 <th>Info</th>
 </tr>
+<tr>
 <td>1</td>
 <td>Abrufzeichen</td>
 <td>BIIN</td>
 <td>0575</td>
 <td>935 $a[Wert]</td>
-<td>Migrationsdaten aus der BIDLI Datenbank (Innsbruck)</td>
+<td>(Migrations-)daten aus der BIDLI Datenbank (Innsbruck)</td>
+</tr>
 <tr>
 <td>2</td>
+<td>Abrufzeichen</td>
+<td>BiBIL</td>
+<td>0575</td>
+<td>935 $a[Wert]</td>
+<td>(Migrations-)daten aus der BiBIL Datenbank (Lausanne)</td>
+</tr>
+<tr>
+<td>3</td>
 <td>IxTheo-Klassen</td>
 <td>H*</td>
 <td>6700</td>
@@ -44,7 +54,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <td></td>
 </tr>
 <tr>
-<td>3</td>
+<td>4</td>
 <td>DDC Klassen</td>
 <td>22*</td>
 <td>5010</td>
@@ -52,7 +62,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <td></td>
 </tr>
 <tr>
-<td>4</td>
+<td>5</td>
 <td>RVK Klassen</td>
 <td>BC*</td>
 <td>5090</td>
@@ -60,7 +70,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <td></td>
 </tr>
 <tr>
-<td>5</td>
+<td>6</td>
 <td>Basisklassifikation (BK)</td>
 <td>11.3* und/oder<br> 11.4*</td>
 <td>5301-5309</td>
@@ -68,7 +78,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <td></td>
 </tr>
 <tr>
-<td>6</td>
+<td>7</td>
 <td>Titel, die mit einem Normsatz verknüpft sind,<br>der die GND Systematik enthält</td>
 <td>3.2*</td>
 <td>065</td>
@@ -76,7 +86,7 @@ Die Daten für die Bibelwissenschaften beruhen auf dem selben Datenabzug wie IxT
 <td></td>
 </tr>
 <tr>
-<td>7</td>
+<td>8</td>
 <td>SSG-Kennzeichen für den Alten Orient</td>
 <td>6,22</td>
 <td>5056</td>
