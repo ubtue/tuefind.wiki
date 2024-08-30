@@ -18,7 +18,7 @@ Da Entitlement + Encryption Key geheim sind, sind diese nicht auf GitHub zu find
 ### Metadaten
 | PICA  | MARC21 | Beschreibung | Beispiel |
 | ------------- | ------------- | ------------- | ------------- |
-| ? | LOK 85640 | Link auf den HAN-Server inkl. Lizenz-ID. Notwendig für die Zuordnung, welche Lizenz für den Zugriff auf diesen Titel verwendet wird.  | http://proxy.fid-lizenzen.de/han/rx-hdr/ |
+| 7133? | LOK 85640 | Link auf den HAN-Server inkl. Lizenz-ID. Notwendig für die Zuordnung innerhalb von TueFind, welche Lizenz für den Zugriff auf diesen Titel verwendet wird. | http://proxy.fid-lizenzen.de/han/rx-hdr/ |
 
 ### Zugriffs-URL von außen
 Sind Metadaten + Lizenz korrekt hinterlegt, so wird in der Volltitelanzeige ein entsprechender Zugriffslink angezeigt. Beim Öffnen des Links wird eine Login-Prüfung durchgeführt. 
@@ -48,4 +48,4 @@ Es waren bereits weitere Lizenzen für E-Book-Pakete im Gespräch, wobei die Liz
 ### KrimDok
 Lizenz-Präfix: "kx-"
 
-Für KrimDok werden die Prozesse derzeit noch aufgesetzt. Kandidaten hierfür sind E-Book-Pakete von Nomos (Strafrecht und Kriminologie) sowie von Duncker & Humbloth. Die Vorgehensweise unterscheidet sich von RelBib, da bei KrimDok primär Backlist-Titel eine Rolle spielen. 
+Für KrimDok werden die Prozesse derzeit noch aufgesetzt. Kandidaten hierfür sind E-Book-Pakete von Nomos (Strafrecht und Kriminologie) sowie von Duncker & Humbloth. Die Vorgehensweise unterscheidet sich von RelBib, da bei KrimDok primär Backlist-Titel eine Rolle spielen. Die Titel werden derzeit vom E-Book-Pool (EBP) über den K10plus nach KrimDok ausgespielt.
