@@ -3,6 +3,9 @@ Diese Seite dient der Dokumentation der Prozesse rund um das [Kompetenzzentrum f
 ## Grundprinzip
 Das KfL stellt Zugänge für freigeschaltete Lizenzen über einen Reverse Proxy zur Verfügung, siehe [HAN-Server](https://www.hh-han.com).
 
+## Zugangsbeschränkung
+Speziell für die Tübinger FIDs gilt, dass die Authentifizierung direkt über das TueFind-Benutzerkonto erfolgt. Hierfür wurden verschiedene Anpassungen durchgeführt. Ein separater Login auf der KfL-Seite ist dadurch nicht mehr notwendig. Bei Zugriffen übergibt TueFind eine anonymisierte Benutzer-ID an den HAN-Server, über den im Zweifelsfall (auf manuelle Anfrage des KfL mit Angabe der Guid) auf unserer Seite ein Benutzer zugeordnet und im Bedarfsfall für den Zugriff gesperrt werden kann (erfolgt direkt in der DB über user.tuefind_license_access_locked = 1). Dem Benutzer wird dann der Zugriff verweigert und es wird eine entsprechende Fehlermeldung angezeigt.
+
 ## Notwendige Informationen für TueFind
 ### Konfiguration
 Eine Lizenz kann entweder für einen einzelnen Titel (z.B. einzelnes E-Book) oder auch für mehrere Titel (z.B. E-Book-Paket) gültig sein. Die Lizenz muss vorab durch das KfL manuell im HAN-Server freigeschaltet werden. Wir benötigen pro Lizenz 2 Informationen':
