@@ -8,7 +8,7 @@ Speziell für die Tübinger FIDs gilt, dass die Authentifizierung direkt über d
 
 ## Notwendige Informationen für TueFind
 ### Konfiguration
-Eine Lizenz kann entweder für einen einzelnen Titel (z.B. einzelnes E-Book) oder auch für mehrere Titel (z.B. E-Book-Paket) gültig sein. Die Lizenz muss vorab durch das KfL manuell im HAN-Server freigeschaltet werden. Wir benötigen pro Lizenz 2 Informationen':
+Eine Lizenz kann entweder für einen einzelnen Titel (z.B. einzelnes E-Book) oder auch für mehrere Titel (z.B. E-Book-Paket) gültig sein. Die Lizenz muss vorab durch das KfL manuell im HAN-Server freigeschaltet werden. Wir benötigen pro Lizenz 2 Informationen:
 * Lizenz-ID, z.B. "rx-hdr"
 * Entitlement (geheimer Lizenzschlüssel). Kann beliebig lang sein z.B. "123456789123456789"
 * (Außerdem haben wir vom KfL bereits einen Encryption Key erhalten. Dieser gilt übergreifend für alle Lizenzen, muss also nicht pro Lizenz neu angefordert werden.)
@@ -19,7 +19,17 @@ Da Entitlement + Encryption Key geheim sind, sind diese nicht auf GitHub zu find
 | PICA  | MARC21 | Beschreibung | Beispiel |
 | ------------- | ------------- | ------------- | ------------- |
 | ? | LOK 85640 | Link auf den HAN-Server inkl. Lizenz-ID. Notwendig für die Zuordnung, welche Lizenz für den Zugriff auf diesen Titel verwendet wird.  | http://proxy.fid-lizenzen.de/han/rx-hdr/ |
-| ? |   | | |
+
+### Zugriffs-URL von außen
+Sind Metadaten + Lizenz korrekt hinterlegt, so wird in der Volltitelanzeige ein entsprechender Zugriffslink angezeigt. Beim Öffnen des Links wird eine Login-Prüfung durchgeführt. 
+
+Es ist möglich, von außen direkt zu dieser Seite zu springen, z.B. mit folgendem URL-Schema (Beispiel RelBib):
+https://relbib.de/redirect-license/1677766123
+
+Statt der K10plus-PPN kann auch eine andere ID verwendet werden, sofern ein Präfix angegeben wird:
+https://relbib.de/redirect-license/(DE-599)ZDB2985306-0
+
+Das gilt potentiell für alle IDs mit Präfix die im Datensatz unter MARC21 035a angegeben sind, insb. auch (EBP) falls vorhanden.
 
 ## Besonderheiten der FID-Systeme
 ### IxTheo
