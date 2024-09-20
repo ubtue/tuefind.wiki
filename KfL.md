@@ -20,7 +20,7 @@ Da Entitlement + Encryption Key geheim sind, sind diese nicht auf GitHub zu find
 ### Metadaten
 | PICA  | MARC21 | Beschreibung | Beispiel |
 | ------------- | ------------- | ------------- | ------------- |
-| 7133? | LOK 85640 | Link auf den HAN-Server inkl. Lizenz-ID. Notwendig für die Zuordnung innerhalb von TueFind, welche Lizenz für den Zugriff auf diesen Titel verwendet wird. | http://proxy.fid-lizenzen.de/han/rx-hdr/ |
+| 7133? | LOK 85640 | URL auf den HAN-Server inkl. Lizenz-ID. Notwendig für die Zuordnung innerhalb von TueFind, welche Lizenz für den Zugriff auf diesen Titel verwendet wird. | Ist die Lizenz nur für 1 Monografie gültig kann sie kurz ausfallen: http://proxy.fid-lizenzen.de/han/rx-hdr/ Gilt die Lizenz für mehrere Titel (z.B. bei eBook-Paketen) muss das einzelne Dokument identifiziert werden können, z.B. http://proxy.fid-lizenzen.de/han/rx-ebookcentral/ebookcentral.proquest.com/lib/fidreli/detail.action?docID=4397556  |
 
 ### Zugriffs-URL von außen
 Sind Metadaten + Lizenz korrekt hinterlegt, so wird in der Volltitelanzeige ein entsprechender Zugriffslink angezeigt. Beim Öffnen des Links wird eine Login-Prüfung durchgeführt. 
