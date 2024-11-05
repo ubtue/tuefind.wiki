@@ -66,4 +66,25 @@
 
 </td>
 </tr>
+
+<tr>
+<td>5</td>
+<td>Zeitschrift für bayerische Kirchengeschichte (1887-2013) <br>
+- Beiträge zur bayerischen Kirchengeschichte (1894-1925)<br>
+- Blätter für bayerische Kirchengeschichte (1887-1891)</td>
+<td>
+
+<table>
+<tr>
+<td>Dig</td>
+<td>Kat</td> 
+<!--
+<td><a href="[URL]">OJS</a></td>
+<td><a href="https://ixtheo.de/Record/[record-Nummer]">IxTheo</a></td> 
+-->
+</tr>
+</table>
+
+</td>
+</tr>
 </table>
