@@ -83,6 +83,7 @@
 * Zitierstile, Exporte
 
 ## Versionsspezifisch
+Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® Change Log](https://vufind.org/wiki/changelog). 
 * 6.1
   * wird die DOI mit exportiert? (Add DOI to RIS export)
 * 7.0
@@ -116,3 +117,15 @@
   * Cookie Consent Popup
 * 9.1
   * (Hauptsächlich technische Änderungen, insb. neue Solr/SolrMarc-Version)
+* 10.0
+  * Facetten: In einigen Facetten steht unter "mehr" jetzt auch ein "Filter" zur Verfügung (Abhängig vom Typ der Facette)
+  * Explain: Im Suchergebnis wird für jeden Treffer ein Score angezeigt => es kann eine Erläuterung bezüglich der Solr-Felder angezeigt werden (wird vorauss. nur auf dem Testserver für interne Diagnosezwecke aktiviert, und auch nicht in allen Instanzen, also definitiv nicht auf dem Liveserver)
+  * Mehrere Softwareteile wurden technisch überarbeitet, sieht ggf gleich aus aber bitte intensiv testen
+    * Suchergebnisse werden dynamisch mittels AJAX nachgeladen (z.B. beim Wechsel der Ergebnisseite)
+    * Spellchecker + Autocomplete
+    * Sämtliche Datenbankzugriffe (insb. im Bezug auf das Benutzerkonto, Favoritenlisten, gespeicherte Suchen, und so weiter)
+    * Darstellung des Menüs im Benutzerkonto
+    * Virtuelles Keyboard
+    * FRBR-Funktionalität (Ermittlung / Anzeige unterschiedlicher Versionen des gleichen Datensatzes)
+    * Neuzugänge
+    * u.v.m.
