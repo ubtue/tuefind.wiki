@@ -69,6 +69,7 @@
 * Abo-Liste (Meine Alerts)
 * RSS-Liste (Meine Feeds)
 * Gespeicherte Suchen
+* Meine Publikationen
 
 ## Piwik/Matomo
 * Snippet richtig eingebunden?
