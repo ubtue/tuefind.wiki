@@ -3,12 +3,15 @@ Autor: Martin Faßnacht
 ## Gezählte Quellen
 Die Normdaten der GND enthalten Daten, die Zählungen aufweisen und im Kontext einer Suche im IxTheo relevant sind:
 
-* Bibelstellen
-* Rechtskanones des CIC / CCEO
+* Bibelstellen<br>
+Technischer Überblick: https://github.com/ubtue/ixTheo/wiki/Bibelstellensuche---Technischer-%C3%9Cberblick<br>
+Konkordanzen: https://github.com/ubtue/tuefind/wiki/Bibelstellensuche-Konkordanzen
+* Rechtskanones des CIC / CCEO<br>
+https://github.com/ubtue/tuefind/wiki/Codices
 
 Teilweise in der GND normierte Daten; in der Regel aber nicht-normierte Daten
-* Zeitangaben (Datum)
-
+* Zeitangaben (Datum)<br>
+https://github.com/ubtue/tuefind/wiki/Times
 
 ## Umsetzungsprinzip
 1. Die Zuweisungen zu einem Bezugswerk (z.B. ein bestimmtes Buch der Bibel, Canon eines Rechtswerkes oder eine Zeitspanne) und die Zählungen in den GND-Normdaten oder in nicht normierten Feldern werden in numerische Codes übersetzt
