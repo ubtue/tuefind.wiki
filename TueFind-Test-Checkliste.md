@@ -82,6 +82,7 @@
 * Security
   * Speziell Clickjacking, X-Frame-Options header
 * Zitierstile, Exporte
+* KfL-bezogene Lizenzzugriffe
 
 ## Versionsspezifisch
 Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® Change Log](https://vufind.org/wiki/changelog). 
