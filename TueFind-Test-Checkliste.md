@@ -38,9 +38,11 @@
 ## Nutzungsmöglichkeit
 * Volltextzugriff bei ‚open access‘ – ok?
 * Volltextzugriff bei lizenzierten Angeboten:
-* Funktioniert die Bestellung über SUBITO?
-* Funktioniert die Bestellung über TAD?
-* Auslösen einer Bestellung, wenn Buch über Fernleihe nicht erhältlich (PDA Funktion)
+  * Funktioniert die Bestellung über SUBITO?
+  * Funktioniert die Bestellung über TAD?
+  * Auslösen einer Bestellung, wenn Buch über Fernleihe nicht erhältlich (PDA Funktion)
+  * KfL-bezogene Lizenzzugriffe
+
 
 ## Personenseiten
 * Grundlegende Funktionalitäten ähnlich wie bei Titeln (Kurzanzeige, Vollanzeige, Facetten usw.)
@@ -82,7 +84,6 @@
 * Security
   * Speziell Clickjacking, X-Frame-Options header
 * Zitierstile, Exporte
-* KfL-bezogene Lizenzzugriffe
 
 ## Versionsspezifisch
 Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® Change Log](https://vufind.org/wiki/changelog). 
