@@ -15,10 +15,11 @@ Die Metadaten werden durch das BSZ in den K10plus eingespielt.
 Wir erhalten die Datensätze mit den regulären Abzügen vom BSZ.
 
 ### Konfiguration
-Eine Lizenz kann entweder für einen einzelnen Titel (z.B. einzelnes E-Book) oder auch für mehrere Titel (z.B. E-Book-Paket) gültig sein. Die Lizenz muss vorab durch das KfL manuell im HAN-Server freigeschaltet werden. Wir benötigen pro Lizenz 2 Informationen:
+Eine Lizenz kann entweder für einen einzelnen Titel (z.B. einzelnes E-Book) oder auch für mehrere Titel (z.B. E-Book-Paket) gültig sein. Die Lizenz muss vorab durch das KfL manuell im HAN-Server freigeschaltet werden. Wir benötigen pro Lizenz mindestens 2 Informationen:
 * Lizenz-ID, z.B. "rx-hdr"
 * Entitlement (geheimer Lizenzschlüssel). Kann beliebig lang sein z.B. "123456789123456789"
 * (Außerdem haben wir vom KfL bereits einen Encryption Key erhalten. Dieser gilt übergreifend für alle Lizenzen, muss also nicht pro Lizenz neu angefordert werden.)
+* Optional: Bei uns intern kann festgelegt werden ob der Zugriff nur für Benutzer aus dem DACH-Raum freigeschaltet werden soll. Die Prüfung erfolgt gegen die Länderangabe im Benutzerkonto.
 
 Da Entitlement + Encryption Key geheim sind, sind diese nicht auf GitHub zu finden. Sie liegen direkt auf den entsprechenden Servern im local_overrides-Verzeichnis. Die entsprechende Datei wird je nach System in der entsprechenden config/vufind/tuefind.ini eingebunden.
 
