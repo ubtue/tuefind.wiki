@@ -9,6 +9,11 @@ Hinweis: Das KfL stellt mehrere Arten von Lizenzen zur Verfügung (z.B. auch Nat
 Speziell für die Tübinger FIDs gilt, dass die Authentifizierung direkt über das TueFind-Benutzerkonto erfolgt. Hierfür wurden verschiedene Anpassungen durchgeführt. Ein separater Login auf der KfL-Seite ist dadurch nicht mehr notwendig. Bei Zugriffen übergibt TueFind eine anonymisierte Benutzer-ID an den HAN-Server, über den im Zweifelsfall (auf manuelle Anfrage des KfL mit Angabe der Guid) auf unserer Seite ein Benutzer zugeordnet und im Bedarfsfall für den Zugriff gesperrt werden kann (erfolgt direkt in der DB über user.tuefind_license_access_locked = 1). Dem Benutzer wird dann der Zugriff verweigert und es wird eine entsprechende Fehlermeldung angezeigt.
 
 ## Notwendige Informationen für TueFind
+### Datenfluss
+Metadaten werden vom KfL in [FIDELIO](https://kxp.k10plus.de/DB=1.84/) bereitgestellt.
+Die Metadaten werden durch das BSZ in den K10plus eingespielt.
+Wir erhalten die Datensätze mit den regulären Abzügen vom BSZ.
+
 ### Konfiguration
 Eine Lizenz kann entweder für einen einzelnen Titel (z.B. einzelnes E-Book) oder auch für mehrere Titel (z.B. E-Book-Paket) gültig sein. Die Lizenz muss vorab durch das KfL manuell im HAN-Server freigeschaltet werden. Wir benötigen pro Lizenz 2 Informationen:
 * Lizenz-ID, z.B. "rx-hdr"
@@ -42,6 +47,10 @@ Für IxTheo wurde der Prozess noch nicht aufgesetzt.
 ### RelBib
 Lizenz-Präfix: "rx-"
 
+Hinweise zum Datenfluss:
+- Vor der Einspielung in FIDELIO wird vom KfL in den Titeldaten ein spezifischer Proxy‑Link ergänzt, zudem werden die Daten durch Kennzeichen wie etwa das Produktsigel und das FID‑Kennzeichen (hier: FID‑REWI‑DE‑21) angereichert.
+- Das BSZ spielt die FIDELIO-Datensätze der PDA-Ebooks in den K10plus-Hauptbestand ein und reichert sie mit unserem TUIXTH-Exemplarsatz an: Dieser enthält den buchspezifischen Proxy-Link in PICA-Feld 7133 `[http://proxy.fid-lizenzen.de/han/rx-ebookcentral/ebookcentral.proquest.com/lib/fidreli/detail.action?docID=<ID>]` und das Abrufzeichen rwpq in PICA-Feld 8012. Außerdem sollten in den Titeldaten noch die PICA-Felder 0575 mteo und 5056 0 (ehemaliges SSG-Kennzeichen) ergänzt werden.
+
 Für RelBib ist die Lizenz bereits für das Handbuch der Religionen aktiv:
 https://relbib.de/Record/1677766123
 
@@ -51,3 +60,7 @@ Es waren bereits weitere Lizenzen für E-Book-Pakete im Gespräch, wobei die Liz
 Lizenz-Präfix: "kx-"
 
 Für KrimDok werden die Prozesse derzeit noch aufgesetzt. Kandidaten hierfür sind E-Book-Pakete von Nomos (Strafrecht und Kriminologie) sowie von Duncker & Humbloth. Die Vorgehensweise unterscheidet sich von RelBib, da bei KrimDok primär Backlist-Titel eine Rolle spielen. Die Titel werden derzeit vom E-Book-Pool (EBP) über den K10plus nach KrimDok ausgespielt.
+
+Hinweise zum Datenfluss: 
+- Sollte möglichst analog zu RelBib sein
+- Das lokale Abrufzeichen in Feld 8012 verwenden wir (Religionswissenschaft) hauptsächlich, um damit eine Möglichkeit zu erhalten die Sammlung als Ganzes aufzurufen. Theoretisch ginge das auch mit dem Paketsigel. Da vieles aber schon über lokale Abrufzeichen bei uns läuft, würde es auch nicht schaden, dieses zu vergeben. Das müsste nur mit Martina Kellmeyer vorab abgestimmt werden (sie prüft dann, ob das Abrufzeichen noch „frei“ ist). Auch die Belegung der Felder 0575 und 5056 wird beim FID Kriminologie entsprechend angepasst werden müssen, da sie ja andere Kennungen verwenden als wir. 
