@@ -60,7 +60,7 @@ Es waren bereits weitere Lizenzen für E-Book-Pakete im Gespräch, wobei die Liz
 ### KrimDok
 Lizenz-Präfix: "kx-"
 
-Für KrimDok werden die Prozesse derzeit noch aufgesetzt. Kandidaten hierfür sind E-Book-Pakete von Nomos (Strafrecht und Kriminologie) sowie von Duncker & Humbloth. Die Vorgehensweise unterscheidet sich von RelBib, da bei KrimDok primär Backlist-Titel eine Rolle spielen. Die Titel werden derzeit vom E-Book-Pool (EBP) über den K10plus nach KrimDok ausgespielt.
+Für KrimDok sind bereits Lizenzen aktiv, z.B. für die E-Book-Pakete von [Nomos](https://krimdok.uni-tuebingen.de/Record/1898439729) (Strafrecht und Kriminologie) sowie von Duncker & Humbloth. Die Vorgehensweise unterscheidet sich von RelBib, da bei KrimDok primär Backlist-Titel eine Rolle spielen. Die Titel wurden vom E-Book-Pool (EBP) über den K10plus nach KrimDok ausgespielt.
 
 Hinweise zum Datenfluss: 
 - Sollte möglichst analog zu RelBib sein
