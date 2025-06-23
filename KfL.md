@@ -65,3 +65,8 @@ Für KrimDok sind bereits Lizenzen aktiv, z.B. für die E-Book-Pakete von [Nomos
 Hinweise zum Datenfluss: 
 - Sollte möglichst analog zu RelBib sein
 - Das lokale Abrufzeichen in Feld 8012 verwenden wir (Religionswissenschaft) hauptsächlich, um damit eine Möglichkeit zu erhalten die Sammlung als Ganzes aufzurufen. Theoretisch ginge das auch mit dem Paketsigel. Da vieles aber schon über lokale Abrufzeichen bei uns läuft, würde es auch nicht schaden, dieses zu vergeben. Das müsste nur mit Martina Kellmeyer vorab abgestimmt werden (sie prüft dann, ob das Abrufzeichen noch „frei“ ist). Auch die Belegung der Felder 0575 und 5056 wird beim FID Kriminologie entsprechend angepasst werden müssen, da sie ja andere Kennungen verwenden als wir. 
+
+
+***
+## Sonstiges
+* Die KfL-IDs werden bei uns in Solr indexiert, d.h. man kann z.B. mittels "kfl:*" nach allen Titeln suchen in denen entsprechende Metadaten hinterlegt sind.
