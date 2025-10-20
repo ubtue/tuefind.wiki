@@ -132,3 +132,5 @@ Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® 
     * FRBR-Funktionalität (Ermittlung / Anzeige unterschiedlicher Versionen des gleichen Datensatzes)
     * Neuzugänge
     * u.v.m.
+* 10.2
+  * Allgemeine flächendeckende Änderungen an Templates (Vorbereitung der Bootstrap5-Migration in 11.0)
