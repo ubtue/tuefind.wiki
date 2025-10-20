@@ -133,4 +133,5 @@ Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® 
     * Neuzugänge
     * u.v.m.
 * 10.2
+  * Neue Solr-Version: 9.8.1 (sämtliche Suchen etc. sind betroffen)
   * Allgemeine flächendeckende Änderungen an Templates (Vorbereitung der Bootstrap5-Migration in 11.0)
