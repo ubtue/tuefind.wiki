@@ -26,10 +26,10 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 22 | CachingDownloader | Use CachingDownloader in Google + Orb Cover Loaders  | 9.1 | [#2659](https://github.com/vufind-org/vufind/pull/2659) |
 | 23 | ImageLink | Fix escaping problem in ImageLink | 10.0 | [#3345](https://github.com/vufind-org/vufind/pull/3345) + [#3429](https://github.com/vufind-org/vufind/pull/3429) |
 | 24 | ParamBag | Avoid duplicate parameters after merge | 10.0 | [#3368](https://github.com/vufind-org/vufind/pull/3368) |
-| 25 | Sitemap | Add Change Tracker information to Sitemap | 10.1? | [#3641](https://github.com/vufind-org/vufind/pull/3641) |
-| 26 | Canonical Links | SEO: Add canonical URLs | 10.1? | [#3655](https://github.com/vufind-org/vufind/pull/3655) |
-| 27 | Nofollow in search result toolbar | SEO: Add rel="nofollow" to multiple links | 10.1? | [#3831](https://github.com/vufind-org/vufind/pull/3831) |
-| 28 | schema.org: Make default type "Product" depending on ILS | SEO | 10.1? | [#3849](https://github.com/vufind-org/vufind/pull/3849) |
+| 25 | Sitemap | Add Change Tracker information to Sitemap | 10.0 | [#3641](https://github.com/vufind-org/vufind/pull/3641) |
+| 26 | Canonical Links | SEO: Add canonical URLs | 10.0 | [#3655](https://github.com/vufind-org/vufind/pull/3655) |
+| 27 | Nofollow in search result toolbar | SEO: Add rel="nofollow" to multiple links | 10.1 | [#3831](https://github.com/vufind-org/vufind/pull/3831) |
+| 28 | schema.org: Make default type "Product" depending on ILS | SEO | 10.1 | [#3849](https://github.com/vufind-org/vufind/pull/3849) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
