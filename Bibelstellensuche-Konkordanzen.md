@@ -12,5 +12,9 @@ Zuordnung einer eindeutigen Bibelbuch-Bezeichnung (string) zu einer eindeutigen,
 4. [pericopes_to_codes.map](https://github.com/ubtue/ub_tools/blob/master/cpp/data/bibleRef/pericopes_to_codes.map)<br>
 Manche Perikopen haben eine sprechende Bezeichnung (z.B. vaterunser). Diese werden auf die entsprechenden Bibelstellen Codes gemappt. Auf diese Weise kann man im Modus der Bibelstellensuche auch mit den sprechenden Bezeichnungen suchen. Das ist vor allem vorteilhaft bei Perikopen, die bei den Synoptikern vorkommen; diese können so in einer Suche gefunden werden (salbung in bethanien).<br>
 Beispiel: [Suche nach "Verklärung Christi"](https://www.ixtheo.de/Search/Results?lookfor=verkl%C3%A4rung+christi&type=BibleRangeSearch&botprotect=)
-5. [SolrDefault.php](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/RecordDriver/SolrDefault.php#L191)<br>
-Anzeige der Bibelstellen (immer auf Englisch) in der Kurztitelanzeige. Dadurch kann der Nutzer die Relevanz-Sortierung nachvollziehen und bewerten.
+
+Innerhalb von VuFind:
+1. [SolrDefault.php](https://github.com/ubtue/tuefind/blob/master/module/IxTheo/src/IxTheo/RecordDriver/SolrDefault.php#L191)<br>
+Anzeige der Bibelstellen (immer auf Englisch) in der Kurztitelanzeige. Dadurch kann der Nutzer die Relevanz-Sortierung nachvollziehen und bewerten.<br>
+Hinweis: Die Liste wird derzeit aus dem Code ausgelagert und in [INI-Dateien](https://github.com/ubtue/tuefind/tree/master/local/tuefind/languages/BibleChapters) verschoben, damit die angezeigten Bibelstellen potenziell übersetzt werden können.
+
