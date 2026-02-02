@@ -36,3 +36,8 @@ The original VuFind changelog can be found here: https://vufind.org/wiki/changel
 Additional information (minor bugfixes, etc.) can be found here:
 - Pull Requests: https://github.com/vufind-org/vufind/pulls?q=is%3Apr+author%3Amtrojan-ub
 - Commits: https://github.com/vufind-org/vufind/commits?author=mtrojan-ub
+
+## Modules
+In addition, there are certain features which are mainly being developed for the german special information services community and therefore being stored in separate modules which can be import into VuFind via [Composer](https://vufind.org/wiki/development:recommended_tools:composer):
+- [BEACONfinder](https://github.com/ubtue/vufind-beacon-finder)
+- [Collapse & Expand](https://github.com/ubtue/vufind-collapse-expand)
