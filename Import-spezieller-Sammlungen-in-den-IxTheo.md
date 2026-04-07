@@ -58,7 +58,9 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <tr><td>si</td><td>4973</td><td>Slowenien</td></tr>
 <tr><td>sk</td><td>4373</td><td>Slowakei</td></tr>
 <tr><td>so</td><td>496</td><td>Südosteuropa / Balkanhalbinsel</td></tr>
-<tr><td>sp</td><td>4971</td><td>Serbien</td></tr>
+<tr><td>sp</td><td>4971</td><td>Serbien (hier auch: Serbien
+und Montenegro, Jugoslawien
+(1991-2003))</td></tr>
 <tr><td>tj</td><td>586</td><td>Tadschikistan</td></tr>
 <tr><td>tm</td><td>585</td><td>Turkmenistan</td></tr>
 <tr><td>tr</td><td>561</td><td>Türkei, Osmanisches Reich</td></tr>
