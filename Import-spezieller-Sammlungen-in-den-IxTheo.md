@@ -11,7 +11,7 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <th>Sache</th>
 </tr>
 <tr><td>re</td><td>200</td><td>Religion*</td></tr>
-<tr><td>rg</td><td>2009</td><td>Kirchen- und Religionsgeschichte</td></tr>
+<tr><td>rg</td><td>200.9</td><td>Kirchen- und Religionsgeschichte</td></tr>
 </table>
 
 #### Geographica
