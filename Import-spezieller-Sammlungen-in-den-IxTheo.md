@@ -88,7 +88,7 @@ und Montenegro, Jugoslawien
 </tr>
 <tr>
 <td>Geographikum</td>
-<td>G: al, am, az, ba, bg, bk, by, bz, cz, ee, fi, ge, gr, gu, hr, hu, ka, kg, ko, kz, la, lt, lv, md, me, mk, mo, oe, pl, ro, ru, sb, sc, si, sk, so, sp, tj, tm, tr, ua, uz, zs, zy - jeweils OR</td>
+<td>G: af, al, am, az, ba, bg, bk, by, bz, cz, ee, fi, ge, gr, gu, hr, hu, is, ka, kg, ko, kz, la, lt, lv, md, me, mk, mo, oe, pl, ro, ru, sb, sc, si, sk, so, sp, tj, tm, tr, ua, uz, zs, zy - jeweils OR</td>
 </tr>
 </table>
 
