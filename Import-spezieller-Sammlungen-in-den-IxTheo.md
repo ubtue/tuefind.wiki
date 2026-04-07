@@ -49,7 +49,8 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <tr><td>me</td><td>49745</td><td>Montenegro</td></tr>
 <tr><td>mk</td><td>4976</td><td>Nordmazedonien</td></tr>
 <tr><td>mo</td><td>437</td><td>Ostmitteleuropa: Ungarn, Polen, Tschechische Rep., Slowakei</td></tr>
-<tr><td>oe</td><td>47</td><td>Osteuropa</td></tr>
+<tr><td>oe</td><td>47</td><td>Osteuropa (hier: nur Osteuropa; UdSSR und GUS
+in "UdSSR und GUS" (gu))</td></tr>
 <tr><td>pl</td><td>438</td><td>Polen</td></tr>
 <tr><td>ro</td><td>498</td><td>Rumänien</td></tr>
 <tr><td>ru</td><td>471</td><td>Russland</td></tr>
