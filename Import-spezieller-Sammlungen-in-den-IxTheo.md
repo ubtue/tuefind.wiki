@@ -57,7 +57,8 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <tr><td>sc</td><td>48</td><td>Skandinavien / Nordeuropa</td></tr>
 <tr><td>si</td><td>4973</td><td>Slowenien</td></tr>
 <tr><td>sk</td><td>4373</td><td>Slowakei</td></tr>
-<tr><td>so</td><td>496</td><td>Südosteuropa / Balkanhalbinsel</td></tr>
+<tr><td>so</td><td>496</td><td>Südosteuropa / Balkanhalbinsel (hier auch: Jugoslawien (1918-
+1991))</td></tr>
 <tr><td>sp</td><td>4971</td><td>Serbien (hier auch: Serbien
 und Montenegro, Jugoslawien
 (1991-2003))</td></tr>
