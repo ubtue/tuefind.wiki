@@ -39,6 +39,7 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <tr><td>gu</td><td>94708</td><td>UdSSR und GUS</td></tr>
 <tr><td>hr</td><td>4972</td><td>Kroatien</td></tr>
 <tr><td>hu</td><td>439</td><td>Ungarn</td></tr>
+<tr><td>is</td><td>4912</td><td>Island</td></tr>
 <tr><td>ka</td><td>475</td><td>Kaukasus</td></tr>
 <tr><td>kg</td><td>5843</td><td>Kirgisien</td></tr>
 <tr><td>ko</td><td>4975</td><td>Kosovo</td></tr>
