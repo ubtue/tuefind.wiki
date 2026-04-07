@@ -22,6 +22,7 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <th>DDC (Hilfstafel 2)</th>
 <th>Geographikum</th>
 </tr>
+<tr><td>af</td><td>581</td><td>Afghanistan (hier auch: Hindukusch) </td></tr>
 <tr><td>al</td><td>4965</td><td>Albanien</td></tr>
 <tr><td>am</td><td>4756</td><td>Armenien</td></tr>
 <tr><td>az</td><td>4754</td><td>Aserbaidschan</td></tr>
