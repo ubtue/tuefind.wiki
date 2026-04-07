@@ -47,7 +47,7 @@ Die folgenden zwei Sachgebiete aus den aufgezählten Geographica werden in den I
 <tr><td>lv</td><td>4796</td><td>Lettland</td></tr>
 <tr><td>md</td><td>476</td><td>Moldawien</td></tr>
 <tr><td>me</td><td>49745</td><td>Montenegro</td></tr>
-<tr><td>mk</td><td>4976</td><td>Makedonien</td></tr>
+<tr><td>mk</td><td>4976</td><td>Nordmazedonien</td></tr>
 <tr><td>mo</td><td>437</td><td>Ostmitteleuropa: Ungarn, Polen, Tschechische Rep., Slowakei</td></tr>
 <tr><td>oe</td><td>47</td><td>Osteuropa</td></tr>
 <tr><td>pl</td><td>438</td><td>Polen</td></tr>
