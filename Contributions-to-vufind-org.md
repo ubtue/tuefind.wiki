@@ -30,6 +30,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 26 | Canonical Links | SEO: Add canonical URLs | 10.0 | [#3655](https://github.com/vufind-org/vufind/pull/3655) |
 | 27 | Nofollow in search result toolbar | SEO: Add rel="nofollow" to multiple links | 10.1 | [#3831](https://github.com/vufind-org/vufind/pull/3831) |
 | 28 | schema.org: Make default type "Product" depending on ILS | SEO | 10.1 | [#3849](https://github.com/vufind-org/vufind/pull/3849) |
+| 29 | Change Tracker | Fix broken batch processing during import | 11.0? | [#5211](https://github.com/vufind-org/vufind/pull/5211) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
