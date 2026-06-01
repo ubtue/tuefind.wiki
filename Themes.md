@@ -1,6 +1,6 @@
 # Hierarchie
 ```
-bootstrap3
+bootstrap3 (bzw. bootstrap5 ab VuFind 11.0)
 |
 tuefind------------------
 |            |          |
