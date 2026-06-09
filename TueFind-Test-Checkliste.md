@@ -139,4 +139,5 @@ Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® 
   * Bootstrap5 Oberfläche komplett (Layout, am Besten mit verschiedenen Browsern testen + Responsive)
   * Collapse & Expand
   * CMS
+  * Formular Persistente Links (nur IxTheo)
   * (weitere)
