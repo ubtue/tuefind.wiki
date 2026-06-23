@@ -58,6 +58,7 @@
 
 ## Personalisierte Services
 * Anlegen eines Konto mit Passwort
+* Passwort zurücksetzen
 * Abonnieren von Zss und Reihen (Alerting)
 * Zitieren
 * per Email versenden
