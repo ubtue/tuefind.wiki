@@ -31,6 +31,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 27 | Nofollow in search result toolbar | SEO: Add rel="nofollow" to multiple links | 10.1 | [#3831](https://github.com/vufind-org/vufind/pull/3831) |
 | 28 | schema.org: Make default type "Product" depending on ILS | SEO | 10.1 | [#3849](https://github.com/vufind-org/vufind/pull/3849) |
 | 29 | Change Tracker | Fix broken batch processing during import | 11.0.4 | [#5211](https://github.com/vufind-org/vufind/pull/5211) |
+| 30 | Skeleton Module | Code Generator for Composer Package Templates | dev? | [#5415](https://github.com/vufind-org/vufind/pull/5415) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
@@ -39,6 +40,6 @@ Additional information (minor bugfixes, etc.) can be found here:
 - Commits: https://github.com/vufind-org/vufind/commits?author=mtrojan-ub
 
 ## Modules
-In addition, there are certain features which are mainly being developed for the german special information services community and therefore being stored in separate modules which can be import into VuFind via [Composer](https://vufind.org/wiki/development:recommended_tools:composer):
+In addition, there are certain features which are mainly being developed for the german special information services community and therefore being stored in separate modules which can be import into VuFind via [Composer](https://vufind.org/wiki/development:recommended_tools:composer). 
 - [BEACONfinder](https://github.com/ubtue/vufind-beacon-finder)
 - [Collapse & Expand](https://github.com/ubtue/vufind-collapse-expand)
