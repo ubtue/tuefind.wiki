@@ -41,7 +41,7 @@
   * Funktioniert die Bestellung über SUBITO?
   * Funktioniert die Bestellung über TAD?
   * Auslösen einer Bestellung, wenn Buch über Fernleihe nicht erhältlich (PDA Funktion)
-  * KfL-bezogene Lizenzzugriffe
+  * KfL-bezogene Lizenzzugriffe (sollten auch auf Testsystem funktionieren!)
 
 
 ## Personenseiten
