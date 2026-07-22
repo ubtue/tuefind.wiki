@@ -66,6 +66,7 @@
 * Exportmöglichkeiten
 * Zugriff auf Autor*innen-ID beantragen
 * Zweitveröffentlichungsservice (Upload, Übersichten, Statistiken, etc.)
+* Melden nichtverzeichneter Publikationen
 
 ## Ihr Konto
 * Favoritenliste
