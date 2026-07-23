@@ -55,6 +55,7 @@
 ## Feedback + Formulare
 * Funktioniert die Feedback-Funktion?
 * Funktioniert der Anschaffungsvorschlag?
+* Kommen gemeldete Titel richtig in Meistertask an? (pica_template_generator)
 
 ## Personalisierte Services
 * Anlegen eines Konto mit Passwort
