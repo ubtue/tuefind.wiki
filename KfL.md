@@ -41,7 +41,7 @@ Das gilt potentiell für alle IDs mit Präfix die im Datensatz unter MARC21 035a
 
 ## Besonderheiten der FID-Systeme
 ### IxTheo
-Lizenz-Präfix: Noch nicht definiert 
+Lizenz-Präfix: Noch nicht final abgeklärt (intern vorab eingetragen: "ix-").
 
 Für IxTheo wurde der Prozess noch nicht aufgesetzt.
 
