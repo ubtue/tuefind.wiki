@@ -14,7 +14,7 @@ Here are some examples for dynamic content and special syntax which is needed to
 
 | Use case  | Sample Syntax | Description |
 | ------------- | ------------- | ------------- |
-| Translated Display Texts  | `{{transEsc wiki_link}}` | Will be replaced by a translated display text from [VuFind](https://github.com/ubtue/tuefind/blob/master/languages/de.ini) or [our local additions](https://github.com/ubtue/tuefind/blob/master/local/tuefind/languages/de.ini). |
+| Translated Display Texts (with proper escaping of special HTML characters) | `{{transEsc wiki_link}}` | Will be replaced by a translated display text from [VuFind](https://github.com/ubtue/tuefind/blob/master/languages/de.ini) or [our local additions](https://github.com/ubtue/tuefind/blob/master/local/tuefind/languages/de.ini). |
 | Images (from Theme hierarchy) | -TODO- | -TODO- |
 | Images (from custom files) | -TODO- | -TODO- |
 
