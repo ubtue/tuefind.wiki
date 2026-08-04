@@ -22,5 +22,5 @@ Here are some examples for dynamic content and special syntax which is needed to
 
 ## Using git
 
-
+Pages & Files can be synced via a [git repository](https://github.com/ubtue/tuefind_cms_sync), details will follow shortly.
 
