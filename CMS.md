@@ -10,8 +10,7 @@ This page contains documentation for our new CMS functionality (still under deve
 
 ## Dynamic Content
 
-Here are some examples for dynamic content and special syntax which is needed to render it
-
+Here are some examples for dynamic content and special syntax which is needed to render it. Note: The name of the commands originate from [VuFind's View Helpers](https://github.com/ubtue/tuefind/tree/master/module/VuFind/src/VuFind/View/Helper/Root) and local modifications.
 
 | Use case  | Sample Syntax | Description |
 | ------------- | ------------- | ------------- |
