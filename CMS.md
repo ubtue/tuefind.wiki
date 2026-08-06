@@ -20,7 +20,7 @@ Here are some examples for dynamic content and special syntax which is needed to
 | Icons | `{{icon send_email}}` | Available icons can be found [here](https://ptah.ub.uni-tuebingen.de/devtools/icon). |
 | Icons (colored) | `<span color="red">{{icon send_email}}</span>` | Same icon in different color (you can also use html color codes like `#FF0000`) |
 | Generate URL to internal page | -TODO- | -TODO- |
-| Images (from Theme hierarchy) | -TODO- | -TODO- |
+| Images (from theme hierarchy) | `<img alt="Logo Uni Tübingen" src="{{imageLink Logo_Universitaet_Tuebingen.svg}}">` | Depends on your instance, but also all images from inherited themes are available, e.g. from [tuefind](https://github.com/ubtue/tuefind/tree/master/themes/tuefind/images), [tuefind2](https://github.com/ubtue/tuefind/tree/master/themes/tuefind2/images), [ixtheo2](https://github.com/ubtue/tuefind/tree/master/themes/ixtheo2/images) or [krimdok2](https://github.com/ubtue/tuefind/tree/master/themes/krimdok2/images). |
 | Images (from custom files) | -TODO- | -TODO- |
 | ... | ... | ... |
 
