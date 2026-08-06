@@ -12,10 +12,13 @@ This page contains documentation for our new CMS functionality (still under deve
 
 Here are some examples for dynamic content and special syntax which is needed to render it. Note: The name of the commands originate from [VuFind's View Helpers](https://github.com/ubtue/tuefind/tree/master/module/VuFind/src/VuFind/View/Helper/Root) and local modifications.
 
+**Note: So far this will not work in the editor preview, but you will see it when clicking the `Preview` button!**
+
 | Use case  | Sample Syntax | Description |
 | ------------- | ------------- | ------------- |
 | Translated Display Texts (with proper escaping of special HTML characters) | `{{transEsc wiki_link}}` | Will be replaced by a translated display text from [VuFind](https://github.com/ubtue/tuefind/blob/master/languages/de.ini) or [our local additions](https://github.com/ubtue/tuefind/blob/master/local/tuefind/languages/de.ini). |
 | Icons | `{{icon send_email}}` | Available icons can be found [here](https://ptah.ub.uni-tuebingen.de/devtools/icon). |
+| Icons (colored) | `<span color="red">{{icon send_email}}</span>` | Same icon in different color (you can also use html color codes like `#FF0000`) |
 | Generate URL to internal page | -TODO- | -TODO- |
 | Images (from Theme hierarchy) | -TODO- | -TODO- |
 | Images (from custom files) | -TODO- | -TODO- |
