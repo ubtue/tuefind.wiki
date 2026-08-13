@@ -8,8 +8,8 @@ This page contains documentation for our new CMS functionality (still under deve
 
 To access the CMS backend functionality, you must be logged-in with a user which has been granted either "admin" or "cms"-specific rights. When Navigating to the "My Account" section, you will see additional CMS-related menu entries in the "Admin"-Section. (Adding rights for user accounts can only be done by the development team so far).
 
-- CMS Pages: Overview (existing pages, navigate to other actions like edit, etc.)
-- CMS Pages History: See edit history regarding all pages
+- CMS Pages: Overview (check existing pages, navigate to other actions like edit, etc.)
+- CMS Pages History: Check history for all pages (who edited which page at which point, ...)
 - CMS Pages Docs: Upload custom documents (images, PDF files, ...) => see "Managing custom files" section for more information.
 
 ## Editing Pages
