@@ -24,7 +24,7 @@ Next you will see a couple of tabs that reflect all languages available in your 
 
 Below that, you can set a Title which will be shown as a headline for the page in the selected language. Make sure to never leave this empty, since this will lead to this whole translation of the page in this language being deleted on save.
 
-Below that in the "Content" section, there is a WYSIWYG-Editor which can be used for editing either a preview of the page (default) or directly editing the HTML Code, when switching to the "Code View" by using the according button (corrently 2nd from the right end).
+Below that in the "Content" section, there is a WYSIWYG-Editor which can be used for editing either a preview of the page (default) or directly editing the HTML Code, when switching to the "Code View" by using the according button (currently 2nd from the right end).
 
 ## Dynamic Content
 
