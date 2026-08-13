@@ -6,8 +6,6 @@ This page contains documentation for our new CMS functionality (still under deve
 
 ## Editing Pages
 
-## Managing custom files
-
 ## Dynamic Content
 
 Here are some examples for dynamic content and special syntax which is needed to render it. Note: The name of the commands originate from [VuFind's View Helpers](https://github.com/ubtue/tuefind/tree/master/module/VuFind/src/VuFind/View/Helper/Root) and local modifications.
@@ -46,7 +44,11 @@ Here's an overview over the current theme hierarchy:
           - [relbib2](https://github.com/ubtue/tuefind/tree/master/themes/relbib2)
         - [krimdok2](https://github.com/ubtue/tuefind/tree/master/themes/krimdok2)
 
-You can also upload custom files yourself which are specific for your own instance, but this should be done only if your file will not be re-used by other instances (e.g. a specific partner logo that will only be shown in IxTheo, but not in RelBib) - see the "Managing custom files" section.
+## Managing custom files
+
+You can also upload custom files yourself which are specific for your own instance, but this should be done only if your file will not be re-used by other instances (e.g. a specific partner logo that will only be shown in IxTheo, but not in RelBib).
+
+Therefore, please go to the "CMS Pages Docs" section in the menu. (More details follow soon).
 
 ## Using git
 
