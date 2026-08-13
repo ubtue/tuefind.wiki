@@ -46,7 +46,7 @@ Here's an overview over the current theme hierarchy:
           - [relbib2](https://github.com/ubtue/tuefind/tree/master/themes/relbib2)
         - [krimdok2](https://github.com/ubtue/tuefind/tree/master/themes/krimdok2)
 
-You can also upload custom files yourself, but this should be done only if your file will only be re-used in your current instance (e.g. a specific partner logo that will only be shown in IxTheo, but not in RelBib) - see the "Managing custom files" section.
+You can also upload custom files yourself which are specific for your own instance, but this should be done only if your file will not be re-used by other instances (e.g. a specific partner logo that will only be shown in IxTheo, but not in RelBib) - see the "Managing custom files" section.
 
 ## Using git
 
