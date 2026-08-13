@@ -36,16 +36,19 @@ Below that, you can set a Title which will be shown as a headline for the page i
 
 Below that in the `Content` section, there is a WYSIWYG-Editor which can be used for editing either a preview of the page (default).
 
-<img width="626" height="117" alt="grafik" src="https://github.com/user-attachments/assets/0a419fd5-7e5a-499e-a5ea-694a9246001d" />
+<img width="668" height="129" alt="grafik" src="https://github.com/user-attachments/assets/5aa467cf-c7ce-4f4e-afbe-ccccf4c6ac38" />
 
 Alternatively, you can switch to the `Code View` by using the according button (currently 2nd from the right end).
 
-<img width="915" height="178" alt="grafik" src="https://github.com/user-attachments/assets/69076575-5728-4771-8a04-d9b458c70f1e" />
+<img width="774" height="109" alt="grafik" src="https://github.com/user-attachments/assets/ba0a7b00-80c8-4482-a37d-90fed90efd44" />
 
-There are a couple of Placeholders being available, which are not part of the HTML Standard specification (especially everything that looks like `{{...}}`. This might not be previewed correctly inside the WYSIWYG editor, but you can use the `Preview` Button at the bottom to fully try to render the page within the VuFind context. There, you can also use the `Update` button to save your changes.
+There are a couple of Placeholders being available, which are not part of the HTML Standard specification (especially everything that looks like `{{...}}`. This might not be previewed correctly inside the WYSIWYG editor, but you can use the `Preview` Button at the bottom to show a popup and fully try to render the page within the VuFind context. There, you can also use the `Update` button to save your changes.
 
 <img width="158" height="46" alt="grafik" src="https://github.com/user-attachments/assets/e1e7f330-50dc-48a7-9488-9ecc33a55fb2" />
 
+In this example, only the placeholder will be shown in the WYSIWYG Editor Preview, but it will be resolved in the Preview popup window:
+
+<img width="457" height="222" alt="grafik" src="https://github.com/user-attachments/assets/bd055cc5-9eae-421f-838a-c7e8bfcb2635" />
 
 ## Dynamic Content
 
