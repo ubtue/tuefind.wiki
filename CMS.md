@@ -50,6 +50,8 @@ In this example, only the placeholder will be shown in the WYSIWYG Editor Previe
 
 <img width="457" height="222" alt="grafik" src="https://github.com/user-attachments/assets/bd055cc5-9eae-421f-838a-c7e8bfcb2635" />
 
+Of course, you can also "simply" write text and use the buttons for some simple text formatting (bold, italic, colors, etc.). But for more complex scenarios you might want to edit HTML directly. The next section will go more into detail about certain special cases and howto generate dynamic content.
+
 ## Dynamic Content
 
 Here are some examples for dynamic content and special syntax which is needed to render it. Note: The name of the commands originate from [VuFind's View Helpers](https://github.com/ubtue/tuefind/tree/master/module/VuFind/src/VuFind/View/Helper/Root) and local modifications.
