@@ -14,15 +14,15 @@ To access the CMS backend functionality, you must be logged-in with a user which
 
 Adding new pages can only be done by the development team so far. Typically new pages will be migrated to the CMS from existing old-style file-based pages, where we need to check whether e.g. all dynamic content-related features are already covered by the CMS functionality.
 
-To edit a page, navigate to "CMS Pages", and click on the "Edit" action in the "Actions" column.
+To edit a page and its translations, navigate to `CMS Pages`, and click on the `Edit` action in the `Actions` column.
 
-The "Page System Name" is the name of the page under which it can be accessed later (e.g. `/Content/<page_system_name>`). It can also be used to reference the page from other pages, see the `content-page` example below.
+The `Page System Name` is the name of the page under which it can be accessed later (e.g. `/Content/<page_system_name>`). It can also be used to reference the page from other pages, see the `content-page` example below.
 
 Next you will see a couple of tabs that reflect all languages available in your current instance (e.g. ixtheo will be available in more languages than relbib).
 
 Below that, you can set a Title which will be shown as a headline for the page in the selected language. Make sure to never leave this empty, since this will lead to this whole translation of the page in this language being deleted on save.
 
-Below that in the "Content" section, there is a WYSIWYG-Editor which can be used for editing either a preview of the page (default) or directly editing the HTML Code, when switching to the "Code View" by using the according button (currently 2nd from the right end).
+Below that in the `Content` section, there is a WYSIWYG-Editor which can be used for editing either a preview of the page (default) or directly editing the HTML Code, when switching to the `Code View` by using the according button (currently 2nd from the right end).
 
 ## Dynamic Content
 
