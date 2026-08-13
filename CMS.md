@@ -28,7 +28,7 @@ Below that in the `Content` section, there is a WYSIWYG-Editor which can be used
 
 Here are some examples for dynamic content and special syntax which is needed to render it. Note: The name of the commands originate from [VuFind's View Helpers](https://github.com/ubtue/tuefind/tree/master/module/VuFind/src/VuFind/View/Helper/Root) and local modifications.
 
-**Note: So far this will not work in the editor preview, but you will see it when clicking the `Preview` button!**
+**Note: So far this will not work in the WYSIWYG-editor's own preview mode, but you will see it when clicking the `Preview` button below!**
 
 | Use case  | Sample Syntax | Description |
 | ------------- | ------------- | ------------- |
