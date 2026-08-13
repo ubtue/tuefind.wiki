@@ -52,3 +52,6 @@ You can also upload custom files yourself which are specific for your own instan
 
 Pages & Files can be synced via a [git repository](https://github.com/ubtue/tuefind_cms_sync), details will follow shortly.
 
+## Migration to newer VuFind versions
+
+The commands specified above are depending on VuFind standard View Helpers. If they will be changed or re-named in future VuFind versions, we will try to migrate them automatically while patching the servers (we will prepare proper migration routines). This means that the git sync might be disabled during test phase (if e.g. test servers have different version than the live server) to make sure that the live system will still be able to display its current state until the rollout on all servers is complete
