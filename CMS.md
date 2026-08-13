@@ -19,8 +19,8 @@ Here are some examples for dynamic content and special syntax which is needed to
 | Translated Display Texts (with proper escaping of special HTML characters) | `{{transEsc wiki_link}}` | Will be replaced by a translated display text from [VuFind](https://github.com/ubtue/tuefind/blob/master/languages/de.ini) or [our local additions](https://github.com/ubtue/tuefind/blob/master/local/tuefind/languages/de.ini). |
 | Icons | `{{icon send-email}}` | Available icons can be found [here](https://ptah.ub.uni-tuebingen.de/devtools/icon). |
 | Icons (colored) | `<font color="red">{{icon send-email}}</font>` | Same icon in different color (you can also use html color codes like `#FF0000`) |
-| Link to internal page | `<a>{{url search-home}}</a>` | Simple link to other page |
-| Link to internal page (with parameters) | `<a>{{url content-page [page=>A_Z]}}</a>` | Link to content page (either CMS page or old-style static page). **Note: This doesn't work yet because of the > special character!** |
+| Link to internal page | `<a href="{{url search-home}}">Link zur Starseite</a>` | Simple link to other page |
+| Link to internal page (with parameters) | `<a href="{{url content-page [page=>A_Z]}}">A-Z</a>` | Link to content page. The CMS database will be checked first. If there is no page available in the CMS database with the given ID, the page will be searched for within the theme hierarchy (see separate section).  |
 | Link to record | -TODO- | Link to another record (don't forget to add information whether it's a biblio or authority record!) |
 | Images (from theme hierarchy) | `<img alt="Logo Uni Tübingen" src="{{imageLink Logo_Universitaet_Tuebingen.svg}}">` | Depends on your instance, but also all images from inherited themes are available. See "Theme Hierarchy" section for more information. |
 | Images (from custom files) | -TODO- | -TODO- |
