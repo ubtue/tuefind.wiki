@@ -22,9 +22,31 @@ Here are some examples for dynamic content and special syntax which is needed to
 | Link to internal page | `<a>{{url search-home}}</a>` | Simple link to other page |
 | Link to internal page (with parameters) | `<a>{{url content-page [page=>A_Z]}}</a>` | Link to content page (either CMS page or old-style static page). **Note: This doesn't work yet because of the > special character!** |
 | Link to record | -TODO- | Link to another record (don't forget to add information whether it's a biblio or authority record!) |
-| Images (from theme hierarchy) | `<img alt="Logo Uni Tübingen" src="{{imageLink Logo_Universitaet_Tuebingen.svg}}">` | Depends on your instance, but also all images from inherited themes are available, e.g. from [tuefind](https://github.com/ubtue/tuefind/tree/master/themes/tuefind/images), [tuefind2](https://github.com/ubtue/tuefind/tree/master/themes/tuefind2/images), [ixtheo2](https://github.com/ubtue/tuefind/tree/master/themes/ixtheo2/images) or [krimdok2](https://github.com/ubtue/tuefind/tree/master/themes/krimdok2/images). |
+| Images (from theme hierarchy) | `<img alt="Logo Uni Tübingen" src="{{imageLink Logo_Universitaet_Tuebingen.svg}}">` | Depends on your instance, but also all images from inherited themes are available. See "Theme Hierarchy" section for more information. |
 | Images (from custom files) | -TODO- | -TODO- |
 | ... | ... | ... |
+
+## Theme Hierarchy
+
+At some points you might want to use re-images, files, etc. from other themes, which will be inherited.
+
+E.g. if you edit a page for relbib (which uses the relbib2 theme), and you need a proper URL for the Uni Tübingen logo (e.g. to be used to load an image), you can specify `{{imageLink Logo_Universitaet_Tuebingen.svg}}` as in the example above. The code will then look for a proper file in the `themes/relbib2/images` directory. If it cannot find one, it will try to find it in ixtheo2, then in tuefind2, and finally in tuefind, where it is actually located (so there is no need to upload the same file multiple times in every instance). These common files will be managed via the development team.
+
+Here's an overview over the current theme hierarchy:
+
+- [root](https://github.com/ubtue/tuefind/tree/master/themes/root)
+  - [bootstrap5](https://github.com/ubtue/tuefind/tree/master/themes/bootstrap5)
+    - [tuefind](https://github.com/ubtue/tuefind/tree/master/themes/tuefind)
+      - [ixtheo](https://github.com/ubtue/tuefind/tree/master/themes/ixtheo) (deprecated, remaining files will be moved to ixtheo2 as soon as bibstudies/churchlaw refactoring is complete)
+        - [bibstudies](https://github.com/ubtue/tuefind/tree/master/themes/bibstudies) (will be moved to ixtheo2 soon)
+        - [churchlaw](https://github.com/ubtue/tuefind/tree/master/themes/churchlaw) (will be moved to ixtheo2 soon)
+      - [tuefind2](https://github.com/ubtue/tuefind/tree/master/themes/tuefind2)
+        - [ixtheo2](https://github.com/ubtue/tuefind/tree/master/themes/ixtheo2)
+          - augustine (coming soon)
+          - [relbib2](https://github.com/ubtue/tuefind/tree/master/themes/relbib2)
+        - [krimdok2](https://github.com/ubtue/tuefind/tree/master/themes/krimdok2)
+
+You can also upload custom files yourself, but this should be done only if your file will only be re-used in your current instance (e.g. a specific partner logo that will only be shown in IxTheo, but not in RelBib) - see the "Managing custom files" section.
 
 ## Using git
 
