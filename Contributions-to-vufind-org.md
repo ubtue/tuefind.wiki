@@ -32,6 +32,7 @@ This page contains a list of contributions to vufind-org originated in Tübingen
 | 28 | schema.org: Make default type "Product" depending on ILS | SEO | 10.1 | [#3849](https://github.com/vufind-org/vufind/pull/3849) |
 | 29 | Change Tracker | Fix broken batch processing during import | 11.0.4 | [#5211](https://github.com/vufind-org/vufind/pull/5211) |
 | 30 | Skeleton Module | Code Generator for Composer Package Templates | dev? | [#5415](https://github.com/vufind-org/vufind/pull/5415) |
+| 31 | CachingDownloader | Change params (=headers) passthrough to GuzzleService | dev? | [#5824](https://github.com/vufind-org/vufind/pull/5824) |
 
 The original VuFind changelog can be found here: https://vufind.org/wiki/changelog
 
