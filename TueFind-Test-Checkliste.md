@@ -146,6 +146,6 @@ Hinweis: Diese Liste ist nur ein Auszug. Für Vollständigkeit, siehe [VuFind® 
   * (weitere)
 * [11.1](https://vufind.org/wiki/changelog#release_1110_-_20_jul_2026)
   * Cookie Consent Feature has been significantly rewritten
-  * Email Login / Verification (all Email related functionality in general)
+  * Email Login / Verification (all Email related functionality in general: e.g. use Code instead of Hyperlink when generating new user account)
   * Navigation Helper Plugins have been rewritten (when logged in)
   * (All JavaScript Tooling)
